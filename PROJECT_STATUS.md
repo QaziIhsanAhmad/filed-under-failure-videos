@@ -1,6 +1,6 @@
 # PROJECT_STATUS — Filed Under Failure
 
-_Last updated: 2026-11-30 06:30 PKT (monitor)_
+_Last updated: 2026-11-30 09:55 PKT (growth review)_
 
 ## Goal
 Faceless business-collapse documentary channel. Daily Short + weekly long episode, free tools only, hands-off, reach YPP honestly.
@@ -27,6 +27,7 @@ Faceless business-collapse documentary channel. Daily Short + weekly long episod
 - 006 self-checked 26 Oct (6 fixes, see notes.factcheck_log); status still "scripted" → tonight's run (23:02 PKT) must run the independent fact-check before rendering.
 
 ## In progress
+- 30 Nov (growth review): weekly-2026-11-30 + playbook v12 saved. Balwani Shorts only uploads >=2x median (11 & 16 views vs 3); search = 100/121 views (28 d), Shorts feed ~0. FTX ep 0 views. Swapped e014 Monarch <-> e018 Barings (Leeson, Sat 19 Dec). Experiment x6: name-first Shorts titles (from e012). GAP Sat 5 Dec e012 -> production fired 09:49 PKT (accepted). YPP page unreachable; thresholds unchanged.
 - 26 Nov (production): 011 Thomas Cook (NAO: who paid, DfT est. £83m; Fankhauser before MPs) researched, independently fact-checked (~20 fixes), built (11.2 min, -14.6 LUFS, 62 MB, name-hero thumbnail via yt/thumb_hero.py, 3 Shorts 30–40 s), pushed to 011/; ledger 011-ep + 011-a Sat 28 Nov, 011-b Tue 1 Dec, 011-c Thu 3 Dec (api, planned — verify scheduled after Make run Fri 27 Nov). yt/ops.json for 011 once videoIds exist (monitor). Cold-open scenes 4–7 s (≤3 s rule not met by TTS sentence lengths). Image scenes not supported yet. Next: e012 BHS (Sat 5 Dec) needs person angle (Green/Chappell) or swap.
 - 19 Nov (production): weekly cadence applied — planned e011–e016 moved to consecutive Saturdays (28 Nov–2 Jan, n order kept). e010 swapped NR-vs-SVB (backlog) → Sunny Balwani (people-led search; SCOTUS cert denied 5 Oct 2026). Researched, independently fact-checked (11 fixes), built (11.3 min, -14.6 LUFS, 63 MB, name-hero thumbnail, 3 Shorts 29–33 s), pushed to 010/; ledger 010-ep + 010-a Sat 21 Nov, 010-b Tue 24, 010-c Thu 26 (api, planned). yt/ops.json for 010 once videoIds exist (monitor). Image scenes not supported yet. Next: e011 Thomas Cook (Sat 28 Nov).
 - 16 Nov (production): push access OK again. 009 FTX (angle: repaid 105%, still 25 years; 2d Cir. 12 Jun 2026, SCOTUS 26-349) researched, independently fact-checked (~115 verified, 7 fixes), built (9.8 min, -14.5 LUFS, 55 MB, x5 opening, 4 Shorts 39–43 s), pushed to 009/; ledger 009-ep + 009-a (Wed 18 Nov), 009-b/c/d (20/22/23 Nov; Sat 21 Nov left for 010-a), lane api, planned. yt/ops.json for 009 once videoIds exist (monitor). e010 NR vs SVB (Sat 21 Nov) not started — left for the Thu 19 Nov run (budget). Image scenes not supported yet.
