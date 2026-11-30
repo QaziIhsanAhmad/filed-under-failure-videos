@@ -1,0 +1,1476 @@
+{
+ "slug": "012-bhs",
+ "title": "BHS: Sold for £1, Then a £110 Million Judgment",
+ "voice": "bm_george",
+ "speed": 0.95,
+ "summary": "BHS collapse explained from the court judgments: Philip Green sold British Home Stores for £1 to Dominic Chappell, and a decade later the High Court put a price on what happened next.\n\nIn March 2015 BHS, whose pension schemes were £571m short on a buy-out basis (31 March 2015), was sold for £1 to a twice-bankrupt buyer with no retail experience. Thirteen months later it was in administration with 11,000 jobs at risk. Using the 2024 High Court judgments in the liquidators' claim (Wright & Rowley v Chappell), the Pensions Regulator's section 89 report, the MPs' evidence sessions and report (HC 54), Hansard, and Chappell's 2020 sentencing remarks, we follow the dividends, the sale, the pension settlement and the £110.23m trading-misfeasance award against Henningson and Chappell, jointly and severally. Quotes are those of the people and bodies cited; allegations are labelled; 'Our analysis' is our own reading.\n\nAnother collapse where the question was who paid: https://youtu.be/qKxZdx3Sa8k\nSubscribe for the next case file: https://www.youtube.com/@FiledUnderFailure-d6j?sub_confirmation=1",
+ "thumb": [
+  "BHS",
+  "SOLD FOR £1",
+  "BHS"
+ ],
+ "tags": [
+  "BHS",
+  "BHS collapse",
+  "Dominic Chappell",
+  "Philip Green",
+  "British Home Stores",
+  "BHS pension",
+  "business documentary",
+  "UK business collapse"
+ ],
+ "sources": [
+  "High Court, Wright & Rowley (joint liquidators of BHS) v Chappell, Henningson & Chandler [2024] EWHC 1417 (Ch), 11 Jun 2024: https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1417",
+  "High Court, quantum judgment [2024] EWHC 2166 (Ch), 19 Aug 2024: https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/2166",
+  "Retail Gazette, Chappell ordered to pay at least £50m (25 Jun 2024): https://www.retailgazette.co.uk/?p=165760",
+  "The Guardian via Yahoo Finance, two former BHS directors ordered to pay (11 Jun 2024): https://uk.finance.yahoo.com/news/two-former-bhs-directors-ordered-150400042.html",
+  "Retail Gazette, BHS liquidators' claim against Eddie Parladorio (14 Oct 2026): https://www.retailgazette.co.uk/?p=214237",
+  "Work and Pensions and BIS Committees, 'BHS', HC 54 (25 Jul 2016), publication record: https://api.parliament.uk/committees/publications/13367",
+  "Oral evidence, 23 May 2016 (advisers): https://committees.parliament.uk/oralevidence/5691/html",
+  "Oral evidence, 8 Jun 2016 (Topp, Hitchcock, RAL directors): https://committees.parliament.uk/oralevidence/5734/html",
+  "Oral evidence, 15 Jun 2016 (Philip Green): https://committees.parliament.uk/oralevidence/5763/html",
+  "Oral evidence, 28 Jun 2016 (Sutton and others): https://committees.parliament.uk/oralevidence/5797/html",
+  "Oral evidence, 29 Jun 2016 (Goldman Sachs): https://committees.parliament.uk/oralevidence/5805/html",
+  "Hansard, BHS debate, 20 Oct 2016 (Iain Wright), via ParallelParliament: https://parallelparliament.co.uk/mp/iain-wright/debate/2016-10-20/commons/commons-chamber/bhs",
+  "Hansard, BHS debate, 20 Oct 2016 (Richard Fuller amendment): https://parallelparliament.co.uk/mp/richard-fuller/debate/2016-10-20/commons/commons-chamber/bhs",
+  "The Pensions Regulator, Regulatory intervention report (section 89), BHS (Jun 2017): https://jobs.thepensionsregulator.gov.uk/-/media/thepensionsregulator/files/import/pdf/regulatory-intervention-section-89-bhs.ashx",
+  "The Pensions Regulator, quick guide to the BHS pension settlement (2017): https://www.thepensionsregulator.gov.uk/-/media/thepensionsregulator/files/import/pdf/quick-guide-bhs-pension-settlement.ashx",
+  "Pension Insurance Corporation, BHS2 buyout (Aug 2018): https://www.pensioncorporation.com/news-insights/press-releases/2018/pic-fully-insures-bhs2-pension-scheme-in-p800-million-buyout",
+  "Pensions Expert, BHS schemes after the settlement: https://www.pensions-expert.com/defined-benefit/bhs-exec-scheme-next-to-achieve-ppf-plus-outcome/47448.article",
+  "Brighton Magistrates' Court, The Pensions Regulator v Dominic Chappell, judgment (Jan 2018): https://www.judiciary.uk/wp-content/uploads/2018/01/the-pension-regulator-v-dominic-joseph-chappell-judgment.pdf",
+  "Southwark Crown Court, R v Chappell, sentencing remarks (5 Nov 2020): https://www.judiciary.uk/wp-content/uploads/2020/11/Dominic-Chappell-Approved-Sentencing-Remarks-5-November-2020.pdf",
+  "Insolvency Service, BHS investigation update (27 Mar 2018): https://www.gov.uk/government/news/bhs-investigation",
+  "The London Gazette, appointment of administrators, BHS Group Ltd (Apr 2016): https://www.thegazette.co.uk/notice/2531125",
+  "Retail Gazette, Chappell appeal dismissed (Sep 2018): https://www.retailgazette.co.uk/blog/2018/09/former-bhs-owner-branded-completely-unbelievable-fails-overturn-conviction/",
+  "Retail Gazette, Chappell director ban (Nov 2019): https://www.retailgazette.co.uk/?p=59746",
+  "The Guardian via Yahoo Finance, Chappell contribution notices upheld (14 Jan 2020): https://uk.finance.yahoo.com/news/former-bhs-owner-ordered-pay-131323432.html",
+  "Reuters via Yahoo Finance, BHS goes into administration (25 Apr 2016): https://uk.finance.yahoo.com/news/uk-retail-group-bhs-goes-115640935.html",
+  "CNBC, BHS to close after rescue bids fail (2 Jun 2016): https://www.cnbc.com/2016/06/02/british-retailer-bhs-to-close-after-rescue-bids-fail.html",
+  "ITV News, timeline of British Home Stores (2 Jun 2016): https://itv.com/news/2016-06-02/timeline-the-rise-and-demise-of-british-home-stores",
+  "ITV News, the rise and falls of British Home Stores (28 Aug 2016): https://itv.com/news/2016-08-28/the-rise-and-falls-of-british-home-stores",
+  "ITV News, inquiry brands Green 'unacceptable face of capitalism' (25 Jul 2016): https://itv.com/news/2016-07-25/damning-parliamentary-inquiry-brands-sir-philip-green-unacceptable-face-of-capitalism",
+  "Yorkshire Post, report on HC 54 (Jul 2016): https://www.yorkshirepost.co.uk/business/unacceptable-face-of-capitalism-how-philip-green-mined-money-from-bhs-1794458",
+  "Law Gazette, MPs on the BHS sale advisers (Jul 2016): https://www.lawgazette.co.uk/news/green-disingenuous-to-rely-on-lawyers-in-bhs-sale-mps/5056819.article",
+  "Irish Times, HC 54 report (Jul 2016): https://www.irishtimes.com/business/retail-and-services/philip-green-s-greed-led-to-downfall-of-bhs-uk-report-1.2733723",
+  "Irish Times, Chappell's evidence (Jun 2016): https://www.irishtimes.com/business/retail-and-services/bhs-owner-branded-premier-league-liar-1.2677146",
+  "Irish Times, MPs back stripping Green of knighthood (Oct 2016): https://www.irishtimes.com/business/retail-and-services/mps-back-stripping-green-of-knighthood-over-bhs-collapse-1.2836985",
+  "HuffPost UK, last BHS stores to close (Aug 2016): https://huffingtonpost.co.uk/amp/entry/flagship-oxford-street-bhs-closes-doors-with-remaining-stores-to-shut-next-week_n_11514994"
+ ],
+ "altered": {
+  "disclose": false,
+  "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
+ },
+ "notes": {
+  "status": "fact-checked 30 Nov 2026",
+  "alt_titles": [
+   "Dominic Chappell: The £1 BHS Buyer Ordered to Pay £50m",
+   "Philip Green and BHS: The £1 Sale MPs Called Plunder"
+  ],
+  "thumbnails": {
+   "A": "Name hero 'BHS' giant white (~45% height) top-left; red price tag '£1' with string; bottom-right small cream court excerpt with one highlighted line '£110,230,000'. Black-to-burgundy, no departure board (varies from 011).",
+   "B": "'BHS' top; two receipts side by side: '£1' (2015) vs '£50m+' (2024) stamped JUDGMENT."
+  },
+  "topic_check": "30 Nov 2026: kept BHS with person angle (Dominic Chappell through-line, Philip Green). Primary documents copycats lack: High Court liability + quantum judgments 2024 ([2024] EWHC 1417 and 2166, £110.23m trading misfeasance), Chappell sentencing remarks 2020, TPR s89 report, committee oral evidence. News peg: liquidators v Parladorio trial (Retail Gazette 14 Oct 2026). HC 54 report itself could not be opened (parliament.uk publications refused); its quotes are cited via press.",
+  "legal": "Witness allegations (Hitchcock, Topp) labelled as such. Green: settlement with no admission of liability; Insolvency Service did not intend to pursue him. Chappell findings in 1417 noted as not contested by him (did not take part). Parladorio: allegations, denied, no verdict.",
+  "links": "Related: 011 Thomas Cook (https://youtu.be/qKxZdx3Sa8k). Next: 013 WeWork (Sat 12 Dec).",
+  "image_scenes": "not supported yet",
+  "factcheck_log": "30 Nov 2026 independent sub-agent: ~112 claims vs 35 sources, 104 verified; fixed: knowledge date wording (knew or ought to have concluded; Henningson and Chandler only; not binding on Chappell); £50m+ was a draft order (25 Jun 2024 ex tempore) so cold open now uses £110,230,000 (2166 para 82) and joint and several liability; Goldman minute = MP paraphrase; sentencing quote completed (by your offending); Chappell profit quote from transcript Q1558; CVA launched 3 Mar (not creditor approval); dropped Only one apologised; 19,300 members; £2.6m from the business; Sutton described; knighthood motion wording; £50k Chappell said fees; Green blame context; least suitable -> manifestly unsuitable (MPs); Our analysis jailed for tax offences; Short b causal link removed; summary deficit date. Re-check Parladorio verdict before publish."
+ },
+ "scenes": [
+  {
+   "say": "He bought BHS for one pound. Nine years later, a court made him liable for a hundred and ten million.",
+   "visual": {
+    "type": "document",
+    "header": "High Court, Chancery Division",
+    "title": "Wright & Rowley v Chappell",
+    "lines": [
+     "Henningson and Chappell",
+     "!\"This is a total sum of £110,230,000\""
+    ],
+    "stamp": "JUDGMENT",
+    "src": "High Court, [2024] EWHC 2166 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 2166 (Ch)",
+   "pause": 0.15,
+   "chapter": "Cold open"
+  },
+  {
+   "say": "How does a one-pound deal end like that?",
+   "visual": {
+    "type": "stats",
+    "title": "The deal and the bill",
+    "items": [
+     [
+      "£1",
+      "price paid, March 2015"
+     ],
+     [
+      "£110m",
+      "liable, jointly and severally, Aug 2024"
+     ]
+    ],
+    "hi": 1,
+    "src": "High Court, [2024] EWHC 2166 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 2166 (Ch)",
+   "pause": 0.15
+  },
+  {
+   "say": "Eleven thousand jobs went with it.",
+   "visual": {
+    "type": "stat",
+    "value": "11,000",
+    "label": "jobs at risk when BHS went into administration",
+    "red": true,
+    "src": "Reuters, 25 Apr 2016"
+   },
+   "src": "Reuters, 25 Apr 2016",
+   "pause": 0.15
+  },
+  {
+   "say": "And a pension scheme was five hundred and seventy-one million pounds short.",
+   "visual": {
+    "type": "stat",
+    "value": "£571m",
+    "label": "pension deficit, buy-out basis, March 2015",
+    "src": "Pensions Regulator s89 report, Jun 2017"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017",
+   "pause": 0.15
+  },
+  {
+   "say": "A judge found two of its directors should have seen, six months after the sale, there was no reasonable prospect of avoiding insolvency.",
+   "visual": {
+    "type": "timeline",
+    "date": "8 Sep 2015",
+    "text": "Knowledge date found by the judge (wrongful trading)",
+    "src": "High Court, [2024] EWHC 1417 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 1417 (Ch)",
+   "pause": 0.15
+  },
+  {
+   "say": "By the end, you'll see the line where the court put a number on trading on: one hundred and ten million pounds.",
+   "visual": {
+    "type": "quote",
+    "text": "This is a total sum of £110,230,000",
+    "by": "Leech J, quantum judgment, Aug 2024",
+    "src": "High Court, [2024] EWHC 2166 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 2166 (Ch)",
+   "pause": 0.15
+  },
+  {
+   "say": "Today: how Philip Green's BHS became Dominic Chappell's, who was warned, and who paid when it fell.",
+   "visual": {
+    "type": "list",
+    "title": "In this case file",
+    "items": [
+     "The dividends and the pension hole",
+     "A buyer for £1",
+     "Thirteen months",
+     "The MPs, the regulator, the courts"
+    ],
+    "src": "HC 54; Pensions Regulator; High Court"
+   },
+   "src": "HC 54; Pensions Regulator; High Court",
+   "pause": 0.3
+  },
+  {
+   "say": "Chapter one. The shilling store. How did a chain with a surplus pension fund end up owing hundreds of millions to it?",
+   "visual": {
+    "type": "chapter",
+    "n": 1,
+    "text": "The shilling store",
+    "src": "ITV News, 2016"
+   },
+   "src": "ITV News, 2016",
+   "pause": 0.35,
+   "chapter": "The shilling store"
+  },
+  {
+   "say": "British Home Stores opened in Brixton, south London, in nineteen twenty-eight. Nothing cost more than a shilling.",
+   "visual": {
+    "type": "timeline",
+    "date": "1928",
+    "text": "First store, Brixton: nothing over a shilling",
+    "src": "ITV News, 2016"
+   },
+   "src": "ITV News, 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "By twenty thirteen it had a hundred and eighty-eight shops across the UK.",
+   "visual": {
+    "type": "stat",
+    "value": "188",
+    "label": "UK stores in 2013",
+    "src": "ITV News, 2016"
+   },
+   "src": "ITV News, 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "In two thousand, Philip Green bought it for two hundred million pounds. At the time, its pension schemes were in surplus.",
+   "visual": {
+    "type": "document",
+    "header": "Work and Pensions and BIS Committees",
+    "title": "BHS, HC 54",
+    "lines": [
+     "Bought by Philip Green in 2000 for £200m",
+     "!Pension schemes in surplus at the time"
+    ],
+    "src": "HC 54 report, Jul 2016, as reported"
+   },
+   "src": "HC 54 report, Jul 2016, as reported",
+   "pause": 0.35
+  },
+  {
+   "say": "Then came the dividends. From two thousand and two to two thousand and four, they totalled four hundred and twenty-three million pounds.",
+   "visual": {
+    "type": "bars",
+    "title": "BHS, 2002 to 2004",
+    "items": [
+     [
+      "Dividends",
+      423,
+      "£423m"
+     ],
+     [
+      "Operating profit",
+      325,
+      "£325m"
+     ]
+    ],
+    "hi": 0,
+    "src": "Hansard, 20 Oct 2016"
+   },
+   "src": "Hansard, 20 Oct 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Operating profit over the same years was three hundred and twenty-five million, according to the committee chair Iain Wright.",
+   "visual": {
+    "type": "quote",
+    "text": "£423 million",
+    "by": "Iain Wright MP, House of Commons, 20 Oct 2016",
+    "src": "Hansard, 20 Oct 2016"
+   },
+   "src": "Hansard, 20 Oct 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "In twenty oh four alone, a hundred and ninety-nine and a half million pounds was paid out, against operating profit of a hundred and thirty-seven million. Wright said it coincided with a two-hundred-million-pound loan.",
+   "visual": {
+    "type": "stats",
+    "title": "2004 alone",
+    "items": [
+     [
+      "£199.5m",
+      "dividends"
+     ],
+     [
+      "£137m",
+      "operating profit"
+     ]
+    ],
+    "hi": 0,
+    "src": "Hansard, 20 Oct 2016"
+   },
+   "src": "Hansard, 20 Oct 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "By the end of its last decade under Green, the business was losing cash. Twenty-one million pounds in the year to August twenty fourteen.",
+   "visual": {
+    "type": "stat",
+    "value": "£21m",
+    "label": "cash loss, year to August 2014",
+    "red": true,
+    "src": "ITV News, 2016"
+   },
+   "src": "ITV News, 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "And the pension hole was growing. On a buy-out basis, five hundred and fourteen and a half million in twenty twelve. Five hundred and seventy-one million by March twenty fifteen.",
+   "visual": {
+    "type": "line",
+    "title": "BHS pension deficit (buy-out basis)",
+    "points": [
+     [
+      "2012",
+      514.5,
+      "£514.5m"
+     ],
+     [
+      "2015",
+      571,
+      "£571m"
+     ]
+    ],
+    "src": "Pensions Regulator s89 report, Jun 2017"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017",
+   "pause": 0.35
+  },
+  {
+   "say": "About nineteen thousand three hundred members were depending on those schemes.",
+   "visual": {
+    "type": "document",
+    "header": "The Pensions Regulator",
+    "title": "Section 89 report",
+    "lines": [
+     "Main scheme: 19,082 members",
+     "Senior scheme: 222",
+     "!About 19,300 members"
+    ],
+    "src": "Pensions Regulator s89 report, Jun 2017"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter two. A buyer for one pound. Who checked the man Green sold to?",
+   "visual": {
+    "type": "chapter",
+    "n": 2,
+    "text": "A buyer for one pound",
+    "src": "HC 54; committee evidence"
+   },
+   "src": "HC 54; committee evidence",
+   "pause": 0.35,
+   "chapter": "A buyer for one pound"
+  },
+  {
+   "say": "On the eleventh of March twenty fifteen, BHS was sold for one pound to Retail Acquisitions, a company led by Dominic Chappell.",
+   "visual": {
+    "type": "timeline",
+    "date": "11 Mar 2015",
+    "text": "BHS sold for £1 to Retail Acquisitions Ltd",
+    "src": "Yorkshire Post, Jul 2016"
+   },
+   "src": "Yorkshire Post, Jul 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Chappell had no retail experience. He had been declared bankrupt twice.",
+   "visual": {
+    "type": "stats",
+    "title": "The buyer",
+    "items": [
+     [
+      "0",
+      "years running a retailer"
+     ],
+     [
+      "2",
+      "bankruptcies"
+     ]
+    ],
+    "hi": 1,
+    "src": "Yorkshire Post, Jul 2016"
+   },
+   "src": "Yorkshire Post, Jul 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "BHS's own chief executive, Darren Topp, told MPs Chappell presented himself as a turnaround expert.",
+   "visual": {
+    "type": "quote",
+    "text": "a turnaround expert",
+    "by": "Darren Topp, evidence to MPs, 8 Jun 2016",
+    "src": "Committee evidence, 8 Jun 2016"
+   },
+   "src": "Committee evidence, 8 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Green had first approached Goldman Sachs. Its banker Michael Sherwood recalled the call.",
+   "visual": {
+    "type": "quote",
+    "text": "This is probably not for you but would you like to advise on the sale of British Home Stores?",
+    "by": "Michael Sherwood, recalling Green, 29 Jun 2016",
+    "src": "Committee evidence, 29 Jun 2016"
+   },
+   "src": "Committee evidence, 29 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "An MP described a Goldman Sachs minute of a call from Green. In the MP's paraphrase, it called Chappell the boy who was doing okay.",
+   "visual": {
+    "type": "document",
+    "header": "Committee evidence, Q2944",
+    "title": "A Goldman Sachs minute",
+    "lines": [
+     "Paraphrased by an MP, \"more or less verbatim\"",
+     "!\"The boy is doing okay\""
+    ],
+    "src": "Committee evidence, 29 Jun 2016"
+   },
+   "src": "Committee evidence, 29 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "On the twenty-third of May twenty sixteen, the committee chair asked the deal's advisers: did any of you Google Mr Chappell to see anything about him?",
+   "visual": {
+    "type": "quote",
+    "text": "Did any of you Google Mr Chappell to see anything about him?",
+    "by": "Committee chair, Q325",
+    "src": "Committee evidence, 23 May 2016"
+   },
+   "src": "Committee evidence, 23 May 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "The final report said law firm Olswang had flagged up clearly the weaknesses of BHS and the risks of buying it.",
+   "visual": {
+    "type": "document",
+    "header": "HC 54, as reported",
+    "title": "The advisers",
+    "lines": [
+     "!\"Olswang flagged up clearly the weaknesses of BHS as a business\""
+    ],
+    "src": "Law Gazette, Jul 2016"
+   },
+   "src": "Law Gazette, Jul 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "But it said Olswang and Grant Thornton were content to take generous fees and lend their names to the deal.",
+   "visual": {
+    "type": "quote",
+    "text": "content to take generous fees and lend both their names and their reputations to the deal",
+    "by": "Committees' report, HC 54",
+    "src": "Law Gazette, Jul 2016"
+   },
+   "src": "Law Gazette, Jul 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Iain Wright told the Commons Chappell had claimed a hundred and twenty million pounds of working capital, when that was not true.",
+   "visual": {
+    "type": "stat",
+    "value": "£120m",
+    "label": "working capital Chappell claimed",
+    "sub": "\"when that was not true\": Iain Wright MP",
+    "red": true,
+    "src": "Hansard, 20 Oct 2016"
+   },
+   "src": "Hansard, 20 Oct 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "And Paul Sutton, who had put together a team to try to buy BHS, told MPs Green had said this about the pension.",
+   "visual": {
+    "type": "quote",
+    "text": "I'll take care of the pension. I always will do.",
+    "by": "Paul Sutton, recalling Green, 28 Jun 2016",
+    "src": "Committee evidence, 28 Jun 2016"
+   },
+   "src": "Committee evidence, 28 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter three. Thirteen months. Where did the money go once Chappell had the keys?",
+   "visual": {
+    "type": "chapter",
+    "n": 3,
+    "text": "Thirteen months",
+    "src": "Committee evidence, 8 Jun 2016"
+   },
+   "src": "Committee evidence, 8 Jun 2016",
+   "pause": 0.35,
+   "chapter": "Thirteen months"
+  },
+  {
+   "say": "A former finance consultant, Michael Hitchcock, gave MPs his own figures: seventeen million pounds out, ten million in.",
+   "visual": {
+    "type": "bars",
+    "title": "Hitchcock's evidence (his figures)",
+    "items": [
+     [
+      "Taken out",
+      17,
+      "£17m"
+     ],
+     [
+      "Put in",
+      10,
+      "£10m"
+     ]
+    ],
+    "hi": 0,
+    "src": "Committee evidence, 8 Jun 2016"
+   },
+   "src": "Committee evidence, 8 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "He called Chappell a premier league liar. Those were a witness's words, not a finding.",
+   "visual": {
+    "type": "quote",
+    "text": "a premier league liar",
+    "by": "Michael Hitchcock, evidence to MPs, Q1164",
+    "src": "Committee evidence, 8 Jun 2016"
+   },
+   "src": "Committee evidence, 8 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Darren Topp told the committee that when he called Chappell a thief, Chappell said he would come down and kill him.",
+   "visual": {
+    "type": "document",
+    "header": "Committee evidence, Q1260",
+    "title": "Darren Topp's account",
+    "lines": [
+     "Topp: he called Chappell a thief",
+     "!\"I'm going to come down there and kill you\""
+    ],
+    "stamp": "ALLEGED",
+    "src": "Committee evidence, 8 Jun 2016"
+   },
+   "src": "Committee evidence, 8 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Topp also described one point-five million pounds being sent to a Swedish company, then returned, less fifty thousand pounds, which Chappell said was for fees.",
+   "visual": {
+    "type": "stats",
+    "title": "Topp's account",
+    "items": [
+     [
+      "£1.5m",
+      "sent to BHS Sweden"
+     ],
+     [
+      "£50k",
+      "held back; Chappell said for fees"
+     ]
+    ],
+    "hi": 1,
+    "src": "Committee evidence, 8 Jun 2016"
+   },
+   "src": "Committee evidence, 8 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "On the third of March twenty sixteen, BHS launched a rescue deal called a CVA. The same day, the pension schemes entered the Pension Protection Fund's assessment period.",
+   "visual": {
+    "type": "timeline",
+    "date": "3 Mar 2016",
+    "text": "Pension schemes enter PPF assessment",
+    "src": "Pensions Regulator settlement guide, 2017"
+   },
+   "src": "Pensions Regulator settlement guide, 2017",
+   "pause": 0.35
+  },
+  {
+   "say": "On the twenty-fifth of April, administrators from Duff and Phelps were appointed.",
+   "visual": {
+    "type": "document",
+    "header": "The London Gazette",
+    "title": "BHS Group Limited",
+    "lines": [
+     "Appointment of administrators",
+     "!25 April 2016"
+    ],
+    "src": "The London Gazette, Apr 2016"
+   },
+   "src": "The London Gazette, Apr 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "A hundred and sixty-four stores. About eleven thousand jobs, counting contractors.",
+   "visual": {
+    "type": "stats",
+    "title": "At administration",
+    "items": [
+     [
+      "164",
+      "stores"
+     ],
+     [
+      "11,000",
+      "jobs at risk"
+     ]
+    ],
+    "hi": 1,
+    "src": "Reuters, 25 Apr 2016"
+   },
+   "src": "Reuters, 25 Apr 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Chappell later told MPs he was in the Bahamas when the administrators were called in.",
+   "visual": {
+    "type": "timeline",
+    "date": "Apr 2016",
+    "text": "Chappell: in the Bahamas as administrators were called",
+    "src": "Irish Times, Jun 2016"
+   },
+   "src": "Irish Times, Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "On the second of June, the administrators said it had not been possible to agree a sale. BHS would close.",
+   "visual": {
+    "type": "quote",
+    "text": "it has not been possible to agree a sale",
+    "by": "BHS administrators, 2 Jun 2016",
+    "src": "CNBC, 2 Jun 2016"
+   },
+   "src": "CNBC, 2 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "The last stores were due to shut on the twentieth of August. BHS owed more than a billion pounds, pension fund included.",
+   "visual": {
+    "type": "stat",
+    "value": "£1bn+",
+    "label": "owed when BHS collapsed, pension fund included",
+    "red": true,
+    "src": "Guardian, 11 Jun 2024"
+   },
+   "src": "Guardian, 11 Jun 2024",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter four. In front of the MPs. Both owners faced the same committee. What would each admit?",
+   "visual": {
+    "type": "chapter",
+    "n": 4,
+    "text": "In front of the MPs",
+    "src": "Committee evidence, 15 Jun 2016"
+   },
+   "src": "Committee evidence, 15 Jun 2016",
+   "pause": 0.35,
+   "chapter": "In front of the MPs"
+  },
+  {
+   "say": "Chappell, on the eighth of June: I have made a profit out of this. He added that he had racked up considerable fees.",
+   "visual": {
+    "type": "quote",
+    "text": "I have made a profit out of this ... I racked up considerable fees on the way through.",
+    "by": "Dominic Chappell, Q1558, 8 Jun 2016",
+    "src": "Committee evidence, 8 Jun 2016"
+   },
+   "src": "Committee evidence, 8 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Green, a week later: I just want to apologise to all the BHS people.",
+   "visual": {
+    "type": "quote",
+    "text": "I just want to apologise to all the BHS people.",
+    "by": "Philip Green, Q1741",
+    "src": "Committee evidence, 15 Jun 2016"
+   },
+   "src": "Committee evidence, 15 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "He said he was happy to take the blame, though he also pointed to others. And he said: I have never made or moved one penny from any bank account of our company.",
+   "visual": {
+    "type": "document",
+    "header": "Oral evidence, 15 Jun 2016",
+    "title": "Philip Green",
+    "lines": [
+     "\"I am happy to take the blame\" (Q1872)",
+     "!\"I have never made or moved one penny from any bank account of our company\" (Q1815)"
+    ],
+    "src": "Committee evidence, 15 Jun 2016"
+   },
+   "src": "Committee evidence, 15 Jun 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "On the twenty-fifth of July, the committees published their report. This is the unacceptable face of capitalism, it said.",
+   "visual": {
+    "type": "quote",
+    "text": "This is the unacceptable face of capitalism.",
+    "by": "Committees' report, HC 54",
+    "src": "Yorkshire Post, Jul 2016"
+   },
+   "src": "Yorkshire Post, Jul 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "It called Chappell manifestly unsuitable, and said it was inconceivable Green did not realise that.",
+   "visual": {
+    "type": "document",
+    "header": "HC 54, as reported",
+    "title": "On the sale",
+    "lines": [
+     "Chappell: \"manifestly unsuitable\"",
+     "!\"inconceivable\" that Green did not realise"
+    ],
+    "src": "ITV News, 25 Jul 2016"
+   },
+   "src": "ITV News, 25 Jul 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "It said Green acted to conceal the true state of the pension problem from the buyer. And it said Chappell took two point six million pounds from the business.",
+   "visual": {
+    "type": "stats",
+    "title": "The report's findings",
+    "items": [
+     [
+      "Green",
+      "\"acted to conceal\" the pension problem"
+     ],
+     [
+      "£2.6m",
+      "taken from the business by Chappell"
+     ]
+    ],
+    "hi": 0,
+    "src": "ITV News; Irish Times, Jul 2016"
+   },
+   "src": "ITV News; Irish Times, Jul 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "In October, MPs, without opposition, backed a call for the Honours Forfeiture Committee to recommend Green's knighthood be cancelled. It was symbolic: the final decision rests with the monarch.",
+   "visual": {
+    "type": "timeline",
+    "date": "20 Oct 2016",
+    "text": "Commons backs call to annul the knighthood",
+    "src": "Hansard, 20 Oct 2016; Irish Times"
+   },
+   "src": "Hansard, 20 Oct 2016; Irish Times",
+   "pause": 0.35
+  },
+  {
+   "say": "Iain Wright said Green took the rings from BHS's fingers, beat it black and blue, and starved it of food and water.",
+   "visual": {
+    "type": "quote",
+    "text": "took the rings from BHS's fingers, he beat it black and blue, he starved it of food and water",
+    "by": "Iain Wright MP, 20 Oct 2016",
+    "src": "Irish Times, Oct 2016"
+   },
+   "src": "Irish Times, Oct 2016",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter five. The pension bill. Nineteen thousand people were owed a pension. Who would pay?",
+   "visual": {
+    "type": "chapter",
+    "n": 5,
+    "text": "The pension bill",
+    "src": "Pensions Regulator s89 report, Jun 2017"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017",
+   "pause": 0.35,
+   "chapter": "The pension bill"
+  },
+  {
+   "say": "The Pensions Regulator issued warning notices in November twenty sixteen.",
+   "visual": {
+    "type": "timeline",
+    "date": "2 Nov 2016",
+    "text": "Regulator's warning notices issued",
+    "src": "Pensions Regulator s89 report, Jun 2017"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017",
+   "pause": 0.35
+  },
+  {
+   "say": "Its case was that the main purpose of the sale was to postpone BHS's insolvency.",
+   "visual": {
+    "type": "document",
+    "header": "The Pensions Regulator",
+    "title": "Section 89 report",
+    "lines": [
+     "The regulator's case:",
+     "!\"the main purpose of the sale was to postpone BHS' insolvency\""
+    ],
+    "src": "Pensions Regulator s89 report, Jun 2017"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017",
+   "pause": 0.35
+  },
+  {
+   "say": "On the twenty-eighth of February twenty seventeen, Green settled for up to three hundred and sixty-three million pounds.",
+   "visual": {
+    "type": "stat",
+    "value": "£363m",
+    "label": "Green's settlement, 28 Feb 2017",
+    "sub": "£343m for a new scheme, up to £20m for costs",
+    "src": "Pensions Regulator s89 report, Jun 2017"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017",
+   "pause": 0.35
+  },
+  {
+   "say": "The regulator recorded it was on the basis of no admission of liability on his part.",
+   "visual": {
+    "type": "quote",
+    "text": "on the basis of no admission of liability on the part of Sir Philip Green",
+    "by": "The Pensions Regulator",
+    "src": "Pensions Regulator s89 report, Jun 2017"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017",
+   "pause": 0.35
+  },
+  {
+   "say": "Members who moved to the new scheme kept their original starting pension. Those under sixty avoided the ten per cent cut they would face in the lifeboat fund.",
+   "visual": {
+    "type": "list",
+    "title": "What the new scheme kept",
+    "items": [
+     "Original starting pension",
+     "No 10% cut for members under 60",
+     "1.8% a year rise on pre-1997 benefits"
+    ],
+    "src": "Pensions Regulator settlement guide, 2017"
+   },
+   "src": "Pensions Regulator settlement guide, 2017",
+   "pause": 0.35
+  },
+  {
+   "say": "In August twenty eighteen, that scheme, about nine thousand members, was fully bought out by Pension Insurance Corporation. Eight hundred million pounds of liabilities.",
+   "visual": {
+    "type": "stat",
+    "value": "£800m",
+    "label": "BHS2 liabilities insured, Aug 2018",
+    "sub": "about 9,000 members",
+    "src": "Pension Insurance Corporation, Aug 2018"
+   },
+   "src": "Pension Insurance Corporation, Aug 2018",
+   "pause": 0.35
+  },
+  {
+   "say": "Those who stayed behind remained in the Pension Protection Fund.",
+   "visual": {
+    "type": "bars",
+    "title": "Where BHS pensioners ended up",
+    "items": [
+     [
+      "New scheme, bought out",
+      9000,
+      "~9,000"
+     ],
+     [
+      "Stayed in original scheme (PPF)",
+      10300,
+      "the rest"
+     ]
+    ],
+    "hi": 1,
+    "src": "Pensions Expert; PIC"
+   },
+   "src": "Pensions Expert; PIC",
+   "pause": 0.35
+  },
+  {
+   "say": "And Chappell? In January twenty twenty his challenge failed. He was told to pay nine and a half million pounds into the schemes.",
+   "visual": {
+    "type": "stat",
+    "value": "£9.5m",
+    "label": "contribution notices upheld against Chappell, Jan 2020",
+    "red": true,
+    "src": "Guardian, 14 Jan 2020"
+   },
+   "src": "Guardian, 14 Jan 2020",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter six. Chappell in the dock. What did the courts make of his story?",
+   "visual": {
+    "type": "chapter",
+    "n": 6,
+    "text": "Chappell in the dock",
+    "src": "Brighton Magistrates' Court, Jan 2018"
+   },
+   "src": "Brighton Magistrates' Court, Jan 2018",
+   "pause": 0.35,
+   "chapter": "Chappell in the dock"
+  },
+  {
+   "say": "In January twenty eighteen, magistrates in Brighton convicted him of failing to give the Pensions Regulator information.",
+   "visual": {
+    "type": "document",
+    "header": "Brighton Magistrates' Court",
+    "title": "TPR v Dominic Chappell",
+    "lines": [
+     "Three counts: failing to provide information",
+     "!\"was not a credible witness\""
+    ],
+    "stamp": "GUILTY",
+    "src": "Brighton Magistrates' Court, Jan 2018"
+   },
+   "src": "Brighton Magistrates' Court, Jan 2018",
+   "pause": 0.35
+  },
+  {
+   "say": "The judge wrote: I do not believe the Defendant's account at all.",
+   "visual": {
+    "type": "quote",
+    "text": "I do not believe the Defendant's account at all",
+    "by": "District Judge Ashworth, para 74",
+    "src": "Brighton Magistrates' Court, Jan 2018"
+   },
+   "src": "Brighton Magistrates' Court, Jan 2018",
+   "pause": 0.35
+  },
+  {
+   "say": "His appeal failed. The Crown Court judge called his evidence completely unbelievable.",
+   "visual": {
+    "type": "timeline",
+    "date": "21 Sep 2018",
+    "text": "Appeal dismissed, Hove Crown Court",
+    "src": "Retail Gazette, Sep 2018"
+   },
+   "src": "Retail Gazette, Sep 2018",
+   "pause": 0.35
+  },
+  {
+   "say": "In November twenty nineteen, he was banned from being a company director for ten years.",
+   "visual": {
+    "type": "stat",
+    "value": "10",
+    "label": "years banned as a company director, Nov 2019",
+    "src": "Retail Gazette, Nov 2019"
+   },
+   "src": "Retail Gazette, Nov 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Then the tax case. On the fifth of November twenty twenty, he was jailed for six years for cheating the public revenue.",
+   "visual": {
+    "type": "document",
+    "header": "Southwark Crown Court",
+    "title": "R v Dominic Chappell",
+    "lines": [
+     "Three counts of cheating the public revenue",
+     "!Six years, concurrent"
+    ],
+    "stamp": "SENTENCED",
+    "src": "Sentencing remarks, 5 Nov 2020"
+   },
+   "src": "Sentencing remarks, 5 Nov 2020",
+   "pause": 0.35
+  },
+  {
+   "say": "The judge put the tax evaded, after payments, at five hundred and eighty-three thousand pounds.",
+   "visual": {
+    "type": "stat",
+    "value": "£583,739",
+    "label": "tax evaded, net of payments",
+    "red": true,
+    "src": "Sentencing remarks, 5 Nov 2020"
+   },
+   "src": "Sentencing remarks, 5 Nov 2020",
+   "pause": 0.35
+  },
+  {
+   "say": "He listed a yacht bought for three hundred and twenty thousand euros with company money and renamed Maverick Six.",
+   "visual": {
+    "type": "list",
+    "title": "In the sentencing remarks",
+    "items": [
+     "A yacht: €320,000, renamed MAVERICK 6",
+     "A Bentley",
+     "Beretta guns",
+     "A Land Rover"
+    ],
+    "src": "Sentencing remarks, 5 Nov 2020"
+   },
+   "src": "Sentencing remarks, 5 Nov 2020",
+   "pause": 0.35
+  },
+  {
+   "say": "He quoted Chappell's own message: I am having to slum it in the Bahamas for the next three weeks. I know you will all feel my pain.",
+   "visual": {
+    "type": "quote",
+    "text": "I am having to slum it in the Bahamas for the next three weeks. I know you will all feel my pain.",
+    "by": "Chappell's message, quoted at sentencing",
+    "src": "Sentencing remarks, 5 Nov 2020"
+   },
+   "src": "Sentencing remarks, 5 Nov 2020",
+   "pause": 0.35
+  },
+  {
+   "say": "And he told him: it is you, not anyone else, who has ruined your reputation by your offending.",
+   "visual": {
+    "type": "quote",
+    "text": "It is you, not anyone else, who has ruined your reputation by your offending.",
+    "by": "Mr Justice Bryan, 5 Nov 2020",
+    "src": "Sentencing remarks, 5 Nov 2020"
+   },
+   "src": "Sentencing remarks, 5 Nov 2020",
+   "pause": 0.35
+  },
+  {
+   "say": "The Insolvency Service had said it did not intend to bring disqualification proceedings against Green.",
+   "visual": {
+    "type": "document",
+    "header": "Insolvency Service, Mar 2018",
+    "title": "BHS investigation",
+    "lines": [
+     "Bans sought: Chappell and three others",
+     "!Green: \"we do not currently intend to bring disqualification proceedings\""
+    ],
+    "src": "Insolvency Service, 27 Mar 2018"
+   },
+   "src": "Insolvency Service, 27 Mar 2018",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter seven. The judgment. The courts weren't finished. What did the directors know, and when?",
+   "visual": {
+    "type": "chapter",
+    "n": 7,
+    "text": "The judgment",
+    "src": "High Court, [2024] EWHC 1417 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 1417 (Ch)",
+   "pause": 0.35,
+   "chapter": "The judgment"
+  },
+  {
+   "say": "BHS's liquidators sued Chappell and two fellow directors, Lennart Henningson and Michael Chandler. Judgment came in June twenty twenty-four. Chappell, in the judge's words, did not participate in the trial, so this judgment does not bind him.",
+   "visual": {
+    "type": "document",
+    "header": "High Court, Chancery Division",
+    "title": "[2024] EWHC 1417 (Ch)",
+    "lines": [
+     "Liquidators v Chappell, Henningson, Chandler",
+     "!Handed down 11 June 2024"
+    ],
+    "src": "High Court, [2024] EWHC 1417 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 1417 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Mr Justice Leech found that by the eighth of September twenty fifteen, Henningson and Chandler knew, or ought to have concluded, there was no reasonable prospect of avoiding insolvent liquidation.",
+   "visual": {
+    "type": "timeline",
+    "date": "8 Sep 2015",
+    "text": "Knowledge date: six months after the £1 sale",
+    "src": "High Court, [2024] EWHC 1417 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 1417 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Henningson and Chandler were each ordered to contribute six and a half million pounds for wrongful trading.",
+   "visual": {
+    "type": "bars",
+    "title": "Wrongful trading contributions",
+    "items": [
+     [
+      "Henningson",
+      6.5,
+      "£6.5m"
+     ],
+     [
+      "Chandler",
+      6.5,
+      "£6.5m"
+     ]
+    ],
+    "hi": -1,
+    "src": "High Court, [2024] EWHC 1417 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 1417 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "He found that if those two had complied with their duties, the companies would have gone into insolvent administration immediately.",
+   "visual": {
+    "type": "quote",
+    "text": "would not have continued to trade but would have gone into insolvent administration immediately",
+    "by": "Leech J, para 1155",
+    "src": "High Court, [2024] EWHC 1417 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 1417 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "The liquidators' firm called it the first successful UK claim for what's known as trading misfeasance.",
+   "visual": {
+    "type": "stat",
+    "value": "First",
+    "label": "successful UK claim for 'misfeasance trading', per the liquidators' firm",
+    "src": "Guardian, 11 Jun 2024"
+   },
+   "src": "Guardian, 11 Jun 2024",
+   "pause": 0.35
+  },
+  {
+   "say": "Two weeks later, in a separate ruling, Chappell was ordered to contribute twenty-one and a half million for wrongful trading. Under a draft order, the total reached at least fifty million. The judge found, as reported, that he took the chance to plunder the BHS Group whenever possible.",
+   "visual": {
+    "type": "quote",
+    "text": "plunder the BHS Group whenever possible",
+    "by": "Leech J, as reported, Jun 2024",
+    "src": "Retail Gazette, 25 Jun 2024"
+   },
+   "src": "Retail Gazette, 25 Jun 2024",
+   "pause": 0.35
+  },
+  {
+   "say": "Then in August, the court set the figure for the extra losses from trading on: Henningson and Chappell jointly and severally liable for one hundred and ten million, two hundred and thirty thousand pounds.",
+   "visual": {
+    "type": "document",
+    "header": "[2024] EWHC 2166 (Ch), para 82",
+    "title": "Quantum",
+    "lines": [
+     "Trading misfeasance: Henningson and Chappell",
+     "!\"This is a total sum of £110,230,000\""
+    ],
+    "stamp": "JOINT AND SEVERAL",
+    "src": "High Court, [2024] EWHC 2166 (Ch)"
+   },
+   "src": "High Court, [2024] EWHC 2166 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "And it still isn't over. In October twenty twenty-six, the liquidators were in court again, suing lawyer Eddie Parladorio for more than ten million pounds.",
+   "visual": {
+    "type": "timeline",
+    "date": "Oct 2026",
+    "text": "Liquidators v Parladorio: £10m+ claim at trial",
+    "src": "Retail Gazette, 14 Oct 2026"
+   },
+   "src": "Retail Gazette, 14 Oct 2026",
+   "pause": 0.35
+  },
+  {
+   "say": "They allege he was a director in all but name. He denies it. His barrister called their case a slanted, distorted characterisation. No verdict had been reported when this episode was made.",
+   "visual": {
+    "type": "document",
+    "header": "Retail Gazette, 14 Oct 2026",
+    "title": "The claim",
+    "lines": [
+     "Liquidators: a director \"in all but name\"",
+     "!Parladorio denies the claim"
+    ],
+    "stamp": "ALLEGED",
+    "src": "Retail Gazette, 14 Oct 2026"
+   },
+   "src": "Retail Gazette, 14 Oct 2026",
+   "pause": 0.35
+  },
+  {
+   "say": "Our analysis. This is our reading of the record, not a finding by any court.",
+   "visual": {
+    "type": "title",
+    "kicker": "Our analysis",
+    "text": "Who paid?",
+    "sub": "Our reading of the record",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35,
+   "chapter": "Our analysis"
+  },
+  {
+   "say": "The one-pound price made BHS sound worthless. The paperwork says the opposite: it carried a pension promise worth hundreds of millions.",
+   "visual": {
+    "type": "stats",
+    "title": "What £1 bought",
+    "items": [
+     [
+      "£1",
+      "price"
+     ],
+     [
+      "£571m",
+      "pension deficit"
+     ]
+    ],
+    "hi": 1,
+    "src": "Pensions Regulator s89 report, Jun 2017"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017",
+   "pause": 0.35
+  },
+  {
+   "say": "Green paid the largest single sum, and admitted no liability. Chappell was banned as a director, jailed for tax offences, and ordered to pay tens of millions to BHS's liquidators. Whether those orders can be collected is a separate question.",
+   "visual": {
+    "type": "list",
+    "title": "The paper trail",
+    "items": [
+     "Green: £363m settlement, no admission of liability",
+     "Chappell: banned; jailed for tax offences; £21.5m+ ordered",
+     "Henningson and Chappell: £110.23m, jointly and severally"
+    ],
+    "src": "Pensions Regulator s89 report, Jun 2017; Sentencing remarks, 5 Nov 2020; High Court, [2024] EWHC 2166 (Ch)"
+   },
+   "src": "Pensions Regulator s89 report, Jun 2017; Sentencing remarks, 5 Nov 2020; High Court, [2024] EWHC 2166 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Our verdict: BHS wasn't sold for a pound. Its pension problem was handed to a buyer MPs called manifestly unsuitable, and it took courts a decade to price what that cost.",
+   "visual": {
+    "type": "quote",
+    "text": "BHS wasn't sold for a pound. Its pension problem was handed on.",
+    "by": "Filed Under Failure, our analysis",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "For another collapse where the real question was who picked up the bill, watch our Thomas Cook episode.",
+   "visual": {
+    "type": "document",
+    "header": "Case file 011",
+    "title": "Thomas Cook",
+    "lines": [
+     "Who paid to fly them home?",
+     "!From the National Audit Office record"
+    ],
+    "src": "Filed Under Failure, episode 11"
+   },
+   "src": "Filed Under Failure, episode 11",
+   "pause": 0.35
+  },
+  {
+   "say": "Next Saturday: WeWork. How did one stock-market filing sink a company's valuation?",
+   "visual": {
+    "type": "title",
+    "kicker": "Next Saturday",
+    "text": "WeWork",
+    "sub": "How did one filing sink a valuation?",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "Every fact here is sourced in the description. Subscribe so the next case file finds you.",
+   "visual": {
+    "type": "title",
+    "text": "Filed Under Failure",
+    "sub": "Business collapses, told from the paperwork",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.8
+  }
+ ],
+ "shorts": [
+  {
+   "id": "a",
+   "title": "BHS was sold for £1. A court later made its buyer liable for £110m #Shorts",
+   "hook": "Sold for £1. Liable for £110m.",
+   "blurb": "Dominic Chappell's company bought BHS for £1 in March 2015. In August 2024 the High Court held him and fellow director Lennart Henningson jointly and severally liable for £110,230,000 ([2024] EWHC 2166 (Ch)).",
+   "scenes": [
+    {
+     "say": "BHS was sold for one pound. Nine years later, the High Court made its buyer, Dominic Chappell, and a fellow director liable for a hundred and ten million.",
+     "caption": "£1 in. £110m liability.",
+     "visual": {
+      "type": "stats",
+      "title": "The deal and the bill",
+      "items": [
+       [
+        "£1",
+        "March 2015"
+       ],
+       [
+        "£110m",
+        "Aug 2024, joint and several"
+       ]
+      ],
+      "hi": 1,
+      "src": "High Court, [2024] EWHC 2166 (Ch)"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "He had no retail experience, and he'd been declared bankrupt twice.",
+     "caption": "Bankrupt twice",
+     "visual": {
+      "type": "stat",
+      "value": "2",
+      "label": "bankruptcies before he bought BHS",
+      "src": "Yorkshire Post, Jul 2016"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "Thirteen months after the sale, BHS went into administration. About eleven thousand jobs were at risk.",
+     "caption": "11,000 jobs",
+     "visual": {
+      "type": "timeline",
+      "date": "25 Apr 2016",
+      "text": "Administrators appointed",
+      "src": "The London Gazette, Apr 2016"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "The judge found two directors knew, or ought to have concluded, by six months after the sale that there was no reasonable prospect of avoiding insolvency.",
+     "caption": "Six months in",
+     "visual": {
+      "type": "timeline",
+      "date": "8 Sep 2015",
+      "text": "The knowledge date",
+      "src": "High Court, [2024] EWHC 1417 (Ch)"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "So who did the one-pound deal really cost? The full story is in the video linked below.",
+     "caption": "Who paid?",
+     "visual": {
+      "type": "title",
+      "text": "Who paid?",
+      "sub": "BHS: the full case file",
+      "src": "Filed Under Failure"
+     },
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "BHS buyer Dominic Chappell: 'I am having to slum it in the Bahamas' #Shorts",
+   "hook": "\"Slum it in the Bahamas\"",
+   "blurb": "At his 2020 sentencing for tax evasion, the judge quoted ex-BHS owner Dominic Chappell's own message (sentencing remarks, 5 Nov 2020).",
+   "scenes": [
+    {
+     "say": "BHS's former owner Dominic Chappell once wrote: I am having to slum it in the Bahamas for the next three weeks.",
+     "caption": "\"Slum it in the Bahamas\"",
+     "visual": {
+      "type": "quote",
+      "text": "I am having to slum it in the Bahamas for the next three weeks. I know you will all feel my pain.",
+      "by": "Chappell's message",
+      "src": "Sentencing remarks, 5 Nov 2020"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "A judge read that message out when he jailed him for six years for cheating the public revenue.",
+     "caption": "Six years",
+     "visual": {
+      "type": "stat",
+      "value": "6 yrs",
+      "label": "sentence, 5 Nov 2020",
+      "red": true,
+      "src": "Sentencing remarks, 5 Nov 2020"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "The judge listed a yacht bought with money from his company, Retail Acquisitions, for three hundred and twenty thousand euros, renamed Maverick Six.",
+     "caption": "Yacht: MAVERICK 6",
+     "visual": {
+      "type": "document",
+      "header": "Sentencing remarks",
+      "title": "R v Chappell",
+      "lines": [
+       "!A yacht: €320,000, renamed MAVERICK 6",
+       "A Bentley, Beretta guns, a Land Rover"
+      ],
+      "src": "Sentencing remarks, 5 Nov 2020"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "Separately, he had been banned as a director for ten years after BHS collapsed with eleven thousand jobs at risk.",
+     "caption": "Banned for 10 years",
+     "visual": {
+      "type": "stat",
+      "value": "10 yrs",
+      "label": "director ban, Nov 2019",
+      "src": "Retail Gazette, Nov 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "So where did the money go? The full story is in the video linked below.",
+     "caption": "Where did it go?",
+     "visual": {
+      "type": "title",
+      "text": "Where did the money go?",
+      "sub": "BHS: the full case file",
+      "src": "Filed Under Failure"
+     },
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Philip Green and BHS: £423m in dividends, then a £571m pension hole #Shorts",
+   "hook": "£423m out. £571m short.",
+   "blurb": "BHS paid £423m in dividends in 2002–04 (Iain Wright MP, Hansard, 20 Oct 2016). By March 2015 its pension schemes were £571m short on a buy-out basis (Pensions Regulator).",
+   "scenes": [
+    {
+     "say": "Philip Green's BHS paid four hundred and twenty-three million pounds in dividends in three years, more than its operating profit.",
+     "caption": "£423m in dividends",
+     "visual": {
+      "type": "bars",
+      "title": "BHS, 2002 to 2004",
+      "items": [
+       [
+        "Dividends",
+        423,
+        "£423m"
+       ],
+       [
+        "Operating profit",
+        325,
+        "£325m"
+       ]
+      ],
+      "hi": 0,
+      "src": "Hansard, 20 Oct 2016"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "When Green bought it in two thousand, its pension schemes were in surplus.",
+     "caption": "In surplus in 2000",
+     "visual": {
+      "type": "timeline",
+      "date": "2000",
+      "text": "Green buys BHS: pensions in surplus",
+      "src": "HC 54 report, Jul 2016, as reported"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "By March twenty fifteen, they were five hundred and seventy-one million pounds short, on a buy-out basis.",
+     "caption": "£571m short",
+     "visual": {
+      "type": "stat",
+      "value": "£571m",
+      "label": "pension deficit, March 2015",
+      "red": true,
+      "src": "Pensions Regulator s89 report, Jun 2017"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "That month, BHS was sold for one pound. MPs later called it the unacceptable face of capitalism.",
+     "caption": "Sold for £1",
+     "visual": {
+      "type": "quote",
+      "text": "This is the unacceptable face of capitalism.",
+      "by": "MPs' report, HC 54",
+      "src": "Yorkshire Post, Jul 2016"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "So who ended up paying the pensions? The full story is in the video linked below.",
+     "caption": "Who paid?",
+     "visual": {
+      "type": "title",
+      "text": "Who paid the pensions?",
+      "sub": "BHS: the full case file",
+      "src": "Filed Under Failure"
+     },
+     "pause": 0.4
+    }
+   ]
+  }
+ ]
+}
