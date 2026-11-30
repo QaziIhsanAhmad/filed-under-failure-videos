@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T15:35:19.916150+05:00",
+ "generated": "2026-12-01T04:41:25.402376+05:00",
  "items": [
   {
    "id": "012-ep-a0",
@@ -24,6 +24,18 @@
    "meta": "{\"snippet\": {\"title\": \"BHS was sold for £1. A court later made its buyer liable for £110m #Shorts\", \"description\": \"Dominic Chappell's company bought BHS for £1 in March 2015. In August 2024 the High Court held him and fellow director Lennart Henningson jointly and severally liable for £110,230,000 ([2024] EWHC 2166 (Ch)).\\n\\nFull episode: \\\"BHS: Sold for £1, Then a £110 Million Judgment\\\" on Filed Under Failure.\\nSources: High Court, Wright & Rowley (joint liquidators of BHS) v Chappell, Henningson & Chandler [2024] EWHC 1417 (Ch), 11 Jun 2024; High Court, quantum judgment [2024] EWHC 2166 (Ch), 19 Aug 2024; Retail Gazette, Chappell ordered to pay at least £50m (25 Jun 2024) (full list in the episode description).\\nNarration uses a synthetic voice; graphics are our own.\\n\\n#Shorts #BHS #BHScollapse #DominicChappell\", \"tags\": [\"BHS\", \"BHS collapse\", \"Dominic Chappell\", \"Philip Green\", \"British Home Stores\", \"BHS pension\", \"business documentary\", \"UK business collapse\"], \"categoryId\": \"27\", \"defaultLanguage\": \"en\", \"defaultAudioLanguage\": \"en\"}, \"status\": {\"selfDeclaredMadeForKids\": false, \"containsSyntheticMedia\": false, \"privacyStatus\": \"private\", \"publishAt\": \"2026-12-05T16:00:00Z\"}}",
    "path": "/../upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
    "publishAt": "2026-12-05T16:00:00Z"
+  },
+  {
+   "id": "012-b-a0",
+   "row": "012-b",
+   "kind": "video",
+   "channel": "fuf",
+   "file": "012/012-bhs-short-b.mp4",
+   "ctype": "video/mp4",
+   "size": 4817167,
+   "meta": "{\"snippet\": {\"title\": \"BHS buyer Dominic Chappell: 'I am having to slum it in the Bahamas' #Shorts\", \"description\": \"At his 2020 sentencing for tax evasion, the judge quoted ex-BHS owner Dominic Chappell's own message (sentencing remarks, 5 Nov 2020).\\n\\nFull episode: \\\"BHS: Sold for £1, Then a £110 Million Judgment\\\" on Filed Under Failure.\\nSources: High Court, Wright & Rowley (joint liquidators of BHS) v Chappell, Henningson & Chandler [2024] EWHC 1417 (Ch), 11 Jun 2024; High Court, quantum judgment [2024] EWHC 2166 (Ch), 19 Aug 2024; Retail Gazette, Chappell ordered to pay at least £50m (25 Jun 2024) (full list in the episode description).\\nNarration uses a synthetic voice; graphics are our own.\\n\\n#Shorts #BHS #BHScollapse #DominicChappell\", \"tags\": [\"BHS\", \"BHS collapse\", \"Dominic Chappell\", \"Philip Green\", \"British Home Stores\", \"BHS pension\", \"business documentary\", \"UK business collapse\"], \"categoryId\": \"27\", \"defaultLanguage\": \"en\", \"defaultAudioLanguage\": \"en\"}, \"status\": {\"selfDeclaredMadeForKids\": false, \"containsSyntheticMedia\": false, \"privacyStatus\": \"private\", \"publishAt\": \"2026-12-08T16:00:00Z\"}}",
+   "path": "/../upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+   "publishAt": "2026-12-08T16:00:00Z"
   }
  ]
 }
