@@ -1,0 +1,767 @@
+1
+00:00:00,150 --> 00:00:02,962
+Forty-seven billion dollars in January.
+
+2
+00:00:02,962 --> 00:00:05,775
+Seven point eight billion by September.
+
+3
+00:00:05,775 --> 00:00:06,784
+What happened?
+
+4
+00:00:07,083 --> 00:00:10,902
+In between, WeWork published one document about itself.
+
+5
+00:00:11,216 --> 00:00:15,696
+By the end, you'll see the exact lines in it that changed everything.
+
+6
+00:00:15,983 --> 00:00:20,954
+It said one man, Adam Neumann, would control a majority of the votes.
+
+7
+00:00:21,249 --> 00:00:26,305
+It showed a net loss of one point nine billion dollars in a single year.
+
+8
+00:00:26,616 --> 00:00:31,523
+And forty-seven point two billion dollars of lease payments still to come.
+
+9
+00:00:31,816 --> 00:00:34,709
+Forty-seven days later, Neumann was out as
+
+10
+00:00:34,709 --> 00:00:37,465
+chief executive and the listing was off.
+
+11
+00:00:37,849 --> 00:00:41,435
+Today: what the filing said, how fast it unravelled,
+
+12
+00:00:41,435 --> 00:00:44,607
+and who paid when WeWork went bankrupt anyway.
+
+13
+00:00:45,116 --> 00:00:45,922
+Chapter one.
+
+14
+00:00:45,922 --> 00:00:46,526
+The ride.
+
+15
+00:00:46,526 --> 00:00:51,025
+Why did a fast-growing office company stop trying to make a profit?
+
+16
+00:00:51,516 --> 00:00:55,274
+WeWork signed long leases on office buildings, and rented
+
+17
+00:00:55,274 --> 00:00:58,042
+the space out to members on shorter terms.
+
+18
+00:00:58,616 --> 00:01:04,455
+In September twenty twenty-six, on the podcast The Diary of a CEO, Neumann traced
+
+19
+00:01:04,455 --> 00:01:09,573
+the fall to a car ride in twenty sixteen with SoftBank's Masayoshi Son.
+
+20
+00:01:10,150 --> 00:01:14,842
+The night before, he says, WeWork's board had agreed he would raise three
+
+21
+00:01:14,842 --> 00:01:19,664
+to four hundred million dollars, slow growth, turn a profit, and go public.
+
+22
+00:01:20,216 --> 00:01:24,858
+After a ride of about half an hour, Son offered around four billion.
+
+23
+00:01:24,858 --> 00:01:28,408
+Neumann remembers it as four point two, to be exact.
+
+24
+00:01:28,916 --> 00:01:31,656
+His words: I forgot what we were all about.
+
+25
+00:01:31,656 --> 00:01:33,887
+It suddenly became about the money.
+
+26
+00:01:34,383 --> 00:01:36,792
+That is his account, ten years later.
+
+27
+00:01:36,792 --> 00:01:39,332
+The paperwork shows what happened next.
+
+28
+00:01:39,816 --> 00:01:43,671
+In January twenty nineteen, SoftBank invested again,
+
+29
+00:01:43,671 --> 00:01:47,081
+at a valuation of forty-seven billion dollars.
+
+30
+00:01:47,650 --> 00:01:51,468
+That August, the company, reorganised as The We Company,
+
+31
+00:01:51,468 --> 00:01:54,536
+filed to sell its shares on the stock market.
+
+32
+00:01:55,116 --> 00:01:55,914
+Chapter two.
+
+33
+00:01:55,914 --> 00:01:56,645
+The filing.
+
+34
+00:01:56,645 --> 00:02:00,834
+What does a company say when the law makes it show its numbers?
+
+35
+00:02:01,350 --> 00:02:04,411
+The prospectus went to the US Securities and
+
+36
+00:02:04,411 --> 00:02:07,752
+Exchange Commission on the fourteenth of August.
+
+37
+00:02:07,752 --> 00:02:10,048
+Its mission statement came early.
+
+38
+00:02:10,616 --> 00:02:14,030
+Our mission is to elevate the world's consciousness.
+
+39
+00:02:14,516 --> 00:02:15,640
+Then the numbers.
+
+40
+00:02:15,640 --> 00:02:20,931
+Revenue had roughly doubled every year: from four hundred and thirty-six million
+
+41
+00:02:20,931 --> 00:02:25,693
+dollars in twenty sixteen to one point eight billion in twenty eighteen.
+
+42
+00:02:26,250 --> 00:02:30,346
+The net loss grew just as fast: four hundred and thirty million,
+
+43
+00:02:30,346 --> 00:02:34,954
+then nine hundred and thirty-three million, then one point nine billion.
+
+44
+00:02:35,516 --> 00:02:39,719
+In twenty eighteen, WeWork lost more than its entire revenue.
+
+45
+00:02:40,216 --> 00:02:44,574
+The first half of twenty nineteen: one and a half billion dollars
+
+46
+00:02:44,574 --> 00:02:48,597
+of revenue, and a net loss of nine hundred and five million.
+
+47
+00:02:49,150 --> 00:02:52,956
+The filing put it plainly: We incurred net losses in the
+
+48
+00:02:52,956 --> 00:02:58,938
+years ended December thirty-first, twenty sixteen, twenty seventeen and twenty eighteen.
+
+49
+00:02:59,516 --> 00:03:02,095
+And underneath it all were the leases.
+
+50
+00:03:02,095 --> 00:03:04,945
+Future minimum lease payments under signed
+
+51
+00:03:04,945 --> 00:03:08,067
+leases: forty-seven point two billion dollars.
+
+52
+00:03:08,650 --> 00:03:12,816
+Our analysis: that is almost exactly the January valuation.
+
+53
+00:03:12,816 --> 00:03:16,560
+One number was what investors hoped WeWork was worth.
+
+54
+00:03:16,560 --> 00:03:20,020
+The other was what it had promised its landlords.
+
+55
+00:03:20,516 --> 00:03:21,464
+Chapter three.
+
+56
+00:03:21,464 --> 00:03:22,479
+Adam's company.
+
+57
+00:03:22,479 --> 00:03:26,404
+After the shares were sold, who would really be in charge?
+
+58
+00:03:26,916 --> 00:03:30,714
+The filing gave the high-vote shares twenty votes each.
+
+59
+00:03:30,714 --> 00:03:33,338
+An ordinary Class A share carried one.
+
+60
+00:03:33,850 --> 00:03:37,440
+Its words: Adam Neumann will control a majority of
+
+61
+00:03:37,440 --> 00:03:41,031
+our voting stock upon completion of this offering.
+
+62
+00:03:41,616 --> 00:03:45,724
+If Neumann died or was permanently disabled within ten years
+
+63
+00:03:45,724 --> 00:03:49,694
+of the listing, his successor had to be chosen unanimously
+
+64
+00:03:49,694 --> 00:03:53,870
+by a small committee that included his wife, Rebekah Neumann,
+
+65
+00:03:53,870 --> 00:03:58,115
+a co-founder and the company's Chief Brand and Impact Officer.
+
+66
+00:03:58,816 --> 00:04:00,457
+Then there was the name.
+
+67
+00:04:00,457 --> 00:04:05,447
+In July twenty nineteen, an entity of which Neumann is a managing member,
+
+68
+00:04:05,447 --> 00:04:10,780
+WE Holdings, assigned the company its rights to the 'we' family of trademarks.
+
+69
+00:04:11,350 --> 00:04:14,995
+In return, WE Holdings received partnership interests
+
+70
+00:04:14,995 --> 00:04:18,022
+worth about five point nine million dollars.
+
+71
+00:04:18,583 --> 00:04:22,059
+The company also leased four properties from landlord
+
+72
+00:04:22,059 --> 00:04:25,471
+entities in which Neumann had an ownership interest.
+
+73
+00:04:25,471 --> 00:04:28,029
+In the first half of twenty nineteen it
+
+74
+00:04:28,029 --> 00:04:30,718
+paid them four point two million dollars.
+
+75
+00:04:31,349 --> 00:04:33,033
+Neumann had borrowed, too.
+
+76
+00:04:33,033 --> 00:04:37,695
+Lenders, including affiliates of the banks underwriting the listing, had
+
+77
+00:04:37,695 --> 00:04:40,673
+given him a personal credit line of up to five
+
+78
+00:04:40,673 --> 00:04:44,169
+hundred million dollars, backed by a pledge agreement.
+
+79
+00:04:44,783 --> 00:04:47,641
+If he defaulted, the filing said, the lenders
+
+80
+00:04:47,641 --> 00:04:50,437
+could foreclose on his shares and sell them.
+
+81
+00:04:51,016 --> 00:04:54,212
+About three hundred and eighty million dollars of
+
+82
+00:04:54,212 --> 00:04:56,690
+it was outstanding at the end of July.
+
+83
+00:04:57,250 --> 00:05:01,974
+Separately, it said JPMorgan Chase Bank had made loans and extended
+
+84
+00:05:01,974 --> 00:05:06,769
+credit to Neumann totalling ninety-seven and a half million dollars.
+
+85
+00:05:06,769 --> 00:05:10,648
+And back in June twenty sixteen, the company itself had
+
+86
+00:05:10,648 --> 00:05:14,879
+lent him seven million, repaid in November twenty seventeen.
+
+87
+00:05:15,516 --> 00:05:16,340
+And his pay?
+
+88
+00:05:16,340 --> 00:05:19,567
+The filing says Adam earned no salary in twenty
+
+89
+00:05:19,567 --> 00:05:23,000
+eighteen, and only one dollar in twenty seventeen.
+
+90
+00:05:23,583 --> 00:05:27,849
+Every one of these details came from the company's own filing.
+
+91
+00:05:28,349 --> 00:05:29,280
+Chapter four.
+
+92
+00:05:29,280 --> 00:05:30,497
+Forty-seven days.
+
+93
+00:05:30,497 --> 00:05:35,795
+How long can a forty-seven-billion-dollar story survive its own paperwork?
+
+94
+00:05:36,283 --> 00:05:39,099
+On the third of September, an amended filing
+
+95
+00:05:39,099 --> 00:05:41,723
+said the trademark deal had been unwound.
+
+96
+00:05:41,723 --> 00:05:44,027
+The partnership interests went back.
+
+97
+00:05:44,583 --> 00:05:46,701
+On the thirteenth, more changes.
+
+98
+00:05:46,701 --> 00:05:50,343
+The high-vote shares would carry ten votes, not twenty.
+
+99
+00:05:50,849 --> 00:05:55,790
+Neumann would hand the company any profits from his real estate deals with it.
+
+100
+00:05:55,790 --> 00:05:59,020
+And no member of his family would sit on the board.
+
+101
+00:05:59,516 --> 00:06:01,418
+The valuation kept falling.
+
+102
+00:06:01,418 --> 00:06:04,798
+Fortune reported the company was now expected to
+
+103
+00:06:04,798 --> 00:06:08,037
+be worth as little as fifteen billion dollars.
+
+104
+00:06:08,037 --> 00:06:11,206
+By the end of the month, CNBC reported public
+
+105
+00:06:11,206 --> 00:06:14,586
+investors were looking at as low as ten billion.
+
+106
+00:06:15,216 --> 00:06:17,947
+On Tuesday the twenty-fourth of September,
+
+107
+00:06:17,947 --> 00:06:20,548
+Neumann stepped down as chief executive.
+
+108
+00:06:21,116 --> 00:06:24,097
+His statement: The scrutiny directed toward
+
+109
+00:06:24,097 --> 00:06:26,871
+me has become a significant distraction.
+
+110
+00:06:27,449 --> 00:06:29,814
+Two executives, Artie Minson and
+
+111
+00:06:29,814 --> 00:06:33,434
+Sebastian Gunningham, became co-chief executives.
+
+112
+00:06:34,016 --> 00:06:37,856
+Six days later, on the thirtieth, they pulled the listing.
+
+113
+00:06:38,349 --> 00:06:42,281
+Their words: We have decided to postpone our IPO to focus
+
+114
+00:06:42,281 --> 00:06:46,558
+on our core business, the fundamentals of which remain strong.
+
+115
+00:06:47,116 --> 00:06:48,030
+Chapter five.
+
+116
+00:06:48,030 --> 00:06:48,803
+The rescue.
+
+117
+00:06:48,803 --> 00:06:52,599
+When a listing collapses, who pays, and who gets paid?
+
+118
+00:06:53,083 --> 00:06:57,157
+On the twenty-third of October, SoftBank announced its rescue.
+
+119
+00:06:57,649 --> 00:07:00,226
+Five billion dollars of new financing.
+
+120
+00:07:00,226 --> 00:07:03,549
+A tender offer of up to three billion dollars for
+
+121
+00:07:03,549 --> 00:07:08,024
+existing shareholders, at nineteen dollars nineteen cents a share.
+
+122
+00:07:08,024 --> 00:07:12,024
+And a one-and-a-half-billion-dollar commitment, paid early.
+
+123
+00:07:12,583 --> 00:07:15,265
+SoftBank would own about eighty per cent.
+
+124
+00:07:15,265 --> 00:07:18,274
+Neumann would become a board observer, and the
+
+125
+00:07:18,274 --> 00:07:21,413
+board would take voting control over his shares.
+
+126
+00:07:21,983 --> 00:07:27,074
+The Wall Street Journal reported, and Fortune repeated, that the deal could hand
+
+127
+00:07:27,074 --> 00:07:32,229
+Neumann a windfall of nearly one point seven billion dollars, including the right
+
+128
+00:07:32,229 --> 00:07:36,874
+to sell nine hundred and seventy million dollars of shares in the tender.
+
+129
+00:07:37,516 --> 00:07:41,048
+Two weeks later, SoftBank put its own number on WeWork.
+
+130
+00:07:41,048 --> 00:07:44,001
+That was the line from the start of this film.
+
+131
+00:07:44,516 --> 00:07:49,956
+Then, in April twenty twenty, SoftBank ended the three-billion-dollar tender.
+
+132
+00:07:50,449 --> 00:07:54,329
+It said conditions had not been met, including antitrust
+
+133
+00:07:54,329 --> 00:07:58,348
+approvals, the pandemic, and what it called multiple, new,
+
+134
+00:07:58,348 --> 00:08:02,366
+and significant pending criminal and civil investigations.
+
+135
+00:08:02,366 --> 00:08:05,138
+Those were investigations, not findings.
+
+136
+00:08:05,783 --> 00:08:10,357
+In its November twenty nineteen release, SoftBank had also said it
+
+137
+00:08:10,357 --> 00:08:14,931
+expected to book a valuation loss of four hundred and ninety-seven
+
+138
+00:08:14,931 --> 00:08:19,020
+point seven billion yen in its own parent-company accounts.
+
+139
+00:08:19,649 --> 00:08:22,224
+By then, SoftBank said it had committed
+
+140
+00:08:22,224 --> 00:08:25,194
+more than fourteen billion dollars to WeWork.
+
+141
+00:08:25,749 --> 00:08:26,649
+Chapter six.
+
+142
+00:08:26,649 --> 00:08:27,848
+Bankrupt anyway.
+
+143
+00:08:27,848 --> 00:08:29,122
+Neumann was gone.
+
+144
+00:08:29,122 --> 00:08:31,296
+So why did WeWork still fail?
+
+145
+00:08:31,783 --> 00:08:36,753
+WeWork did reach the stock market in the end, in October twenty twenty-one.
+
+146
+00:08:37,249 --> 00:08:41,383
+Two years later, on the sixth of November twenty twenty-three,
+
+147
+00:08:41,383 --> 00:08:45,716
+it filed for Chapter eleven bankruptcy protection, in New Jersey.
+
+148
+00:08:46,283 --> 00:08:51,595
+Holders of about ninety-two per cent of its secured notes backed the plan.
+
+149
+00:08:52,083 --> 00:08:54,621
+Fortune later reported that it went in
+
+150
+00:08:54,621 --> 00:08:57,627
+with nearly nineteen billion dollars of debt.
+
+151
+00:08:58,183 --> 00:09:00,794
+At the time, WeWork had seven hundred
+
+152
+00:09:00,794 --> 00:09:04,534
+and seventy-seven locations in thirty-nine countries.
+
+153
+00:09:05,116 --> 00:09:08,010
+It asked the court for the power to reject
+
+154
+00:09:08,010 --> 00:09:11,938
+leases at locations it said were largely non-operational.
+
+155
+00:09:12,516 --> 00:09:16,855
+Its chief executive, David Tolley, said: Now is the time for us
+
+156
+00:09:16,855 --> 00:09:21,813
+to pull the future forward by aggressively addressing our legacy leases.
+
+157
+00:09:22,383 --> 00:09:23,408
+Legacy leases.
+
+158
+00:09:23,408 --> 00:09:27,874
+Our analysis: the same kind of obligation the twenty nineteen
+
+159
+00:09:27,874 --> 00:09:31,974
+filing had put at forty-seven point two billion dollars.
+
+160
+00:09:32,549 --> 00:09:36,709
+Neumann, watching from outside, called the filing disappointing.
+
+161
+00:09:37,216 --> 00:09:38,166
+Chapter seven.
+
+162
+00:09:38,166 --> 00:09:39,115
+What was left.
+
+163
+00:09:39,115 --> 00:09:41,760
+And what does Neumann say about it now?
+
+164
+00:09:42,249 --> 00:09:46,506
+WeWork came out of bankruptcy in June twenty twenty-four, as
+
+165
+00:09:46,506 --> 00:09:50,904
+a private company, with Yardi Systems taking a majority stake.
+
+166
+00:09:51,483 --> 00:09:54,642
+It said it had shed more than four billion dollars
+
+167
+00:09:54,642 --> 00:09:58,054
+of debt, and cut its future lease obligations in half.
+
+168
+00:09:58,616 --> 00:10:01,394
+It left a hundred and seventy locations,
+
+169
+00:10:01,394 --> 00:10:05,075
+keeping about six hundred, in thirty-seven countries.
+
+170
+00:10:05,649 --> 00:10:08,841
+A new chief executive, John Santora, arrived
+
+171
+00:10:08,841 --> 00:10:12,105
+from the property firm Cushman and Wakefield.
+
+172
+00:10:12,683 --> 00:10:16,491
+Neumann had tried to buy WeWork back during the bankruptcy.
+
+173
+00:10:16,491 --> 00:10:17,717
+He did not succeed.
+
+174
+00:10:18,216 --> 00:10:23,047
+He now runs Flow, a residential property start-up he launched in twenty
+
+175
+00:10:23,047 --> 00:10:28,559
+twenty-two with three hundred and fifty million dollars from Andreessen Horowitz.
+
+176
+00:10:29,116 --> 00:10:33,169
+And on the podcast this September, he said he has no regrets.
+
+177
+00:10:33,683 --> 00:10:34,616
+Our analysis.
+
+178
+00:10:34,616 --> 00:10:39,997
+This is our reading of the record, not a finding by any court or regulator.
+
+179
+00:10:40,483 --> 00:10:45,636
+The filing did not reveal a crime, and no court has found that it broke the law.
+
+180
+00:10:45,636 --> 00:10:47,181
+It revealed a structure.
+
+181
+00:10:47,683 --> 00:10:52,259
+In private, that structure was valued at forty-seven billion dollars.
+
+182
+00:10:52,259 --> 00:10:55,841
+Once it was written out for public investors, SoftBank
+
+183
+00:10:55,841 --> 00:10:58,561
+itself later put it at seven point eight.
+
+184
+00:10:59,116 --> 00:11:02,651
+Our verdict: WeWork was not brought down by a scandal.
+
+185
+00:11:02,651 --> 00:11:06,775
+It was brought down by its own prospectus, once people read it.
+
+186
+00:11:07,283 --> 00:11:12,238
+For another founder whose company's value rested on belief, watch our
+
+187
+00:11:12,238 --> 00:11:17,408
+Theranos episode: what the jury actually decided about Elizabeth Holmes.
+
+188
+00:11:17,983 --> 00:11:19,883
+Next Saturday: Barings Bank.
+
+189
+00:11:19,883 --> 00:11:22,531
+How did one trader in Singapore break a
+
+190
+00:11:22,531 --> 00:11:25,382
+bank that was more than two centuries old?
+
+191
+00:11:25,949 --> 00:11:29,150
+Every fact here is sourced in the description.
+
+192
+00:11:29,150 --> 00:11:32,072
+Subscribe so the next case file finds you.
