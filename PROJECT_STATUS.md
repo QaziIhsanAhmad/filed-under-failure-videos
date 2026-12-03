@@ -1,6 +1,6 @@
 # PROJECT_STATUS — Filed Under Failure
 
-_Last updated: 2026-12-03 06:30 PKT (monitor: channel removed)_
+_Last updated: 2026-12-03 PKT (production: 013 built; channel reinstated)_
 
 ## Goal
 Faceless business-collapse documentary channel. Daily Short + weekly long episode, free tools only, hands-off, reach YPP honestly.
@@ -27,6 +27,7 @@ Faceless business-collapse documentary channel. Daily Short + weekly long episod
 - 006 self-checked 26 Oct (6 fixes, see notes.factcheck_log); status still "scripted" → tonight's run (23:02 PKT) must run the independent fact-check before rendering.
 
 ## In progress
+- 3 Dec (production): CHANNEL REINSTATED: YouTube appeal email 3 Dec 08:54 PKT ('appeal was successful'); channel check OK again 18:50 PKT. 013 WeWork (Adam Neumann through-line; S-1 related-party section, S-1/A, SoftBank $7.8bn fair value; peg Neumann on Diary of a CEO Sept 2026) researched, independently fact-checked (~115 claims, 7 fixes), built (11.5 min, -14.5 LUFS, 63 MB, WEWORK $47BN->$7.8BN thumbnail, 3 Shorts 32-33 s), pushed to 013/; ledger 013-ep + 013-a Sat 12 Dec, 013-b Tue 15, 013-c Thu 17 Dec (api, planned). ops.json for 013 once videoIds exist (monitor). Pipeline shorts.py needed music/voice length pad fix (local). Image scenes not supported yet. Next: e014 Barings (Sat 19 Dec).
 - 30 Nov (production, manual fire): 012 BHS kept with person angle (Chappell through-line, Green; 2024 High Court judgments EWHC 1417/2166 £110.23m, sentencing remarks, TPR s89; peg: liquidators v Parladorio trial Oct 2026). Independently fact-checked (~112 claims, 13 fixes), built (12.1 min, -14.5 LUFS, 66 MB, BHS/£1 price-tag thumbnail, 3 Shorts 34–40 s), pushed to 012/; ledger 012-ep + 012-a Sat 5 Dec, 012-b Tue 8 Dec, 012-c Thu 10 Dec (api, planned). yt/ops.json for 012 (pl-012, Full Episodes, 'Full episode ▶' links) once videoIds exist (monitor). Re-check Parladorio verdict before 5 Dec. Image scenes not supported yet. Tonight's 23:02 run: 012 done, nothing to redo; next e013 WeWork (Sat 12 Dec).
 - 30 Nov (growth review): weekly-2026-11-30 + playbook v12 saved. Balwani Shorts only uploads >=2x median (11 & 16 views vs 3); search = 100/121 views (28 d), Shorts feed ~0. FTX ep 0 views. Swapped e014 Monarch <-> e018 Barings (Leeson, Sat 19 Dec). Experiment x6: name-first Shorts titles (from e012). GAP Sat 5 Dec e012 -> production fired 09:49 PKT (accepted). YPP page unreachable; thresholds unchanged.
 - 26 Nov (production): 011 Thomas Cook (NAO: who paid, DfT est. £83m; Fankhauser before MPs) researched, independently fact-checked (~20 fixes), built (11.2 min, -14.6 LUFS, 62 MB, name-hero thumbnail via yt/thumb_hero.py, 3 Shorts 30–40 s), pushed to 011/; ledger 011-ep + 011-a Sat 28 Nov, 011-b Tue 1 Dec, 011-c Thu 3 Dec (api, planned — verify scheduled after Make run Fri 27 Nov). yt/ops.json for 011 once videoIds exist (monitor). Cold-open scenes 4–7 s (≤3 s rule not met by TTS sentence lengths). Image scenes not supported yet. Next: e012 BHS (Sat 5 Dec) needs person angle (Green/Chappell) or swap.

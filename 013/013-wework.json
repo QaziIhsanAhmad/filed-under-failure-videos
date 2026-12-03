@@ -52,7 +52,9 @@
   "topic_check": "3 Dec 2026: kept WeWork (passes): person at centre (Adam Neumann, heavily searched) + news peg (Neumann on The Diary of a CEO, Sept 2026, Fortune 5 Oct 2026). Primary documents copycats skip: the S-1 related-party section (WE Holdings $5.9m trademark interests, $500m credit line / $380m drawn, $4.2m to Neumann-linked landlords, unanimous successor committee incl. Rebekah Neumann), the S-1/A unwinding, SoftBank's own $7.8bn fair value (6 Nov 2019) and tender-termination notice. Hook: filing to postponement = 47 days.",
   "legal": "No court or regulator finding of wrongdoing: stated explicitly. SoftBank's 'investigations' language labelled as investigations, not findings. $1.7bn windfall labelled as WSJ-reported via Fortune. Neumann's 2016 car-ride story labelled as his account. 'Our analysis' scenes labelled.",
   "links": "Related: 003 Theranos (https://youtu.be/vdXslodih6A). Next: 014 Barings Bank (Sat 19 Dec).",
-  "image_scenes": "not supported yet"
+  "image_scenes": "not supported yet",
+  "ledger": "013-ep + 013-a Sat 12 Dec, 013-b Tue 15 Dec, 013-c Thu 17 Dec 21:00 PKT (lane api, planned). ops.json (pl-013, Full Episodes, 'Full episode ▶' links) once videoIds exist (monitor).",
+  "build": "3 Dec 2026: 11.5 min, -14.5 LUFS, 63 MB; thumbnail thumb013 (WEWORK name 25% height, $47BN struck -> $7.8BN, S-1 excerpt); Shorts 33.4/31.8/33.4 s, 1080x1920."
  },
  "scenes": [
   {
