@@ -1,0 +1,1535 @@
+{
+ "slug": "013-wework",
+ "title": "Adam Neumann's WeWork: From $47bn to $7.8bn in 9 Months",
+ "voice": "bm_george",
+ "speed": 0.95,
+ "summary": "WeWork collapse explained from Adam Neumann's own IPO filing: how a company valued at $47bn in January 2019 was worth $7.8bn on SoftBank's books by that September.\n\nIn August 2019 The We Company filed its Form S-1. It disclosed a 2018 net loss of $1.93bn on $1.82bn of revenue, $47.2bn of future lease payments, 20-vote shares giving Adam Neumann majority control, a $5.9m deal for the \"we\" trademarks with WE Holdings, and a personal credit line of up to $500m. Forty-seven days later Neumann had stepped down as CEO and the IPO was postponed. We follow the paperwork through SoftBank's rescue, the cancelled tender, the 2023 Chapter 11 filing and the 2024 exit, to Neumann's own account in 2026. Quotes are those of the people and bodies cited; reported figures are labelled; 'Our analysis' is our own reading.\n\nAnother founder whose company's value rested on belief: https://youtu.be/vdXslodih6A\nSubscribe for the next case file: https://www.youtube.com/@FiledUnderFailure-d6j?sub_confirmation=1",
+ "thumb": [
+  "WEWORK",
+  "$47BN → $7.8BN",
+  "WEWORK"
+ ],
+ "tags": [
+  "WeWork",
+  "WeWork collapse",
+  "Adam Neumann",
+  "WeWork IPO",
+  "WeWork explained",
+  "SoftBank",
+  "Masayoshi Son",
+  "business documentary"
+ ],
+ "sources": [
+  "SEC, The We Company, Form S-1 (14 Aug 2019): https://www.sec.gov/Archives/edgar/data/1533523/000119312519220499/d781982ds1.htm",
+  "SEC, The We Company, Form S-1/A (3 Sep 2019): https://www.sec.gov/Archives/edgar/data/1533523/000119312519236798/d781982ds1a.htm",
+  "Fortune, WeWork cuts power of founder Adam Neumann (13 Sep 2019): https://fortune.com/2019/09/13/wework-cuts-power-of-founder-adam-neumann-to-get-its-ipo-back-on-track/",
+  "NPR, WeWork CEO steps down as IPO stalls (24 Sep 2019): https://www.npr.org/2019/09/24/763913318/wework-ceo-steps-down-as-ipo-stalls",
+  "CNBC, WeWork to withdraw IPO prospectus (30 Sep 2019): https://www.cnbc.com/2019/09/30/wework-says-it-will-file-request-to-withdraw-its-ipo-prospectus-after-roadshow-management-turmoil.html",
+  "SoftBank Group, Significant Funding to WeWork (23 Oct 2019): https://group.softbank/en/news/press/20191023",
+  "Fortune, The latest on the WeWork saga, citing the WSJ (23 Oct 2019): https://fortune.com/2019/10/23/the-latest-on-the-wework-saga-term-sheet/",
+  "SoftBank Group, valuation loss on WeWork (6 Nov 2019): https://group.softbank/en/news/press/20191106",
+  "SoftBank Group, end of WeWork tender offer (2 Apr 2020): https://group.softbank/en/news/press/20200402_0",
+  "WeWork, Chapter 11 announcement (6 Nov 2023): https://www.wework.com/newsroom/wework-takes-strategic-action-to-significantly-strengthen-balance-sheet-and-further-streamline-real-estate-footprint",
+  "AP via PBS NewsHour, WeWork files for bankruptcy (7 Nov 2023): https://www.pbs.org/newshour/nation/wework-files-for-bankruptcy-in-stunning-turn-for-company-once-valued-at-nearly-50-billion",
+  "AP via NY1, WeWork has emerged from bankruptcy (12 Jun 2024): https://ny1.com/nyc/all-boroughs/ap-top-news/2024/06/12/wework-has-emerged-from-bankruptcy-whats-next-for-the-co-working-office-space-provider",
+  "Fortune, Adam Neumann on the car ride with Masayoshi Son (5 Oct 2026): https://fortune.com/2026/10/05/adam-neumann-car-ride-with-masayoshi-son-wework-collapse/"
+ ],
+ "altered": {
+  "disclose": false,
+  "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
+ },
+ "notes": {
+  "status": "scripted 3 Dec 2026",
+  "alt_titles": [
+   "WeWork: The IPO Filing That Exposed Adam Neumann",
+   "Adam Neumann and WeWork: 47 Days From Filing to Failure"
+  ],
+  "thumbnails": {
+   "A": "Name hero 'WEWORK' giant white (~30% height) across the top; below, huge amber '$47BN' struck through with a thick red bar and red '$7.8BN' beside it; small cream S-1 excerpt bottom-right with one highlighted line 'elevate the world's consciousness'. Deep navy-to-black, no price tag or departure board (varies from 011/012).",
+   "B": "'ADAM NEUMANN' top; a red '20 VOTES' rubber stamp over a share certificate."
+  },
+  "topic_check": "3 Dec 2026: kept WeWork (passes): person at centre (Adam Neumann, heavily searched) + news peg (Neumann on The Diary of a CEO, Sept 2026, Fortune 5 Oct 2026). Primary documents copycats skip: the S-1 related-party section (WE Holdings $5.9m trademark interests, $500m credit line / $380m drawn, $4.2m to Neumann-linked landlords, unanimous successor committee incl. Rebekah Neumann), the S-1/A unwinding, SoftBank's own $7.8bn fair value (6 Nov 2019) and tender-termination notice. Hook: filing to postponement = 47 days.",
+  "legal": "No court or regulator finding of wrongdoing: stated explicitly. SoftBank's 'investigations' language labelled as investigations, not findings. $1.7bn windfall labelled as WSJ-reported via Fortune. Neumann's 2016 car-ride story labelled as his account. 'Our analysis' scenes labelled.",
+  "links": "Related: 003 Theranos (https://youtu.be/vdXslodih6A). Next: 014 Barings Bank (Sat 19 Dec).",
+  "image_scenes": "not supported yet"
+ },
+ "scenes": [
+  {
+   "say": "Forty-seven billion dollars in January. Seven point eight billion by September. What happened?",
+   "visual": {
+    "type": "document",
+    "header": "SoftBank Group, 6 Nov 2019",
+    "title": "WeWork",
+    "lines": [
+     "SB WW Holdings invested $4.5 billion",
+     "!fair value of WeWork's entire equity decreased to $7.8 billion"
+    ],
+    "stamp": "SEP 30, 2019",
+    "src": "SoftBank Group, 6 Nov 2019; Fortune, 13 Sep 2019"
+   },
+   "src": "SoftBank Group, 6 Nov 2019; Fortune, 13 Sep 2019",
+   "pause": 0.15,
+   "chapter": "Cold open"
+  },
+  {
+   "say": "In between, WeWork published one document about itself.",
+   "visual": {
+    "type": "document",
+    "header": "SEC Form S-1",
+    "title": "The We Company",
+    "lines": [
+     "As filed on August 14, 2019",
+     "!Our mission is to elevate the world's consciousness."
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.15
+  },
+  {
+   "say": "By the end, you'll see the exact lines in it that changed everything.",
+   "visual": {
+    "type": "stats",
+    "title": "What WeWork was said to be worth",
+    "items": [
+     [
+      "$47bn",
+      "Jan 2019, SoftBank investment"
+     ],
+     [
+      "$7.8bn",
+      "30 Sep 2019, SoftBank's fair value"
+     ]
+    ],
+    "hi": 1,
+    "src": "Fortune, 13 Sep 2019; SoftBank Group, 6 Nov 2019"
+   },
+   "src": "Fortune, 13 Sep 2019; SoftBank Group, 6 Nov 2019",
+   "pause": 0.15
+  },
+  {
+   "say": "It said one man, Adam Neumann, would control a majority of the votes.",
+   "visual": {
+    "type": "stat",
+    "value": "20 votes",
+    "label": "per high-vote share; Class A shares had one",
+    "red": true,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.15
+  },
+  {
+   "say": "It showed a net loss of one point nine billion dollars in a single year.",
+   "visual": {
+    "type": "bars",
+    "title": "2018",
+    "items": [
+     [
+      "Revenue",
+      1822,
+      "$1.82bn"
+     ],
+     [
+      "Net loss",
+      1927,
+      "$1.93bn"
+     ]
+    ],
+    "hi": 1,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.15
+  },
+  {
+   "say": "And forty-seven point two billion dollars of lease payments still to come.",
+   "visual": {
+    "type": "stat",
+    "value": "$47.2bn",
+    "label": "future minimum lease payments under signed leases",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.15
+  },
+  {
+   "say": "Forty-seven days later, Neumann was out as chief executive and the listing was off.",
+   "visual": {
+    "type": "timeline",
+    "date": "14 Aug → 30 Sep 2019",
+    "text": "Filing to postponement: 47 days",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019; NPR, 24 Sep 2019; CNBC, 30 Sep 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019; NPR, 24 Sep 2019; CNBC, 30 Sep 2019",
+   "pause": 0.15
+  },
+  {
+   "say": "Today: what the filing said, how fast it unravelled, and who paid when WeWork went bankrupt anyway.",
+   "visual": {
+    "type": "list",
+    "title": "In this case file",
+    "items": [
+     "A car ride and a valuation",
+     "The filing",
+     "Adam's company",
+     "Forty-seven days",
+     "The rescue",
+     "Bankrupt anyway"
+    ],
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.3
+  },
+  {
+   "say": "Chapter one. The ride. Why did a fast-growing office company stop trying to make a profit?",
+   "visual": {
+    "type": "chapter",
+    "n": 1,
+    "text": "The ride",
+    "src": "Fortune, 5 Oct 2026"
+   },
+   "src": "Fortune, 5 Oct 2026",
+   "pause": 0.35,
+   "chapter": "The ride"
+  },
+  {
+   "say": "WeWork signed long leases on office buildings, and rented the space out to members on shorter terms.",
+   "visual": {
+    "type": "document",
+    "header": "SEC Form S-1",
+    "title": "The business",
+    "lines": [
+     "Long-term leases with landlords",
+     "!Space sold to members on flexible terms"
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "In September twenty twenty-six, on the podcast The Diary of a CEO, Neumann traced the fall to a car ride in twenty sixteen with SoftBank's Masayoshi Son.",
+   "visual": {
+    "type": "timeline",
+    "date": "2016",
+    "text": "A car ride with Masayoshi Son, in Neumann's account",
+    "src": "Fortune, 5 Oct 2026"
+   },
+   "src": "Fortune, 5 Oct 2026",
+   "pause": 0.35
+  },
+  {
+   "say": "The night before, he says, WeWork's board had agreed he would raise three to four hundred million dollars, slow growth, turn a profit, and go public.",
+   "visual": {
+    "type": "list",
+    "title": "The plan, as Neumann tells it",
+    "items": [
+     "Raise $300m to $400m",
+     "Slow growth",
+     "Turn a profit",
+     "Go public"
+    ],
+    "src": "Fortune, 5 Oct 2026"
+   },
+   "src": "Fortune, 5 Oct 2026",
+   "pause": 0.35
+  },
+  {
+   "say": "After a ride of about half an hour, Son offered around four billion. Neumann remembers it as four point two, to be exact.",
+   "visual": {
+    "type": "stat",
+    "value": "$4.2bn",
+    "label": "SoftBank's offer, as Neumann recalls it",
+    "src": "Fortune, 5 Oct 2026"
+   },
+   "src": "Fortune, 5 Oct 2026",
+   "pause": 0.35
+  },
+  {
+   "say": "His words: I forgot what we were all about. It suddenly became about the money.",
+   "visual": {
+    "type": "quote",
+    "text": "It suddenly became about the money.",
+    "by": "Adam Neumann, The Diary of a CEO, 2026",
+    "src": "Fortune, 5 Oct 2026"
+   },
+   "src": "Fortune, 5 Oct 2026",
+   "pause": 0.35
+  },
+  {
+   "say": "That is his account, ten years later. The paperwork shows what happened next.",
+   "visual": {
+    "type": "title",
+    "kicker": "Neumann's account",
+    "text": "Now the paperwork",
+    "sub": "What the filings show",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "In January twenty nineteen, SoftBank invested again, at a valuation of forty-seven billion dollars.",
+   "visual": {
+    "type": "stat",
+    "value": "$47bn",
+    "label": "valuation of SoftBank's January 2019 investment",
+    "src": "Fortune, 13 Sep 2019"
+   },
+   "src": "Fortune, 13 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "That August, the company, reorganised as The We Company, filed to sell its shares on the stock market.",
+   "visual": {
+    "type": "timeline",
+    "date": "14 Aug 2019",
+    "text": "The We Company files its Form S-1 with the SEC",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter two. The filing. What does a company say when the law makes it show its numbers?",
+   "visual": {
+    "type": "chapter",
+    "n": 2,
+    "text": "The filing",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35,
+   "chapter": "The filing"
+  },
+  {
+   "say": "The prospectus went to the US Securities and Exchange Commission on the fourteenth of August. Its mission statement came early.",
+   "visual": {
+    "type": "document",
+    "header": "SEC Form S-1, page 1",
+    "title": "The We Company",
+    "lines": [
+     "As filed with the Securities and Exchange Commission on August 14, 2019"
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Our mission is to elevate the world's consciousness.",
+   "visual": {
+    "type": "quote",
+    "text": "Our mission is to elevate the world's consciousness.",
+    "by": "The We Company, Form S-1",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Then the numbers. Revenue had roughly doubled every year: from four hundred and thirty-six million dollars in twenty sixteen to one point eight billion in twenty eighteen.",
+   "visual": {
+    "type": "line",
+    "title": "Revenue",
+    "points": [
+     [
+      "2016",
+      436,
+      "$436m"
+     ],
+     [
+      "2017",
+      886,
+      "$886m"
+     ],
+     [
+      "2018",
+      1822,
+      "$1.82bn"
+     ]
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "The net loss grew just as fast: four hundred and thirty million, then nine hundred and thirty-three million, then one point nine billion.",
+   "visual": {
+    "type": "bars",
+    "title": "Net loss",
+    "items": [
+     [
+      "2016",
+      430,
+      "$430m"
+     ],
+     [
+      "2017",
+      933,
+      "$933m"
+     ],
+     [
+      "2018",
+      1927,
+      "$1.93bn"
+     ]
+    ],
+    "hi": 2,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "In twenty eighteen, WeWork lost more than its entire revenue.",
+   "visual": {
+    "type": "stats",
+    "title": "2018",
+    "items": [
+     [
+      "$1.82bn",
+      "revenue"
+     ],
+     [
+      "$1.93bn",
+      "net loss"
+     ]
+    ],
+    "hi": 1,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "The first half of twenty nineteen: one and a half billion dollars of revenue, and a net loss of nine hundred and five million.",
+   "visual": {
+    "type": "stats",
+    "title": "Six months to 30 June 2019",
+    "items": [
+     [
+      "$1.54bn",
+      "revenue"
+     ],
+     [
+      "$905m",
+      "net loss"
+     ]
+    ],
+    "hi": 1,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "The filing put it plainly: We incurred net losses in the years ended December thirty-first, twenty sixteen, twenty seventeen and twenty eighteen.",
+   "visual": {
+    "type": "document",
+    "header": "SEC Form S-1, risk factors",
+    "title": "Losses",
+    "lines": [
+     "!We incurred net losses in the years ended December 31, 2016, 2017 and 2018"
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "And underneath it all were the leases. Future minimum lease payments under signed leases: forty-seven point two billion dollars.",
+   "visual": {
+    "type": "stat",
+    "value": "$47.2bn",
+    "label": "future undiscounted minimum lease payments",
+    "red": true,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Our analysis: that is almost exactly the January valuation. One number was what investors hoped WeWork was worth. The other was what it had promised its landlords.",
+   "visual": {
+    "type": "stats",
+    "title": "Our analysis: two numbers",
+    "items": [
+     [
+      "$47bn",
+      "valuation, Jan 2019"
+     ],
+     [
+      "$47.2bn",
+      "lease payments owed"
+     ]
+    ],
+    "hi": 1,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019; Fortune, 13 Sep 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019; Fortune, 13 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter three. Adam's company. After the shares were sold, who would really be in charge?",
+   "visual": {
+    "type": "chapter",
+    "n": 3,
+    "text": "Adam's company",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35,
+   "chapter": "Adam's company"
+  },
+  {
+   "say": "The filing gave the high-vote shares twenty votes each. An ordinary Class A share carried one.",
+   "visual": {
+    "type": "stats",
+    "title": "Votes per share",
+    "items": [
+     [
+      "20",
+      "Class B and C, high-vote"
+     ],
+     [
+      "1",
+      "Class A"
+     ]
+    ],
+    "hi": 0,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Its words: Adam Neumann will control a majority of our voting stock upon completion of this offering.",
+   "visual": {
+    "type": "quote",
+    "text": "Adam Neumann will control a majority of our voting stock upon completion of this offering.",
+    "by": "The We Company, Form S-1",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "If a new chief executive were ever needed, the choice had to be unanimous, by a committee that included his wife, Rebekah Neumann, a co-founder and the company's Chief Brand and Impact Officer.",
+   "visual": {
+    "type": "document",
+    "header": "SEC Form S-1, related party transactions",
+    "title": "Choosing a successor",
+    "lines": [
+     "Selection of a CEO requires unanimous approval of the committee",
+     "!Committee includes Rebekah Neumann"
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Then there was the name. In July twenty nineteen, an entity in the filing's Neumann section, WE Holdings, assigned the company its rights to the 'we' family of trademarks.",
+   "visual": {
+    "type": "document",
+    "header": "SEC Form S-1, related party transactions",
+    "title": "The \"we\" trademarks",
+    "lines": [
+     "In July 2019, WE Holdings LLC assigned residual rights related to \"we\" family trademarks to the Company"
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "In return, WE Holdings received partnership interests worth about five point nine million dollars.",
+   "visual": {
+    "type": "stat",
+    "value": "$5.9m",
+    "label": "fair value of the interests issued for the \"we\" trademarks",
+    "red": true,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "The company also leased four properties from landlord entities in which Neumann had an ownership interest. In the first half of twenty nineteen it paid them four point two million dollars.",
+   "visual": {
+    "type": "stat",
+    "value": "$4.2m",
+    "label": "paid to Neumann-linked landlord entities, Jan to Jun 2019",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Neumann had borrowed, too. Lenders, including affiliates of the banks underwriting the listing, had given him a personal credit line of up to five hundred million dollars, backed by a pledge agreement.",
+   "visual": {
+    "type": "document",
+    "header": "SEC Form S-1",
+    "title": "Adam's credit line",
+    "lines": [
+     "Line of credit of up to $500 million to Adam Neumann",
+     "!Secured under a security and pledge agreement"
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "If he defaulted, the filing said, the lenders could foreclose on his shares and sell them.",
+   "visual": {
+    "type": "quote",
+    "text": "may exercise their rights under the loan agreement to foreclose on and sell the amount of shares",
+    "by": "The We Company, Form S-1",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "About three hundred and eighty million dollars of it was outstanding at the end of July.",
+   "visual": {
+    "type": "stats",
+    "title": "The credit line, 31 July 2019",
+    "items": [
+     [
+      "$500m",
+      "limit"
+     ],
+     [
+      "$380m",
+      "outstanding"
+     ]
+    ],
+    "hi": 1,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Separately, it said JPMorgan Chase Bank had made loans and extended credit to Neumann totalling ninety-seven and a half million dollars. And back in June twenty sixteen, the company itself had lent him seven million, repaid in November twenty seventeen.",
+   "visual": {
+    "type": "stats",
+    "title": "Other loans to Neumann",
+    "items": [
+     [
+      "$97.5m",
+      "JPMorgan Chase Bank, various lending"
+     ],
+     [
+      "$7m",
+      "from WeWork, 2016, repaid 2017"
+     ]
+    ],
+    "hi": 0,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "And his pay? The filing says Adam earned no salary in twenty eighteen, and only one dollar in twenty seventeen.",
+   "visual": {
+    "type": "quote",
+    "text": "Adam earned no salary in 2018 and only earned $1 in 2017.",
+    "by": "The We Company, Form S-1",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Every one of these details came from the company's own filing.",
+   "visual": {
+    "type": "list",
+    "title": "In the company's own words",
+    "items": [
+     "20 votes a share, majority control",
+     "Wife on the successor committee",
+     "$5.9m for the \"we\" trademarks",
+     "$500m credit line, $380m drawn"
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter four. Forty-seven days. How long can a forty-seven-billion-dollar story survive its own paperwork?",
+   "visual": {
+    "type": "chapter",
+    "n": 4,
+    "text": "Forty-seven days",
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019; CNBC, 30 Sep 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019; CNBC, 30 Sep 2019",
+   "pause": 0.35,
+   "chapter": "Forty-seven days"
+  },
+  {
+   "say": "On the third of September, an amended filing said the trademark deal had been unwound. The partnership interests went back.",
+   "visual": {
+    "type": "document",
+    "header": "SEC Form S-1/A, 3 Sep 2019",
+    "title": "Amendment",
+    "lines": [
+     "!the issuance to WE Holdings LLC of the partnership interests was unwound"
+    ],
+    "stamp": "UNWOUND",
+    "src": "SEC Form S-1/A, The We Company, 3 Sep 2019"
+   },
+   "src": "SEC Form S-1/A, The We Company, 3 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "On the thirteenth, more changes. The high-vote shares would carry ten votes, not twenty.",
+   "visual": {
+    "type": "stats",
+    "title": "Votes per high-vote share",
+    "items": [
+     [
+      "20",
+      "14 Aug filing"
+     ],
+     [
+      "10",
+      "13 Sep changes"
+     ]
+    ],
+    "hi": 1,
+    "src": "Fortune, 13 Sep 2019"
+   },
+   "src": "Fortune, 13 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Neumann would hand the company any profits from his real estate deals with it. And no member of his family would sit on the board.",
+   "visual": {
+    "type": "list",
+    "title": "13 September changes",
+    "items": [
+     "Ten votes a share, not twenty",
+     "Real estate profits handed to the company",
+     "No Neumann family member on the board",
+     "Share sales capped at 10% in years two and three"
+    ],
+    "src": "Fortune, 13 Sep 2019"
+   },
+   "src": "Fortune, 13 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "The valuation kept falling. Fortune reported the company was now expected to be worth as little as fifteen billion dollars. By the end of the month, CNBC reported public investors were looking at as low as ten billion.",
+   "visual": {
+    "type": "bars",
+    "title": "What WeWork was said to be worth, 2019",
+    "items": [
+     [
+      "January: SoftBank investment",
+      47,
+      "$47bn"
+     ],
+     [
+      "13 Sep: expected IPO value",
+      15,
+      "$15bn"
+     ],
+     [
+      "30 Sep: investors' view, as low as",
+      10,
+      "$10bn"
+     ]
+    ],
+    "hi": 2,
+    "src": "Fortune, 13 Sep 2019; CNBC, 30 Sep 2019"
+   },
+   "src": "Fortune, 13 Sep 2019; CNBC, 30 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "On Tuesday the twenty-fourth of September, Neumann stepped down as chief executive.",
+   "visual": {
+    "type": "timeline",
+    "date": "24 Sep 2019",
+    "text": "Neumann steps down as CEO; stays non-executive chairman",
+    "src": "NPR, 24 Sep 2019"
+   },
+   "src": "NPR, 24 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "His statement: The scrutiny directed toward me has become a significant distraction.",
+   "visual": {
+    "type": "quote",
+    "text": "The scrutiny directed toward me has become a significant distraction",
+    "by": "Adam Neumann, 24 Sep 2019",
+    "src": "NPR, 24 Sep 2019"
+   },
+   "src": "NPR, 24 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Two executives, Artie Minson and Sebastian Gunningham, became co-chief executives.",
+   "visual": {
+    "type": "document",
+    "header": "NPR, 24 Sep 2019",
+    "title": "New leadership",
+    "lines": [
+     "Artie Minson, co-president and CFO",
+     "Sebastian Gunningham, vice chairman",
+     "!Named co-CEOs"
+    ],
+    "src": "NPR, 24 Sep 2019"
+   },
+   "src": "NPR, 24 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Six days later, on the thirtieth, they pulled the listing.",
+   "visual": {
+    "type": "timeline",
+    "date": "30 Sep 2019",
+    "text": "IPO postponed, 47 days after the filing",
+    "src": "CNBC, 30 Sep 2019; SoftBank Group, 6 Nov 2019"
+   },
+   "src": "CNBC, 30 Sep 2019; SoftBank Group, 6 Nov 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Their words: We have decided to postpone our IPO to focus on our core business, the fundamentals of which remain strong.",
+   "visual": {
+    "type": "quote",
+    "text": "We have decided to postpone our IPO to focus on our core business, the fundamentals of which remain strong.",
+    "by": "WeWork co-CEOs, 30 Sep 2019",
+    "src": "CNBC, 30 Sep 2019"
+   },
+   "src": "CNBC, 30 Sep 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter five. The rescue. When a listing collapses, who pays, and who gets paid?",
+   "visual": {
+    "type": "chapter",
+    "n": 5,
+    "text": "The rescue",
+    "src": "SoftBank Group, 23 Oct 2019"
+   },
+   "src": "SoftBank Group, 23 Oct 2019",
+   "pause": 0.35,
+   "chapter": "The rescue"
+  },
+  {
+   "say": "On the twenty-third of October, SoftBank announced its rescue.",
+   "visual": {
+    "type": "timeline",
+    "date": "23 Oct 2019",
+    "text": "SoftBank announces significant funding to WeWork",
+    "src": "SoftBank Group, 23 Oct 2019"
+   },
+   "src": "SoftBank Group, 23 Oct 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Five billion dollars of new financing. A tender offer of up to three billion dollars for existing shareholders, at nineteen dollars nineteen cents a share. And a one-and-a-half-billion-dollar commitment, paid early.",
+   "visual": {
+    "type": "stats",
+    "title": "The rescue, 23 Oct 2019",
+    "items": [
+     [
+      "$5bn",
+      "new financing"
+     ],
+     [
+      "$3bn",
+      "tender offer, at $19.19"
+     ],
+     [
+      "$1.5bn",
+      "commitment accelerated"
+     ]
+    ],
+    "hi": 1,
+    "src": "SoftBank Group, 23 Oct 2019"
+   },
+   "src": "SoftBank Group, 23 Oct 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "SoftBank would own about eighty per cent. Neumann would become a board observer, and the board would take voting control over his shares.",
+   "visual": {
+    "type": "list",
+    "title": "The terms",
+    "items": [
+     "SoftBank: about 80% economic ownership",
+     "Neumann: board observer",
+     "Board takes voting control of his shares"
+    ],
+    "src": "SoftBank Group, 23 Oct 2019"
+   },
+   "src": "SoftBank Group, 23 Oct 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "The Wall Street Journal reported, and Fortune repeated, that the deal could hand Neumann a windfall of nearly one point seven billion dollars, including the right to sell nine hundred and seventy million dollars of shares in the tender.",
+   "visual": {
+    "type": "document",
+    "header": "Fortune, 23 Oct 2019, citing WSJ",
+    "title": "Neumann's exit",
+    "lines": [
+     "\"nearly $1.7 billion windfall\"",
+     "!Right to sell $970 million of shares"
+    ],
+    "stamp": "REPORTED",
+    "src": "Fortune, 23 Oct 2019 (citing WSJ)"
+   },
+   "src": "Fortune, 23 Oct 2019 (citing WSJ)",
+   "pause": 0.35
+  },
+  {
+   "say": "Two weeks later, SoftBank put its own number on WeWork. That was the line from the start of this film.",
+   "visual": {
+    "type": "document",
+    "header": "SoftBank Group, 6 Nov 2019",
+    "title": "WeWork",
+    "lines": [
+     "!the fair value of WeWork's entire equity decreased to $7.8 billion as of September 30, 2019"
+    ],
+    "stamp": "$7.8BN",
+    "src": "SoftBank Group, 6 Nov 2019"
+   },
+   "src": "SoftBank Group, 6 Nov 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Then, in April twenty twenty, SoftBank ended the three-billion-dollar tender.",
+   "visual": {
+    "type": "timeline",
+    "date": "2 Apr 2020",
+    "text": "SoftBank ends the $3bn tender offer",
+    "src": "SoftBank Group, 2 Apr 2020"
+   },
+   "src": "SoftBank Group, 2 Apr 2020",
+   "pause": 0.35
+  },
+  {
+   "say": "It said conditions had not been met, including antitrust approvals, the pandemic, and what it called multiple, new, and significant pending criminal and civil investigations. Those were investigations, not findings.",
+   "visual": {
+    "type": "quote",
+    "text": "multiple, new, and significant pending criminal and civil investigations",
+    "by": "SoftBank Group, 2 Apr 2020",
+    "src": "SoftBank Group, 2 Apr 2020"
+   },
+   "src": "SoftBank Group, 2 Apr 2020",
+   "pause": 0.35
+  },
+  {
+   "say": "In the same release, SoftBank said it expected to book a valuation loss of four hundred and ninety-seven point seven billion yen in its own parent-company accounts.",
+   "visual": {
+    "type": "stat",
+    "value": "¥497.7bn",
+    "label": "SoftBank's expected valuation loss (non-consolidated)",
+    "red": true,
+    "src": "SoftBank Group, 6 Nov 2019"
+   },
+   "src": "SoftBank Group, 6 Nov 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "By then, SoftBank said it had committed more than fourteen billion dollars to WeWork.",
+   "visual": {
+    "type": "stat",
+    "value": "$14.25bn",
+    "label": "committed to WeWork by SoftBank and the Vision Fund, by April 2020",
+    "red": true,
+    "src": "SoftBank Group, 2 Apr 2020"
+   },
+   "src": "SoftBank Group, 2 Apr 2020",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter six. Bankrupt anyway. Neumann was gone. So why did WeWork still fail?",
+   "visual": {
+    "type": "chapter",
+    "n": 6,
+    "text": "Bankrupt anyway",
+    "src": "WeWork press release, 6 Nov 2023"
+   },
+   "src": "WeWork press release, 6 Nov 2023",
+   "pause": 0.35,
+   "chapter": "Bankrupt anyway"
+  },
+  {
+   "say": "WeWork did reach the stock market in the end, in October twenty twenty-one.",
+   "visual": {
+    "type": "timeline",
+    "date": "Oct 2021",
+    "text": "WeWork goes public, two years after the failed IPO",
+    "src": "AP via PBS NewsHour, 7 Nov 2023"
+   },
+   "src": "AP via PBS NewsHour, 7 Nov 2023",
+   "pause": 0.35
+  },
+  {
+   "say": "Two years later, on the sixth of November twenty twenty-three, it filed for Chapter eleven bankruptcy protection, in New Jersey.",
+   "visual": {
+    "type": "document",
+    "header": "WeWork, 6 Nov 2023",
+    "title": "Chapter 11",
+    "lines": [
+     "!WeWork Inc. and certain of its entities filed for protection under Chapter 11",
+     "Locations outside the U.S. and Canada not part of the process"
+    ],
+    "stamp": "CHAPTER 11",
+    "src": "WeWork press release, 6 Nov 2023; AP via PBS NewsHour, 7 Nov 2023"
+   },
+   "src": "WeWork press release, 6 Nov 2023; AP via PBS NewsHour, 7 Nov 2023",
+   "pause": 0.35
+  },
+  {
+   "say": "Holders of about ninety-two per cent of its secured notes backed the plan.",
+   "visual": {
+    "type": "stat",
+    "value": "92%",
+    "label": "of secured notes signed the restructuring support agreement",
+    "src": "WeWork press release, 6 Nov 2023"
+   },
+   "src": "WeWork press release, 6 Nov 2023",
+   "pause": 0.35
+  },
+  {
+   "say": "Fortune later reported that it went in with nearly nineteen billion dollars of debt.",
+   "visual": {
+    "type": "stat",
+    "value": "~$19bn",
+    "label": "debt at the Chapter 11 filing, as reported by Fortune",
+    "red": true,
+    "src": "Fortune, 5 Oct 2026"
+   },
+   "src": "Fortune, 5 Oct 2026",
+   "pause": 0.35
+  },
+  {
+   "say": "At the time, WeWork had seven hundred and seventy-seven locations in thirty-nine countries.",
+   "visual": {
+    "type": "document",
+    "header": "AP, 7 Nov 2023",
+    "title": "The network",
+    "lines": [
+     "!777 locations in 39 countries",
+     "As of 30 June 2023, per securities filings"
+    ],
+    "src": "AP via PBS NewsHour, 7 Nov 2023"
+   },
+   "src": "AP via PBS NewsHour, 7 Nov 2023",
+   "pause": 0.35
+  },
+  {
+   "say": "It asked the court for the power to reject leases at locations it said were largely non-operational.",
+   "visual": {
+    "type": "document",
+    "header": "WeWork, 6 Nov 2023",
+    "title": "The leases",
+    "lines": [
+     "!requesting the ability to reject the leases of certain locations, which are largely non-operational"
+    ],
+    "src": "WeWork press release, 6 Nov 2023"
+   },
+   "src": "WeWork press release, 6 Nov 2023",
+   "pause": 0.35
+  },
+  {
+   "say": "Its chief executive, David Tolley, said: Now is the time for us to pull the future forward by aggressively addressing our legacy leases.",
+   "visual": {
+    "type": "quote",
+    "text": "Now is the time for us to pull the future forward by aggressively addressing our legacy leases",
+    "by": "David Tolley, WeWork CEO, 6 Nov 2023",
+    "src": "WeWork press release, 6 Nov 2023"
+   },
+   "src": "WeWork press release, 6 Nov 2023",
+   "pause": 0.35
+  },
+  {
+   "say": "Legacy leases. Our analysis: the same kind of obligation the twenty nineteen filing had put at forty-seven point two billion dollars.",
+   "visual": {
+    "type": "stats",
+    "title": "Our analysis: the thread",
+    "items": [
+     [
+      "$47.2bn",
+      "lease payments, 2019 filing"
+     ],
+     [
+      "Ch. 11",
+      "to reject leases, 2023"
+     ]
+    ],
+    "hi": 0,
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019; WeWork press release, 6 Nov 2023"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019; WeWork press release, 6 Nov 2023",
+   "pause": 0.35
+  },
+  {
+   "say": "Neumann, watching from outside, called the filing disappointing.",
+   "visual": {
+    "type": "quote",
+    "text": "disappointing",
+    "by": "Adam Neumann on the bankruptcy, Nov 2023",
+    "src": "AP via PBS NewsHour, 7 Nov 2023"
+   },
+   "src": "AP via PBS NewsHour, 7 Nov 2023",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter seven. What was left. And what does Neumann say about it now?",
+   "visual": {
+    "type": "chapter",
+    "n": 7,
+    "text": "What was left",
+    "src": "AP via NY1, 12 Jun 2024"
+   },
+   "src": "AP via NY1, 12 Jun 2024",
+   "pause": 0.35,
+   "chapter": "What was left"
+  },
+  {
+   "say": "WeWork came out of bankruptcy in June twenty twenty-four, as a private company, with Yardi Systems taking a majority stake.",
+   "visual": {
+    "type": "timeline",
+    "date": "Jun 2024",
+    "text": "WeWork exits bankruptcy; Yardi takes a majority stake",
+    "src": "AP via NY1, 12 Jun 2024"
+   },
+   "src": "AP via NY1, 12 Jun 2024",
+   "pause": 0.35
+  },
+  {
+   "say": "It said it had shed more than four billion dollars of debt, and cut its future lease obligations in half.",
+   "visual": {
+    "type": "stats",
+    "title": "Out of bankruptcy, June 2024",
+    "items": [
+     [
+      "$4bn+",
+      "debt shed"
+     ],
+     [
+      "Half",
+      "future lease obligations cut"
+     ]
+    ],
+    "hi": 0,
+    "src": "AP via NY1, 12 Jun 2024"
+   },
+   "src": "AP via NY1, 12 Jun 2024",
+   "pause": 0.35
+  },
+  {
+   "say": "It left a hundred and seventy locations, keeping about six hundred, in thirty-seven countries.",
+   "visual": {
+    "type": "bars",
+    "title": "WeWork locations",
+    "items": [
+     [
+      "2023, before bankruptcy",
+      777,
+      "777"
+     ],
+     [
+      "2024, after",
+      600,
+      "about 600"
+     ]
+    ],
+    "hi": 1,
+    "src": "AP via PBS NewsHour, 7 Nov 2023; AP via NY1, 12 Jun 2024"
+   },
+   "src": "AP via PBS NewsHour, 7 Nov 2023; AP via NY1, 12 Jun 2024",
+   "pause": 0.35
+  },
+  {
+   "say": "A new chief executive, John Santora, arrived from the property firm Cushman and Wakefield.",
+   "visual": {
+    "type": "timeline",
+    "date": "Jun 2024",
+    "text": "John Santora replaces David Tolley as CEO",
+    "src": "AP via NY1, 12 Jun 2024"
+   },
+   "src": "AP via NY1, 12 Jun 2024",
+   "pause": 0.35
+  },
+  {
+   "say": "Neumann had tried to buy WeWork back during the bankruptcy. He did not succeed.",
+   "visual": {
+    "type": "document",
+    "header": "AP, 12 Jun 2024",
+    "title": "The buy-back bid",
+    "lines": [
+     "Neumann bid to buy back the company during bankruptcy",
+     "!The bid failed"
+    ],
+    "src": "AP via NY1, 12 Jun 2024"
+   },
+   "src": "AP via NY1, 12 Jun 2024",
+   "pause": 0.35
+  },
+  {
+   "say": "He now runs Flow, a residential property start-up he launched in twenty twenty-two with three hundred and fifty million dollars from Andreessen Horowitz.",
+   "visual": {
+    "type": "stat",
+    "value": "$350m",
+    "label": "Andreessen Horowitz's backing for Flow, 2022",
+    "src": "Fortune, 5 Oct 2026"
+   },
+   "src": "Fortune, 5 Oct 2026",
+   "pause": 0.35
+  },
+  {
+   "say": "And on the podcast this September, he said he has no regrets.",
+   "visual": {
+    "type": "quote",
+    "text": "No regrets.",
+    "by": "Adam Neumann, as reported by Fortune, Oct 2026",
+    "src": "Fortune, 5 Oct 2026"
+   },
+   "src": "Fortune, 5 Oct 2026",
+   "pause": 0.35
+  },
+  {
+   "say": "Our analysis. This is our reading of the record, not a finding by any court or regulator.",
+   "visual": {
+    "type": "title",
+    "kicker": "Our analysis",
+    "text": "What did the filing do?",
+    "sub": "Our reading of the record",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35,
+   "chapter": "Our analysis"
+  },
+  {
+   "say": "The filing did not reveal a crime, and no court has found that it broke the law. It revealed a structure.",
+   "visual": {
+    "type": "list",
+    "title": "What the filing showed",
+    "items": [
+     "Losses bigger than revenue",
+     "$47.2bn owed to landlords",
+     "One man in control",
+     "Deals with that man's own entities"
+    ],
+    "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+   },
+   "src": "SEC Form S-1, The We Company, 14 Aug 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "In private, that structure was valued at forty-seven billion dollars. Written out for public investors, it was worth what SoftBank itself later said: seven point eight.",
+   "visual": {
+    "type": "stats",
+    "title": "Private story, public paperwork",
+    "items": [
+     [
+      "$47bn",
+      "Jan 2019"
+     ],
+     [
+      "$7.8bn",
+      "30 Sep 2019"
+     ]
+    ],
+    "hi": 1,
+    "src": "Fortune, 13 Sep 2019; SoftBank Group, 6 Nov 2019"
+   },
+   "src": "Fortune, 13 Sep 2019; SoftBank Group, 6 Nov 2019",
+   "pause": 0.35
+  },
+  {
+   "say": "Our verdict: WeWork was not brought down by a scandal. It was brought down by its own prospectus, once people read it.",
+   "visual": {
+    "type": "quote",
+    "text": "WeWork was not brought down by a scandal. It was brought down by its own prospectus.",
+    "by": "Filed Under Failure, our analysis",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "For another founder whose company's value rested on belief, watch our Theranos episode: what the jury actually decided about Elizabeth Holmes.",
+   "visual": {
+    "type": "document",
+    "header": "Case file 003",
+    "title": "Theranos",
+    "lines": [
+     "What did the jury actually decide?",
+     "!Elizabeth Holmes, from the trial record"
+    ],
+    "src": "Filed Under Failure, episode 3"
+   },
+   "src": "Filed Under Failure, episode 3",
+   "pause": 0.35
+  },
+  {
+   "say": "Next Saturday: Barings Bank. How did one trader in Singapore break a bank that was two hundred and thirty-three years old?",
+   "visual": {
+    "type": "title",
+    "kicker": "Next Saturday",
+    "text": "Barings Bank",
+    "sub": "How did one trader break a 233-year-old bank?",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "Every fact here is sourced in the description. Subscribe so the next case file finds you.",
+   "visual": {
+    "type": "title",
+    "text": "Filed Under Failure",
+    "sub": "Business collapses, told from the paperwork",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.8
+  }
+ ],
+ "shorts": [
+  {
+   "id": "a",
+   "title": "WeWork's IPO filing: 'Our mission is to elevate the world's consciousness' #Shorts",
+   "hook": "Mission: elevate consciousness",
+   "blurb": "WeWork's Form S-1 (filed 14 Aug 2019) opened with the mission 'to elevate the world's consciousness' and reported a 2018 net loss of $1.93bn on revenue of $1.82bn.",
+   "scenes": [
+    {
+     "say": "In August twenty nineteen, WeWork filed to go public. Its mission, in its own words: to elevate the world's consciousness.",
+     "caption": "Mission: \"elevate the world's consciousness\"",
+     "visual": {
+      "type": "document",
+      "header": "SEC Form S-1, 14 Aug 2019",
+      "title": "The We Company",
+      "lines": [
+       "!Our mission is to elevate the world's consciousness."
+      ],
+      "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "The same filing showed revenue of one point eight billion dollars in twenty eighteen.",
+     "caption": "Revenue 2018: $1.82bn",
+     "visual": {
+      "type": "stat",
+      "value": "$1.82bn",
+      "label": "revenue, 2018",
+      "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "And a net loss of one point nine billion. It lost more than it took in.",
+     "caption": "Net loss 2018: $1.93bn",
+     "visual": {
+      "type": "stats",
+      "title": "2018",
+      "items": [
+       [
+        "$1.82bn",
+        "revenue"
+       ],
+       [
+        "$1.93bn",
+        "net loss"
+       ]
+      ],
+      "hi": 1,
+      "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "It also listed forty-seven point two billion dollars of lease payments still to come.",
+     "caption": "$47.2bn in leases",
+     "visual": {
+      "type": "stat",
+      "value": "$47.2bn",
+      "label": "future minimum lease payments",
+      "red": true,
+      "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "Forty-seven days later, the listing was off. What did investors see? The full story is in the video linked below.",
+     "caption": "47 days later: IPO off",
+     "visual": {
+      "type": "timeline",
+      "date": "30 Sep 2019",
+      "text": "IPO postponed",
+      "src": "CNBC, 30 Sep 2019"
+     },
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Adam Neumann: WeWork gave his entity $5.9m in interests for the 'We' trademarks #Shorts",
+   "hook": "$5.9m for the word \"we\"",
+   "blurb": "WeWork's 2019 IPO filing disclosed that WE Holdings LLC assigned the 'we' family trademarks to the company for partnership interests worth about $5.9m. A 3 Sep 2019 amendment said the deal was unwound.",
+   "scenes": [
+    {
+     "say": "WeWork's IPO filing revealed it had paid for the word 'we'.",
+     "caption": "It paid for the word \"we\"",
+     "visual": {
+      "type": "document",
+      "header": "SEC Form S-1, 14 Aug 2019",
+      "title": "The \"we\" trademarks",
+      "lines": [
+       "!WE Holdings LLC assigned residual rights related to \"we\" family trademarks to the Company"
+      ],
+      "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "In July twenty nineteen, WE Holdings, an entity in the filing's section on Adam Neumann, assigned it the rights to the 'we' trademarks.",
+     "caption": "Seller: WE Holdings",
+     "visual": {
+      "type": "timeline",
+      "date": "Jul 2019",
+      "text": "\"we\" trademarks assigned to the company",
+      "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "In return, it got partnership interests worth about five point nine million dollars.",
+     "caption": "Price: about $5.9m",
+     "visual": {
+      "type": "stat",
+      "value": "$5.9m",
+      "label": "partnership interests issued to WE Holdings",
+      "red": true,
+      "src": "SEC Form S-1, The We Company, 14 Aug 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "Three weeks after the filing, an amendment said the deal had been unwound.",
+     "caption": "3 Sep: deal unwound",
+     "visual": {
+      "type": "document",
+      "header": "SEC Form S-1/A, 3 Sep 2019",
+      "title": "Amendment",
+      "lines": [
+       "!the issuance to WE Holdings LLC of the partnership interests was unwound"
+      ],
+      "stamp": "UNWOUND",
+      "src": "SEC Form S-1/A, The We Company, 3 Sep 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "It wasn't the only detail investors found. The full story is in the video linked below.",
+     "caption": "What else was in it?",
+     "visual": {
+      "type": "title",
+      "kicker": "Case file 013",
+      "text": "WeWork",
+      "sub": "From the filing",
+      "src": "Filed Under Failure"
+     },
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "WeWork: valued at $47bn in January 2019, $7.8bn on SoftBank's books by September #Shorts",
+   "hook": "$47bn to $7.8bn",
+   "blurb": "SoftBank invested in WeWork in January 2019 at a $47bn valuation (Fortune). SoftBank's 6 Nov 2019 release put the fair value of WeWork's entire equity at $7.8bn as of 30 Sep 2019.",
+   "scenes": [
+    {
+     "say": "In January twenty nineteen, SoftBank invested in WeWork at a valuation of forty-seven billion dollars.",
+     "caption": "Jan 2019: $47bn",
+     "visual": {
+      "type": "stat",
+      "value": "$47bn",
+      "label": "valuation, January 2019",
+      "src": "Fortune, 13 Sep 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "By the end of September, SoftBank's own figure for WeWork's entire equity was seven point eight billion.",
+     "caption": "30 Sep 2019: $7.8bn",
+     "visual": {
+      "type": "document",
+      "header": "SoftBank Group, 6 Nov 2019",
+      "title": "WeWork",
+      "lines": [
+       "!fair value of WeWork's entire equity decreased to $7.8 billion as of September 30, 2019"
+      ],
+      "src": "SoftBank Group, 6 Nov 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "In between, its founder Adam Neumann stepped down as chief executive.",
+     "caption": "24 Sep: Neumann out",
+     "visual": {
+      "type": "timeline",
+      "date": "24 Sep 2019",
+      "text": "Neumann steps down as CEO",
+      "src": "NPR, 24 Sep 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "And its stock market listing was postponed.",
+     "caption": "30 Sep: IPO off",
+     "visual": {
+      "type": "timeline",
+      "date": "30 Sep 2019",
+      "text": "IPO postponed",
+      "src": "CNBC, 30 Sep 2019"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "Nearly forty billion dollars of value, gone in nine months, and the company hadn't gone bust. So what happened? The full story is in the video linked below.",
+     "caption": "What happened?",
+     "visual": {
+      "type": "stats",
+      "title": "WeWork, 2019",
+      "items": [
+       [
+        "$47bn",
+        "January"
+       ],
+       [
+        "$7.8bn",
+        "September"
+       ]
+      ],
+      "hi": 1,
+      "src": "Fortune, 13 Sep 2019; SoftBank Group, 6 Nov 2019"
+     },
+     "pause": 0.25
+    }
+   ]
+  }
+ ]
+}
