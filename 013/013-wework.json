@@ -39,7 +39,8 @@
   "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
  },
  "notes": {
-  "status": "scripted 3 Dec 2026",
+  "status": "fact-checked 3 Dec 2026",
+  "factcheck_log": "3 Dec 2026 independent sub-agent: ~115 claims verified against 13 sources (S-1 at several offsets, S-1/A, SoftBank releases, press). Fixed: successor committee applies only if Adam dies/permanently disabled within 10 years; WE Holdings = entity of which Neumann is managing member; Short b: rights to the we trademarks (not the word); yen loss attributed to Nov 2019 release; $14.25bn+ (more than); analysis $7.8bn = SoftBank figure, not public-investor value; Barings teaser: more than two centuries old.",
   "alt_titles": [
    "WeWork: The IPO Filing That Exposed Adam Neumann",
    "Adam Neumann and WeWork: 47 Days From Filing to Failure"
@@ -518,13 +519,13 @@
    "pause": 0.35
   },
   {
-   "say": "If a new chief executive were ever needed, the choice had to be unanimous, by a committee that included his wife, Rebekah Neumann, a co-founder and the company's Chief Brand and Impact Officer.",
+   "say": "If Neumann died or was permanently disabled within ten years of the listing, his successor had to be chosen unanimously by a small committee that included his wife, Rebekah Neumann, a co-founder and the company's Chief Brand and Impact Officer.",
    "visual": {
     "type": "document",
     "header": "SEC Form S-1, related party transactions",
     "title": "Choosing a successor",
     "lines": [
-     "Selection of a CEO requires unanimous approval of the committee",
+     "If Adam is permanently disabled or deceased: CEO chosen unanimously by the committee",
      "!Committee includes Rebekah Neumann"
     ],
     "src": "SEC Form S-1, The We Company, 14 Aug 2019"
@@ -533,7 +534,7 @@
    "pause": 0.35
   },
   {
-   "say": "Then there was the name. In July twenty nineteen, an entity in the filing's Neumann section, WE Holdings, assigned the company its rights to the 'we' family of trademarks.",
+   "say": "Then there was the name. In July twenty nineteen, an entity of which Neumann is a managing member, WE Holdings, assigned the company its rights to the 'we' family of trademarks.",
    "visual": {
     "type": "document",
     "header": "SEC Form S-1, related party transactions",
@@ -933,7 +934,7 @@
    "pause": 0.35
   },
   {
-   "say": "In the same release, SoftBank said it expected to book a valuation loss of four hundred and ninety-seven point seven billion yen in its own parent-company accounts.",
+   "say": "In its November twenty nineteen release, SoftBank had also said it expected to book a valuation loss of four hundred and ninety-seven point seven billion yen in its own parent-company accounts.",
    "visual": {
     "type": "stat",
     "value": "¥497.7bn",
@@ -948,7 +949,7 @@
    "say": "By then, SoftBank said it had committed more than fourteen billion dollars to WeWork.",
    "visual": {
     "type": "stat",
-    "value": "$14.25bn",
+    "value": "$14.25bn+",
     "label": "committed to WeWork by SoftBank and the Vision Fund, by April 2020",
     "red": true,
     "src": "SoftBank Group, 2 Apr 2020"
@@ -1235,7 +1236,7 @@
    "pause": 0.35
   },
   {
-   "say": "In private, that structure was valued at forty-seven billion dollars. Written out for public investors, it was worth what SoftBank itself later said: seven point eight.",
+   "say": "In private, that structure was valued at forty-seven billion dollars. Once it was written out for public investors, SoftBank itself later put it at seven point eight.",
    "visual": {
     "type": "stats",
     "title": "Private story, public paperwork",
@@ -1282,12 +1283,12 @@
    "pause": 0.35
   },
   {
-   "say": "Next Saturday: Barings Bank. How did one trader in Singapore break a bank that was two hundred and thirty-three years old?",
+   "say": "Next Saturday: Barings Bank. How did one trader in Singapore break a bank that was more than two centuries old?",
    "visual": {
     "type": "title",
     "kicker": "Next Saturday",
     "text": "Barings Bank",
-    "sub": "How did one trader break a 233-year-old bank?",
+    "sub": "How did one trader break a bank over two centuries old?",
     "src": "Filed Under Failure"
    },
    "src": "Filed Under Failure",
@@ -1385,13 +1386,13 @@
   },
   {
    "id": "b",
-   "title": "Adam Neumann: WeWork gave his entity $5.9m in interests for the 'We' trademarks #Shorts",
-   "hook": "$5.9m for the word \"we\"",
+   "title": "Adam Neumann: WeWork gave a Neumann-run entity $5.9m for the 'we' trademarks #Shorts",
+   "hook": "$5.9m for the \"we\" trademarks",
    "blurb": "WeWork's 2019 IPO filing disclosed that WE Holdings LLC assigned the 'we' family trademarks to the company for partnership interests worth about $5.9m. A 3 Sep 2019 amendment said the deal was unwound.",
    "scenes": [
     {
-     "say": "WeWork's IPO filing revealed it had paid for the word 'we'.",
-     "caption": "It paid for the word \"we\"",
+     "say": "WeWork's IPO filing revealed it had paid for rights to the 'we' trademarks.",
+     "caption": "It paid for the \"we\" trademarks",
      "visual": {
       "type": "document",
       "header": "SEC Form S-1, 14 Aug 2019",
@@ -1404,7 +1405,7 @@
      "pause": 0.25
     },
     {
-     "say": "In July twenty nineteen, WE Holdings, an entity in the filing's section on Adam Neumann, assigned it the rights to the 'we' trademarks.",
+     "say": "In July twenty nineteen, WE Holdings, an entity of which Adam Neumann is a managing member, assigned it the rights to the 'we' trademarks.",
      "caption": "Seller: WE Holdings",
      "visual": {
       "type": "timeline",
