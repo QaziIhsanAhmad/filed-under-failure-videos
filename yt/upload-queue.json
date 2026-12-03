@@ -1,16 +1,17 @@
 {
- "generated": "2026-12-02T16:18:12.151678+05:00",
+ "generated": "2026-12-03T18:50:36.454352+05:00",
  "items": [
   {
-   "id": "012-ep-thumb0",
-   "row": "012-ep",
-   "kind": "thumb",
+   "id": "012-c-a0",
+   "row": "012-c",
+   "kind": "video",
    "channel": "fuf",
-   "file": "012/012-bhs-thumbnail.png",
-   "ctype": "image/png",
-   "size": 62095,
-   "meta": "{}",
-   "path": "/../upload/youtube/v3/thumbnails/set?uploadType=resumable&videoId=Iphg_DyT3aU"
+   "file": "012/012-bhs-short-c.mp4",
+   "ctype": "video/mp4",
+   "size": 4449255,
+   "meta": "{\"snippet\": {\"title\": \"Philip Green and BHS: £423m in dividends, then a £571m pension hole #Shorts\", \"description\": \"BHS paid £423m in dividends in 2002–04 (Iain Wright MP, Hansard, 20 Oct 2016). By March 2015 its pension schemes were £571m short on a buy-out basis (Pensions Regulator).\\n\\nFull episode: \\\"BHS: Sold for £1, Then a £110 Million Judgment\\\" on Filed Under Failure.\\nSources: High Court, Wright & Rowley (joint liquidators of BHS) v Chappell, Henningson & Chandler [2024] EWHC 1417 (Ch), 11 Jun 2024; High Court, quantum judgment [2024] EWHC 2166 (Ch), 19 Aug 2024; Retail Gazette, Chappell ordered to pay at least £50m (25 Jun 2024) (full list in the episode description).\\nNarration uses a synthetic voice; graphics are our own.\\n\\n#Shorts #BHS #BHScollapse #DominicChappell\", \"tags\": [\"BHS\", \"BHS collapse\", \"Dominic Chappell\", \"Philip Green\", \"British Home Stores\", \"BHS pension\", \"business documentary\", \"UK business collapse\"], \"categoryId\": \"27\", \"defaultLanguage\": \"en\", \"defaultAudioLanguage\": \"en\"}, \"status\": {\"selfDeclaredMadeForKids\": false, \"containsSyntheticMedia\": false, \"privacyStatus\": \"private\", \"publishAt\": \"2026-12-10T16:00:00Z\"}}",
+   "path": "/../upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+   "publishAt": "2026-12-10T16:00:00Z"
   }
  ]
 }

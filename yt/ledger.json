@@ -1548,7 +1548,7 @@
    "title": "Fosun agreed to invest £450m in Thomas Cook. After the collapse it paid £11m for the brand #Shorts",
    "file": "011/011-thomas-cook-short-b.mp4",
    "lane": "api",
-   "status": "scheduled",
+   "status": "published",
    "description": "In August 2019 Fosun agreed to put £450m of new money into Thomas Cook. After the 23 September collapse, it bought the Thomas Cook brand for £11m.\n\nFull episode: \"Thomas Cook Collapse: Who Paid to Fly 140,000 Home?\" on Filed Under Failure.\nSources: National Audit Office, 'Investigation into the government's response to the collapse of Thomas Cook' (HC 103, 19 March 2020); National Audit Office, summary of the same investigation (March 2020); House of Commons Business, Energy and Industrial Strategy Committee, oral evidence: Thomas Cook, HC 39 (15 Oct 2019) (full list in the episode description).\nNarration uses a synthetic voice; graphics are our own.\n\n#Shorts #ThomasCook #ThomasCookcollapse #PeterFankhauser",
    "altered": {
     "disclose": false,
@@ -1560,7 +1560,9 @@
    "videoId": "7MUGCkvftlI",
    "url": "https://www.youtube.com/shorts/7MUGCkvftlI",
    "uploadedAt": "2026-11-27T13:14:14.179709+05:00",
-   "publishAt": "2026-12-01T16:00:00Z"
+   "publishAt": "2026-12-01T16:00:00Z",
+   "verifiedAt": "2026-12-03T18:50:36.454352+05:00",
+   "verification": "channel page"
   },
   {
    "id": "011-c",
@@ -1625,12 +1627,14 @@
     "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
    },
    "apiApplied": [
-    "012-ep-a0"
+    "012-ep-a0",
+    "012-ep-thumb0"
    ],
    "videoId": "Iphg_DyT3aU",
    "url": "https://www.youtube.com/watch?v=Iphg_DyT3aU",
    "uploadedAt": "2026-12-01T13:14:14.350292+05:00",
-   "publishAt": "2026-12-05T16:00:00Z"
+   "publishAt": "2026-12-05T16:00:00Z",
+   "thumbSet": true
   },
   {
    "id": "012-a",
