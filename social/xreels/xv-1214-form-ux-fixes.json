@@ -1,0 +1,65 @@
+{
+ "id": "xv-1214-form-ux-fixes",
+ "cal": "xv-1214",
+ "date": "2026-12-14",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "Form UX, explained",
+   "title": "Fewer fields, *fewer drop-offs.*",
+   "body": "Three fixes for a sign-up or contact form.",
+   "say": "Fewer fields, fewer drop-offs. Here are three fixes for any sign-up or contact form."
+  },
+  {
+   "layout": "step",
+   "n": "01",
+   "kicker": "Cut the extras",
+   "title": "Ask only what you'll use now",
+   "body": "Every extra field is *one more reason to give up.*",
+   "say": "First, cut every field you won't use straight away. Each extra field is one more reason to give up."
+  },
+  {
+   "layout": "step",
+   "n": "02",
+   "kicker": "Keep labels visible",
+   "title": "Labels above the field, not inside it",
+   "body": "Placeholder text disappears as people type, *so they forget what was asked.*",
+   "say": "Second, put labels above the field. Placeholder text disappears as soon as people start typing, so they forget what was asked."
+  },
+  {
+   "layout": "step",
+   "n": "03",
+   "kicker": "Helpful errors",
+   "title": "Say what's wrong, right next to it",
+   "body": "Not \"invalid input\", but *\"enter a phone number with your area code.\"*",
+   "say": "Third, show errors right next to the field, and say how to fix them. Not invalid input, but enter a phone number with your area code.",
+   "sub": "Third, show errors right next to the field, and say how to fix them. Not \"invalid input\", but \"enter a phone number with your area code\"."
+  },
+  {
+   "layout": "flow",
+   "kicker": "The redesign",
+   "title": "One form, *three fixes.*",
+   "label": "Concept redesign, sample form",
+   "nodes": [
+    {"label": "Fewer fields", "sub": "only what you need now"},
+    {"label": "Visible labels", "sub": "above every field"},
+    {"label": "Clear errors", "sub": "next to the field, with the fix"}
+   ],
+   "say": "Fewer fields, visible labels, clear errors. Small changes that make a form easier to finish."
+  },
+  {
+   "layout": "cta",
+   "kicker": "Forms not converting?",
+   "title": "Let's make yours *easier to finish.*",
+   "body": "Book a free 30-minute scoping call.",
+   "cta": "xenovasolutions.com/contact",
+   "say": "Forms not converting? Let's make yours easier to finish. Book a free thirty minute scoping call at xenova solutions dot com.",
+   "sub": "Forms not converting? Let's make yours easier to finish. Book a free 30-minute scoping call at xenovasolutions.com."
+  }
+ ],
+ "post": {
+  "yt_title": "3 form UX fixes: fewer fields, fewer drop-offs #Shorts",
+  "caption": "Fewer fields, fewer drop-offs.\n\n3 fixes for any sign-up or contact form:\n01 Cut every field you won't use straight away\n02 Put labels above fields; placeholder text vanishes as people type\n03 Show errors next to the field and say how to fix them\n\nForms not converting? Book a free 30-minute scoping call. Link in bio.\n\n#uxdesign #uidesign #webdesign #conversion #formdesign #productdesign",
+  "yt_description": "Three UX fixes for sign-up and contact forms: ask only for what you'll use now, keep labels visible above each field (placeholder text disappears as people type), and show error messages next to the field that explain how to fix the problem. Concept redesign of a sample form.\n\nForms not converting? Book a free 30-minute scoping call: https://xenovasolutions.com/contact\n\n#UX #WebDesign #Shorts"
+ }
+}

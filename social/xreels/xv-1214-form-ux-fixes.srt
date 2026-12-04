@@ -1,0 +1,23 @@
+1
+00:00:00,250 --> 00:00:05,903
+Fewer fields, fewer drop-offs. Here are three fixes for any sign-up or contact form.
+
+2
+00:00:06,753 --> 00:00:13,153
+First, cut every field you won't use straight away. Each extra field is one more reason to give up.
+
+3
+00:00:14,003 --> 00:00:22,387
+Second, put labels above the field. Placeholder text disappears as soon as people start typing, so they forget what was asked.
+
+4
+00:00:23,237 --> 00:00:32,176
+Third, show errors right next to the field, and say how to fix them. Not "invalid input", but "enter a phone number with your area code".
+
+5
+00:00:33,026 --> 00:00:39,383
+Fewer fields, visible labels, clear errors. Small changes that make a form easier to finish.
+
+6
+00:00:40,233 --> 00:00:48,767
+Forms not converting? Let's make yours easier to finish. Book a free 30-minute scoping call at xenovasolutions.com.

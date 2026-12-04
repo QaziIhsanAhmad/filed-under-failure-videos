@@ -1,0 +1,58 @@
+{
+ "id": "xv-1209-grade-ai-answers",
+ "cal": "xv-1209",
+ "date": "2026-12-09",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "AI testing, explained",
+   "title": "Pass, fail, *or needs a human.*",
+   "body": "How we grade AI answers before launch.",
+   "say": "Pass, fail, or needs a human. That's how we grade A I answers before launch.",
+   "sub": "Pass, fail, or needs a human. That's how we grade AI answers before launch."
+  },
+  {
+   "layout": "step",
+   "n": "01",
+   "kicker": "Build a test set",
+   "title": "Real questions, with the right answers",
+   "body": "Questions your customers actually ask, *and the answer each one should get.*",
+   "say": "First, we collect real questions your customers ask, and write down the answer each one should get."
+  },
+  {
+   "layout": "flow",
+   "kicker": "Grade every answer",
+   "title": "Three labels, *no guessing.*",
+   "label": "Concept explainer, sample criteria",
+   "nodes": [
+    {"label": "Pass", "sub": "correct and backed by your documents"},
+    {"label": "Fail", "sub": "wrong, made up or off-topic"},
+    {"label": "Needs a human", "sub": "sensitive, unclear or out of scope"}
+   ],
+   "say": "Second, every answer gets one label. Pass, if it's correct and backed by your documents. Fail, if it's wrong or made up. Needs a human, if the question is sensitive or out of scope.",
+   "sub": "Second, every answer gets one label. Pass, if it's correct and backed by your documents. Fail, if it's wrong or made up. Needs a human, if the question is sensitive or out of scope."
+  },
+  {
+   "layout": "step",
+   "n": "03",
+   "kicker": "Re-test after changes",
+   "title": "Change anything? Run the whole set again",
+   "body": "New prompt, model or documents: *a fix in one place shouldn't break another.*",
+   "say": "Third, whenever the prompt, the model or the documents change, we run the whole set again, so a fix in one place doesn't break another."
+  },
+  {
+   "layout": "cta",
+   "kicker": "Launching an AI assistant?",
+   "title": "Test it *before your customers do.*",
+   "body": "Book a free 30-minute scoping call.",
+   "cta": "xenovasolutions.com/contact",
+   "say": "Launching an A I assistant? Test it before your customers do. Book a free thirty minute scoping call at xenova solutions dot com.",
+   "sub": "Launching an AI assistant? Test it before your customers do. Book a free 30-minute scoping call at xenovasolutions.com."
+  }
+ ],
+ "post": {
+  "yt_title": "How we grade AI answers before launch: pass, fail or needs a human #Shorts",
+  "caption": "Pass, fail, or needs a human.\n\nHow we grade AI answers before launch:\n01 Build a test set of real customer questions and the right answers\n02 Label every answer: pass, fail, or needs a human\n03 Change the prompt, model or documents? Run the whole set again\n\nLaunching an AI assistant? Test it before your customers do. Book a free 30-minute scoping call. Link in bio.\n\n#ai #aitesting #chatbot #generativeai #qualityassurance #llm",
+  "yt_description": "How we test an AI assistant before launch: build a test set of real customer questions with the answer each should get, label every AI answer as pass (correct and backed by your documents), fail (wrong, made up or off-topic) or needs a human (sensitive, unclear or out of scope), and re-run the whole set whenever the prompt, model or documents change. Concept explainer with sample criteria.\n\nLaunching an AI assistant? Book a free 30-minute scoping call: https://xenovasolutions.com/contact\n\n#AI #AITesting #Shorts"
+ }
+}
