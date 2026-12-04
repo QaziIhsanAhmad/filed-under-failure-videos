@@ -1,6 +1,6 @@
 # PROJECT_STATUS — Filed Under Failure
 
-_Last updated: 2026-12-03 PKT (production: 013 built; channel reinstated)_
+_Last updated: 2026-12-04 PKT (monitor)_
 
 ## Goal
 Faceless business-collapse documentary channel. Daily Short + weekly long episode, free tools only, hands-off, reach YPP honestly.
@@ -41,6 +41,7 @@ Faceless business-collapse documentary channel. Daily Short + weekly long episod
 - 005: waiting for hourly feed + 12-hourly Make run to schedule; verify videoIds in ledger, then add yt/ops.json entries (playlist pl-005, episode links).
 
 ## Blockers
+- 4 Dec (monitor): Make OK (471 ops left, reset 5 Dec). 011-c public 3 Dec; 012-ep Iphg_DyT3aU + 012-a 170wtPAIBN4 scheduled Sat 5 Dec, 012-b JZolC6kAfoQ Tue 8 Dec; 012-c planned (queued, next Make run). Added yt/ops.json for 012 (pl-012, Full Episodes, links a/b; 012-c ops once videoId exists). error.log empty, no failed ops; channel-all.json stale since 5 Nov. No task failures in last 30 h (job search + ABL production failed 1 Dec usage limit; next runs 8 Dec). Lead routine no reports 30 Nov–2 Dec. Social feed empty (3 Dec batch queued nothing); FrontDesk 0 queued; xv-1202/1207/1209 not in Metricool. Cap 3 Dec 24/25 (5 first-touch); no bounces; Zellbury reply already answered. Message sent.
 - 3 Dec (monitor): CHANNEL REMOVED. YouTube email 2 Dec 10:43 PKT: FUF (UCI7G8N3yKI7pOyQU2glaJrQ) terminated for spam/deceptive practices; the account can't own other channels (ABL likely affected). The channel check has returned 404 since 2 Dec. 011-b/c, 012 unverifiable. Qazi notified: appeal decision + recommend pausing FUF/ABL production and Make 9978275 (nothing changed). ops.json for 012 not added (pointless). Make 491 ops left. Retries (YT recovery, lead routine) denied. Cap 2 Dec 0 sends; no bounces/replies.
 - 30 Nov (monitor): Make OK (527 ops left). 011-b 7MUGCkvftlI (Tue 1 Dec) + 011-c -gCRJB8fk-4 (Thu 3 Dec) scheduled. GAP unchanged: Sat 5 Dec e012 episode + Short (production tonight 23:02 / Thu). error.log empty, no failed ops; channel-all.json stale since 5 Nov. No task failures in last 30 h. FrontDesk 0 queued; social feed empty (batch Thu 3 Dec); xv-1130/1202/1207 not in Metricool (allowance). Cap 29 Nov 0 sends; no bounces/replies. No message sent (nothing new).
 - 29 Nov (monitor): Make OK (561 ops left). 011-ep qKxZdx3Sa8k + 011-a ZcMQZQPnez0 public 28 Nov; 011-b/c scheduled 1/3 Dec. GAP: Sat 5 Dec (e012 episode + Short) not built; production runs Mon 30 Nov + Thu 3 Dec 23:02. error.log empty, no failed ops; channel-all.json still stale since 5 Nov. No task failures in last 30 h. FrontDesk Reel batch 28 Nov ran 28 s, 0 queued again. FrontDesk feed queue empty (social batch denied; next run Thu 3 Dec). Xenova feed posts OK via Metricool (27 Nov published). xv-1130/1202 built, not in Metricool. Cap 28 Nov 1/25; no bounces/replies.
