@@ -4530,5 +4530,207 @@
     "defaultAudioLanguage": "en"
    }
   }
+ },
+ {
+  "id": "pl-012",
+  "method": "POST",
+  "path": "/v3/playlists?part=snippet,status",
+  "body": {
+   "snippet": {
+    "title": "BHS Collapse Explained",
+    "description": "What the court record shows about the BHS collapse: sold for £1 by Philip Green to Dominic Chappell, then a £110 million High Court judgment. The full episode first, then the short case notes.",
+    "defaultLanguage": "en"
+   },
+   "status": {
+    "privacyStatus": "public"
+   }
+  }
+ },
+ {
+  "id": "pi-012-Iphg_DyT3aU",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-012"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-012",
+    "position": 0,
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "Iphg_DyT3aU"
+    }
+   }
+  }
+ },
+ {
+  "id": "pi-all-Iphg_DyT3aU",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-all"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-all",
+    "position": 0,
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "Iphg_DyT3aU"
+    }
+   }
+  }
+ },
+ {
+  "id": "get-Iphg_DyT3aU",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=Iphg_DyT3aU"
+ },
+ {
+  "id": "upd-Iphg_DyT3aU",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "after": [
+   "get-Iphg_DyT3aU",
+   "pl-012",
+   "pl-all"
+  ],
+  "transform": {
+   "kind": "none",
+   "append": "▶ Shorts from this case: https://www.youtube.com/playlist?list=@res:pl-012\n▶ All full episodes: https://www.youtube.com/playlist?list=@res:pl-all\n🔔 Subscribe for the next case file: https://www.youtube.com/@FiledUnderFailure-d6j?sub_confirmation=1"
+  },
+  "body": {
+   "id": "Iphg_DyT3aU",
+   "snippet": {
+    "title": "BHS: Sold for £1, Then a £110 Million Judgment",
+    "categoryId": "27",
+    "description": "@desc:get-Iphg_DyT3aU",
+    "tags": [
+     "BHS",
+     "BHS collapse",
+     "Dominic Chappell",
+     "Philip Green",
+     "British Home Stores",
+     "BHS pension",
+     "business documentary",
+     "UK business collapse"
+    ],
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+   }
+  }
+ },
+ {
+  "id": "pi-012-170wtPAIBN4",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-012"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-012",
+    "position": 1,
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "170wtPAIBN4"
+    }
+   }
+  }
+ },
+ {
+  "id": "get-170wtPAIBN4",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=170wtPAIBN4"
+ },
+ {
+  "id": "upd-170wtPAIBN4",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "after": [
+   "get-170wtPAIBN4"
+  ],
+  "transform": {
+   "kind": "replace_line",
+   "prefix": "Full episode",
+   "text": "Full episode ▶ https://youtu.be/Iphg_DyT3aU"
+  },
+  "body": {
+   "id": "170wtPAIBN4",
+   "snippet": {
+    "title": "BHS was sold for £1. A court later made its buyer liable for £110m #Shorts",
+    "categoryId": "27",
+    "description": "@desc:get-170wtPAIBN4",
+    "tags": [
+     "BHS",
+     "BHS collapse",
+     "Dominic Chappell",
+     "Philip Green",
+     "British Home Stores",
+     "BHS pension",
+     "business documentary",
+     "UK business collapse"
+    ],
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+   }
+  }
+ },
+ {
+  "id": "pi-012-JZolC6kAfoQ",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-012"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-012",
+    "position": 2,
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "JZolC6kAfoQ"
+    }
+   }
+  }
+ },
+ {
+  "id": "get-JZolC6kAfoQ",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=JZolC6kAfoQ"
+ },
+ {
+  "id": "upd-JZolC6kAfoQ",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "after": [
+   "get-JZolC6kAfoQ"
+  ],
+  "transform": {
+   "kind": "replace_line",
+   "prefix": "Full episode",
+   "text": "Full episode ▶ https://youtu.be/Iphg_DyT3aU"
+  },
+  "body": {
+   "id": "JZolC6kAfoQ",
+   "snippet": {
+    "title": "BHS buyer Dominic Chappell: 'I am having to slum it in the Bahamas' #Shorts",
+    "categoryId": "27",
+    "description": "@desc:get-JZolC6kAfoQ",
+    "tags": [
+     "BHS",
+     "BHS collapse",
+     "Dominic Chappell",
+     "Philip Green",
+     "British Home Stores",
+     "BHS pension",
+     "business documentary",
+     "UK business collapse"
+    ],
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+   }
+  }
  }
 ]
