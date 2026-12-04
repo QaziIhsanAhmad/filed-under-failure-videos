@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "id": "pl-012",
+  "method": "POST",
+  "path": "/v3/playlists?part=snippet,status",
+  "body": "{\"snippet\": {\"title\": \"BHS Collapse Explained\", \"description\": \"What the court record shows about the BHS collapse: sold for £1 by Philip Green to Dominic Chappell, then a £110 million High Court judgment. The full episode first, then the short case notes.\", \"defaultLanguage\": \"en\"}, \"status\": {\"privacyStatus\": \"public\"}}"
+ },
+ {
+  "id": "pi-all-Iphg_DyT3aU",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "body": "{\"snippet\": {\"playlistId\": \"PLcJ0qXrqBDRU\", \"position\": 0, \"resourceId\": {\"kind\": \"youtube#video\", \"videoId\": \"Iphg_DyT3aU\"}}}"
+ },
+ {
+  "id": "get-Iphg_DyT3aU",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=Iphg_DyT3aU",
+  "body": ""
+ },
+ {
+  "id": "get-170wtPAIBN4",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=170wtPAIBN4",
+  "body": ""
+ },
+ {
+  "id": "get-JZolC6kAfoQ",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=JZolC6kAfoQ",
+  "body": ""
+ }
+]
