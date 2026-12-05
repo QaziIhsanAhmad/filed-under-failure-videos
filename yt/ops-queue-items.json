@@ -1,32 +1,38 @@
 [
  {
-  "id": "pl-012",
-  "method": "POST",
-  "path": "/v3/playlists?part=snippet,status",
-  "body": "{\"snippet\": {\"title\": \"BHS Collapse Explained\", \"description\": \"What the court record shows about the BHS collapse: sold for £1 by Philip Green to Dominic Chappell, then a £110 million High Court judgment. The full episode first, then the short case notes.\", \"defaultLanguage\": \"en\"}, \"status\": {\"privacyStatus\": \"public\"}}"
- },
- {
-  "id": "pi-all-Iphg_DyT3aU",
+  "id": "pi-012-Iphg_DyT3aU",
   "method": "POST",
   "path": "/v3/playlistItems?part=snippet",
-  "body": "{\"snippet\": {\"playlistId\": \"PLcJ0qXrqBDRU\", \"position\": 0, \"resourceId\": {\"kind\": \"youtube#video\", \"videoId\": \"Iphg_DyT3aU\"}}}"
+  "body": "{\"snippet\": {\"playlistId\": \"PLLDZm2xfauG0\", \"position\": 0, \"resourceId\": {\"kind\": \"youtube#video\", \"videoId\": \"Iphg_DyT3aU\"}}}"
  },
  {
-  "id": "get-Iphg_DyT3aU",
-  "method": "GET",
-  "path": "/v3/videos?part=snippet&id=Iphg_DyT3aU",
-  "body": ""
+  "id": "upd-Iphg_DyT3aU",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "body": "{\"id\": \"Iphg_DyT3aU\", \"snippet\": {\"title\": \"BHS: Sold for £1, Then a £110 Million Judgment\", \"categoryId\": \"27\", \"description\": \"BHS collapse explained from the court judgments: Philip Green sold British Home Stores for £1 to Dominic Chappell, and a decade later the High Court put a price on what happened next.\\n\\nIn March 2015 BHS, whose pension schemes were £571m short on a buy-out basis (31 March 2015), was sold for £1 to a twice-bankrupt buyer with no retail experience. Thirteen months later it was in administration with 11,000 jobs at risk. Using the 2024 High Court judgments in the liquidators' claim (Wright & Rowley v Chappell), the Pensions Regulator's section 89 report, the MPs' evidence sessions and report (HC 54), Hansard, and Chappell's 2020 sentencing remarks, we follow the dividends, the sale, the pension settlement and the £110.23m trading-misfeasance award against Henningson and Chappell, jointly and severally. Quotes are those of the people and bodies cited; allegations are labelled; 'Our analysis' is our own reading.\\n\\nAnother collapse where the question was who paid: https://youtu.be/qKxZdx3Sa8k\\nSubscribe for the next case file: https://www.youtube.com/@FiledUnderFailure-d6j?sub_confirmation=1\\n\\nChapters\\n0:00 Cold open\\n0:43 The shilling store\\n2:14 A buyer for one pound\\n3:43 Thirteen months\\n5:11 In front of the MPs\\n6:31 The pension bill\\n7:42 Chappell in the dock\\n9:00 The judgment\\n10:57 Our analysis\\n\\nSources\\n[1] High Court, Wright & Rowley (joint liquidators of BHS) v Chappell, Henningson & Chandler [2024] EWHC 1417 (Ch), 11 Jun 2024: https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1417\\n[2] High Court, quantum judgment [2024] EWHC 2166 (Ch), 19 Aug 2024: https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/2166\\n[3] Retail Gazette, Chappell ordered to pay at least £50m (25 Jun 2024): https://www.retailgazette.co.uk/?p=165760\\n[4] The Guardian via Yahoo Finance, two former BHS directors ordered to pay (11 Jun 2024): https://uk.finance.yahoo.com/news/two-former-bhs-directors-ordered-150400042.html\\n[5] Retail Gazette, BHS liquidators' claim against Eddie Parladorio (14 Oct 2026): https://www.retailgazette.co.uk/?p=214237\\n[6] Work and Pensions and BIS Committees, 'BHS', HC 54 (25 Jul 2016), publication record: https://api.parliament.uk/committees/publications/13367\\n[7] Oral evidence, 23 May 2016 (advisers): https://committees.parliament.uk/oralevidence/5691/html\\n[8] Oral evidence, 8 Jun 2016 (Topp, Hitchcock, RAL directors): https://committees.parliament.uk/oralevidence/5734/html\\n[9] Oral evidence, 15 Jun 2016 (Philip Green): https://committees.parliament.uk/oralevidence/5763/html\\n[10] Oral evidence, 28 Jun 2016 (Sutton and others): https://committees.parliament.uk/oralevidence/5797/html\\n[11] Oral evidence, 29 Jun 2016 (Goldman Sachs): https://committees.parliament.uk/oralevidence/5805/html\\n[12] Hansard, BHS debate, 20 Oct 2016 (Iain Wright), via ParallelParliament: https://parallelparliament.co.uk/mp/iain-wright/debate/2016-10-20/commons/commons-chamber/bhs\\n[13] Hansard, BHS debate, 20 Oct 2016 (Richard Fuller amendment): https://parallelparliament.co.uk/mp/richard-fuller/debate/2016-10-20/commons/commons-chamber/bhs\\n[14] The Pensions Regulator, Regulatory intervention report (section 89), BHS (Jun 2017): https://jobs.thepensionsregulator.gov.uk/-/media/thepensionsregulator/files/import/pdf/regulatory-intervention-section-89-bhs.ashx\\n[15] The Pensions Regulator, quick guide to the BHS pension settlement (2017): https://www.thepensionsregulator.gov.uk/-/media/thepensionsregulator/files/import/pdf/quick-guide-bhs-pension-settlement.ashx\\n[16] Pension Insurance Corporation, BHS2 buyout (Aug 2018): https://www.pensioncorporation.com/news-insights/press-releases/2018/pic-fully-insures-bhs2-pension-scheme-in-p800-million-buyout\\n[17] Pensions Expert, BHS schemes after the settlement: https://www.pensions-expert.com/defined-benefit/bhs-exec-scheme-next-to-achieve-ppf-plus-outcome/47448.article\\n[18] Brighton Magistrates' Court, The Pensions Regulator v Dominic Chappell, judgment (Jan 2018): https://www.judiciary.uk/wp-content/uploads/2018/01/the-pension-regulator-v-dominic-joseph-chappell-judgment.pdf\\n[19] Southwark Crown Court, R v Chappell, sentencing remarks (5 Nov 2020): https://www.judiciary.uk/wp-content/uploads/2020/11/Dominic-Chappell-Approved-Sentencing-Remarks-5-November-2020.pdf\\n[20] Insolvency Service, BHS investigation update (27 Mar 2018): https://www.gov.uk/government/news/bhs-investigation\\n[21] The London Gazette, appointment of administrators, BHS Group Ltd (Apr 2016): https://www.thegazette.co.uk/notice/2531125\\n[22] Retail Gazette, Chappell appeal dismissed (Sep 2018): https://www.retailgazette.co.uk/blog/2018/09/former-bhs-owner-branded-completely-unbelievable-fails-overturn-conviction/\\n[23] Retail Gazette, Chappell director ban (Nov 2019): https://www.retailgazette.co.uk/?p=59746\\n[24] The Guardian via Yahoo Finance, Chappell contribution notices upheld (14 Jan 2020): https://uk.finance.yahoo.com/news/former-bhs-o\", \"tags\": [\"BHS\", \"BHS collapse\", \"Dominic Chappell\", \"Philip Green\", \"British Home Stores\", \"BHS pension\", \"business documentary\", \"UK business collapse\"], \"defaultLanguage\": \"en\", \"defaultAudioLanguage\": \"en\"}}"
  },
  {
-  "id": "get-170wtPAIBN4",
-  "method": "GET",
-  "path": "/v3/videos?part=snippet&id=170wtPAIBN4",
-  "body": ""
+  "id": "pi-012-170wtPAIBN4",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "body": "{\"snippet\": {\"playlistId\": \"PLLDZm2xfauG0\", \"position\": 1, \"resourceId\": {\"kind\": \"youtube#video\", \"videoId\": \"170wtPAIBN4\"}}}"
  },
  {
-  "id": "get-JZolC6kAfoQ",
-  "method": "GET",
-  "path": "/v3/videos?part=snippet&id=JZolC6kAfoQ",
-  "body": ""
+  "id": "upd-170wtPAIBN4",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "body": "{\"id\": \"170wtPAIBN4\", \"snippet\": {\"title\": \"BHS was sold for £1. A court later made its buyer liable for £110m #Shorts\", \"categoryId\": \"27\", \"description\": \"Full episode ▶ https://youtu.be/Iphg_DyT3aU\\n\\nDominic Chappell's company bought BHS for £1 in March 2015. In August 2024 the High Court held him and fellow director Lennart Henningson jointly and severally liable for £110,230,000 ([2024] EWHC 2166 (Ch)).\\n\\nSources: High Court, Wright & Rowley (joint liquidators of BHS) v Chappell, Henningson & Chandler [2024] EWHC 1417 (Ch), 11 Jun 2024; High Court, quantum judgment [2024] EWHC 2166 (Ch), 19 Aug 2024; Retail Gazette, Chappell ordered to pay at least £50m (25 Jun 2024) (full list in the episode description).\\nNarration uses a synthetic voice; graphics are our own.\\n\\n#Shorts #BHS #BHScollapse #DominicChappell\", \"tags\": [\"BHS\", \"BHS collapse\", \"Dominic Chappell\", \"Philip Green\", \"British Home Stores\", \"BHS pension\", \"business documentary\", \"UK business collapse\"], \"defaultLanguage\": \"en\", \"defaultAudioLanguage\": \"en\"}}"
+ },
+ {
+  "id": "pi-012-JZolC6kAfoQ",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "body": "{\"snippet\": {\"playlistId\": \"PLLDZm2xfauG0\", \"position\": 2, \"resourceId\": {\"kind\": \"youtube#video\", \"videoId\": \"JZolC6kAfoQ\"}}}"
+ },
+ {
+  "id": "upd-JZolC6kAfoQ",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "body": "{\"id\": \"JZolC6kAfoQ\", \"snippet\": {\"title\": \"BHS buyer Dominic Chappell: 'I am having to slum it in the Bahamas' #Shorts\", \"categoryId\": \"27\", \"description\": \"Full episode ▶ https://youtu.be/Iphg_DyT3aU\\n\\nAt his 2020 sentencing for tax evasion, the judge quoted ex-BHS owner Dominic Chappell's own message (sentencing remarks, 5 Nov 2020).\\n\\nSources: High Court, Wright & Rowley (joint liquidators of BHS) v Chappell, Henningson & Chandler [2024] EWHC 1417 (Ch), 11 Jun 2024; High Court, quantum judgment [2024] EWHC 2166 (Ch), 19 Aug 2024; Retail Gazette, Chappell ordered to pay at least £50m (25 Jun 2024) (full list in the episode description).\\nNarration uses a synthetic voice; graphics are our own.\\n\\n#Shorts #BHS #BHScollapse #DominicChappell\", \"tags\": [\"BHS\", \"BHS collapse\", \"Dominic Chappell\", \"Philip Green\", \"British Home Stores\", \"BHS pension\", \"business documentary\", \"UK business collapse\"], \"defaultLanguage\": \"en\", \"defaultAudioLanguage\": \"en\"}}"
  }
 ]
