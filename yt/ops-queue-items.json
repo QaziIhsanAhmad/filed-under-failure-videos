@@ -34,5 +34,41 @@
   "method": "PUT",
   "path": "/v3/videos?part=snippet",
   "body": "{\"id\": \"JZolC6kAfoQ\", \"snippet\": {\"title\": \"BHS buyer Dominic Chappell: 'I am having to slum it in the Bahamas' #Shorts\", \"categoryId\": \"27\", \"description\": \"Full episode ▶ https://youtu.be/Iphg_DyT3aU\\n\\nAt his 2020 sentencing for tax evasion, the judge quoted ex-BHS owner Dominic Chappell's own message (sentencing remarks, 5 Nov 2020).\\n\\nSources: High Court, Wright & Rowley (joint liquidators of BHS) v Chappell, Henningson & Chandler [2024] EWHC 1417 (Ch), 11 Jun 2024; High Court, quantum judgment [2024] EWHC 2166 (Ch), 19 Aug 2024; Retail Gazette, Chappell ordered to pay at least £50m (25 Jun 2024) (full list in the episode description).\\nNarration uses a synthetic voice; graphics are our own.\\n\\n#Shorts #BHS #BHScollapse #DominicChappell\", \"tags\": [\"BHS\", \"BHS collapse\", \"Dominic Chappell\", \"Philip Green\", \"British Home Stores\", \"BHS pension\", \"business documentary\", \"UK business collapse\"], \"defaultLanguage\": \"en\", \"defaultAudioLanguage\": \"en\"}}"
+ },
+ {
+  "id": "pi-012-AfQIo5BuCtA",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "body": "{\"snippet\": {\"playlistId\": \"PLLDZm2xfauG0\", \"position\": 3, \"resourceId\": {\"kind\": \"youtube#video\", \"videoId\": \"AfQIo5BuCtA\"}}}"
+ },
+ {
+  "id": "get-AfQIo5BuCtA",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=AfQIo5BuCtA",
+  "body": ""
+ },
+ {
+  "id": "pl-013",
+  "method": "POST",
+  "path": "/v3/playlists?part=snippet,status",
+  "body": "{\"snippet\": {\"title\": \"WeWork Collapse Explained\", \"description\": \"What the filings show about WeWork: valued at $47 billion in January 2019, $7.8 billion on SoftBank's books by September, with Adam Neumann at the centre. The full episode first, then the short case notes.\", \"defaultLanguage\": \"en\"}, \"status\": {\"privacyStatus\": \"public\"}}"
+ },
+ {
+  "id": "pi-all-Jy-U8PJ0FwI",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "body": "{\"snippet\": {\"playlistId\": \"PLcJ0qXrqBDRU\", \"resourceId\": {\"kind\": \"youtube#video\", \"videoId\": \"Jy-U8PJ0FwI\"}, \"position\": 0}}"
+ },
+ {
+  "id": "get-Jy-U8PJ0FwI",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=Jy-U8PJ0FwI",
+  "body": ""
+ },
+ {
+  "id": "get-QevytVpPW_M",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=QevytVpPW_M",
+  "body": ""
  }
 ]
