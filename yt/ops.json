@@ -4732,5 +4732,207 @@
     "defaultAudioLanguage": "en"
    }
   }
+ },
+ {
+  "id": "pi-012-AfQIo5BuCtA",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-012"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-012",
+    "position": 3,
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "AfQIo5BuCtA"
+    }
+   }
+  }
+ },
+ {
+  "id": "get-AfQIo5BuCtA",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=AfQIo5BuCtA"
+ },
+ {
+  "id": "upd-AfQIo5BuCtA",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "after": [
+   "get-AfQIo5BuCtA"
+  ],
+  "transform": {
+   "kind": "replace_line",
+   "prefix": "Full episode",
+   "text": "Full episode ▶ https://youtu.be/Iphg_DyT3aU"
+  },
+  "body": {
+   "id": "AfQIo5BuCtA",
+   "snippet": {
+    "title": "Philip Green and BHS: £423m in dividends, then a £571m pension hole #Shorts",
+    "categoryId": "27",
+    "description": "@desc:get-AfQIo5BuCtA",
+    "tags": [
+     "BHS",
+     "BHS collapse",
+     "Dominic Chappell",
+     "Philip Green",
+     "British Home Stores",
+     "BHS pension",
+     "business documentary",
+     "UK business collapse"
+    ],
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+   }
+  }
+ },
+ {
+  "id": "pl-013",
+  "method": "POST",
+  "path": "/v3/playlists?part=snippet,status",
+  "body": {
+   "snippet": {
+    "title": "WeWork Collapse Explained",
+    "description": "What the filings show about WeWork: valued at $47 billion in January 2019, $7.8 billion on SoftBank's books by September, with Adam Neumann at the centre. The full episode first, then the short case notes.",
+    "defaultLanguage": "en"
+   },
+   "status": {
+    "privacyStatus": "public"
+   }
+  }
+ },
+ {
+  "id": "pi-013-Jy-U8PJ0FwI",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-013"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-013",
+    "position": 0,
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "Jy-U8PJ0FwI"
+    }
+   }
+  }
+ },
+ {
+  "id": "pi-all-Jy-U8PJ0FwI",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-all"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-all",
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "Jy-U8PJ0FwI"
+    },
+    "position": 0
+   }
+  }
+ },
+ {
+  "id": "get-Jy-U8PJ0FwI",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=Jy-U8PJ0FwI"
+ },
+ {
+  "id": "upd-Jy-U8PJ0FwI",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "after": [
+   "get-Jy-U8PJ0FwI",
+   "pl-013",
+   "pl-all"
+  ],
+  "transform": {
+   "kind": "none",
+   "append": "▶ Shorts from this case: https://www.youtube.com/playlist?list=@res:pl-013\n▶ All full episodes: https://www.youtube.com/playlist?list=@res:pl-all\n🔔 Subscribe for the next case file: https://www.youtube.com/@FiledUnderFailure-d6j?sub_confirmation=1"
+  },
+  "body": {
+   "id": "Jy-U8PJ0FwI",
+   "snippet": {
+    "title": "Adam Neumann's WeWork: From $47bn to $7.8bn in 9 Months",
+    "categoryId": "27",
+    "description": "@desc:get-Jy-U8PJ0FwI",
+    "tags": [
+     "WeWork",
+     "WeWork collapse",
+     "Adam Neumann",
+     "WeWork IPO",
+     "WeWork explained",
+     "SoftBank",
+     "Masayoshi Son",
+     "business documentary"
+    ],
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+   }
+  }
+ },
+ {
+  "id": "pi-013-QevytVpPW_M",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-013"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-013",
+    "position": 1,
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "QevytVpPW_M"
+    }
+   }
+  }
+ },
+ {
+  "id": "get-QevytVpPW_M",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=QevytVpPW_M"
+ },
+ {
+  "id": "upd-QevytVpPW_M",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "after": [
+   "get-QevytVpPW_M"
+  ],
+  "transform": {
+   "kind": "replace_line",
+   "prefix": "Full episode",
+   "text": "Full episode ▶ https://youtu.be/Jy-U8PJ0FwI"
+  },
+  "body": {
+   "id": "QevytVpPW_M",
+   "snippet": {
+    "title": "WeWork's IPO filing: 'Our mission is to elevate the world's consciousness' #Shorts",
+    "categoryId": "27",
+    "description": "@desc:get-QevytVpPW_M",
+    "tags": [
+     "WeWork",
+     "WeWork collapse",
+     "Adam Neumann",
+     "WeWork IPO",
+     "WeWork explained",
+     "SoftBank",
+     "Masayoshi Son",
+     "business documentary"
+    ],
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+   }
+  }
  }
 ]
