@@ -1,0 +1,1406 @@
+{
+ "slug": "014-barings",
+ "title": "Nick Leeson: The £827m Secret in Account 88888",
+ "voice": "bm_george",
+ "speed": 0.95,
+ "summary": "Barings Bank collapse explained from the official inquiry and the High Court: how Nick Leeson hid £827m of losses in account 88888, and why a judge said Barings' own fault was the only cause from 1994.\n\nIn 1992 a 25-year-old settlements clerk with no trading experience was sent to run Barings' futures operation in Singapore. Within months he opened account 88888, an 'error account' kept out of the reports to London. We follow the paperwork: the Board of Banking Supervision's 1995 report as told to Parliament, the internal audit warning nobody acted on, the funding London sent without checking, the Kobe earthquake, Leeson's flight, the Singapore inspectors' findings, the 1998 directors' case and the 2003 auditors' judgment. Quotes are those of the people and bodies cited; reported figures are labelled; 'Our analysis' is our own reading.\n\nAnother fraud that hid in Asia while the auditors signed off: https://youtu.be/7HdQFaQpqzY\nSubscribe for the next case file: https://www.youtube.com/@FiledUnderFailure-d6j?sub_confirmation=1",
+ "thumb": [
+  "LEESON",
+  "88888",
+  "LEESON"
+ ],
+ "tags": [
+  "Barings Bank",
+  "Nick Leeson",
+  "Barings Bank collapse",
+  "rogue trader",
+  "account 88888",
+  "Barings explained",
+  "Bank of England",
+  "business documentary"
+ ],
+ "sources": [
+  "Hansard, HC Deb 18 July 1995, Barings (Chancellor's statement on the Board of Banking Supervision report): https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings",
+  "Hansard, HL Deb 18 July 1995, Barings (statement repeated in the Lords): https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings",
+  "Board of Banking Supervision, Report into the collapse of Barings Bank (HC 673, 18 July 1995): https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank",
+  "Hansard, HC Deb 27 February 1995, Barings: https://api.parliament.uk/historic-hansard/commons/1995/feb/27/barings",
+  "High Court, Barings plc & Anor v Coopers & Lybrand & Ors [2003] EWHC 1319 (Ch), 11 June 2003: https://caselaw.nationalarchives.gov.uk/ewhc/ch/2003/1319",
+  "Reserve Bank of Australia Bulletin, Implications of the Barings Collapse for Bank Supervisors (Nov 1995): https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
+  "National Library Board Singapore, Infopedia: Collapse of Barings: https://eresources.nlb.gov.sg/infopedia/articles/SIP_1531_2009-06-11.html",
+  "AP via Deseret News, Singapore says Barings is entirely to blame for fiasco (17 Oct 1995): https://www.deseret.com/1995/10/17/19199233/singapore-says-barings-is-entirely-to-blame-for-fiasco/",
+  "Britannica, Bankruptcy of Barings Bank: https://www.britannica.com/event/bankruptcy-of-Barings-Bank",
+  "ING, ING's £1 deal: 30 years of UK growth (5 Mar 2025): https://ing.com/news/2025/03/ings-1-deal-30-years-of-uk-growth.html",
+  "Re Barings plc (No 5), Secretary of State for Trade and Industry v Baker, ChD 25 Nov 1998 (summary, swarb.co.uk): https://swarb.co.uk/?p=77300",
+  "Bloomberg, 'Original Rogue Trader' Nick Leeson talks Barings (21 Feb 2025): https://www.bloomberg.com/news/videos/2025-02-21/leeson-we-had-one-compliance-officer-at-barings-video"
+ ],
+ "altered": {
+  "disclose": false,
+  "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
+ },
+ "notes": {
+  "status": "fact-checked 7 Dec 2026",
+  "alt_titles": [
+   "Barings Bank: The Court That Blamed the Bank, Not Leeson",
+   "Barings Bank: How One Clerk Broke a 233-Year-Old Bank"
+  ],
+  "thumbnails": {
+   "A": "Name hero 'LEESON' giant white (>=25% height) top-left; amber departure-board row '88888' below; small cream excerpt bottom-right with one highlighted line '£827 million'. (Board last used in 011; 012 price tag, 013 struck numbers.)",
+   "B": "'BARINGS' top; a red 'ONLY CAUSE' stamp over a High Court judgment page."
+  },
+  "topic_check": "7 Dec 2026: kept Barings (passes): person at centre (Nick Leeson, searched; 30-year anniversary coverage Feb 2025, Bloomberg interview). Primary documents copycats skip: the 2003 High Court judgment Barings v Coopers & Lybrand (error-account form, 8 Jul 1992 feed exclusion, £639 judgment debt, forged SLK/Citibank papers, funding $205m->$639m, Barings' fault 'the only cause' from end-April 1994), the Chancellor's statements of the BoBS report in Hansard, the 1998 directors' disqualification ruling. Central question: why did nobody in London stop him, and who did the courts blame?",
+  "legal": "Leeson's fraud: guilty plea (Singapore, 1 Dec 1995). Singapore inspectors' criticisms of Norris/Bax labelled as reported by AP, with their denials; stated that no court has found anyone in London knew. Auditors' negligence and contributory-fault findings from the 2003 judgment. Bloomberg's paraphrase of Leeson labelled as Bloomberg's summary. 'Our analysis' labelled.",
+  "links": "Related: 007 Wirecard (https://youtu.be/7HdQFaQpqzY). Next: 015 NMC Health (Sat 26 Dec).",
+  "image_scenes": "not supported yet",
+  "factcheck_log": "7 Dec 2026 independent sub-agent: ~85 claims verified (whole 2003 judgment read; Hansard 27 Feb + 18 Jul (HC/HL), RBA, NLB, AP, Britannica, ING, swarb, Bloomberg). Fixed: Hawes = treasurer (not settlements); 2003 judgment was BFS v Deloitte & Touche Singapore (C&L claims settled), negligence/contributory findings attributed to D&T; 'no previous trading experience' verbatim; £827m line attributed to Clarke's Commons statement; 88888 hid 'most' of £827m (judgment £791m on 88888); Osaka and 'straddles' dropped (not in sources); 'applied for administration' on 26 Feb; 'two inquiries and two English courts'; 'served about 3.5 years' removed; C&L Singapore = 1994 auditor; Short c title wording."
+ },
+ "scenes": [
+  {
+   "say": "One account, numbered eight eight eight eight eight. How did it hide most of an eight-hundred-and-twenty-seven-million-pound loss?",
+   "visual": {
+    "type": "document",
+    "header": "House of Commons, 18 Jul 1995",
+    "title": "The Barings report",
+    "lines": [
+     "Account 88888",
+     "!the cumulative loss was a staggering £827 million"
+    ],
+    "stamp": "18 JUL 1995",
+    "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement); Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement); Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.15,
+   "chapter": "Cold open"
+  },
+  {
+   "say": "It sat inside Barings, a bank founded in seventeen sixty-two.",
+   "visual": {
+    "type": "stat",
+    "value": "1762",
+    "label": "Barings founded by Francis Baring",
+    "red": false,
+    "src": "Britannica, Bankruptcy of Barings Bank"
+   },
+   "src": "Britannica, Bankruptcy of Barings Bank",
+   "pause": 0.15
+  },
+  {
+   "say": "It was run by a twenty-five-year-old who had never traded before.",
+   "visual": {
+    "type": "stats",
+    "title": "Nick Leeson, March 1992",
+    "items": [
+     [
+      "25",
+      "years old"
+     ],
+     [
+      "0",
+      "trading experience"
+     ]
+    ],
+    "hi": 1,
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.15
+  },
+  {
+   "say": "And London kept sending him the money.",
+   "visual": {
+    "type": "stats",
+    "title": "Funding to Leeson's Singapore unit",
+    "items": [
+     [
+      "$205m",
+      "30 Dec 1994"
+     ],
+     [
+      "$639m",
+      "at the collapse"
+     ]
+    ],
+    "hi": 1,
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.15
+  },
+  {
+   "say": "By the end, you'll see who a High Court judge said was really to blame.",
+   "visual": {
+    "type": "document",
+    "header": "High Court, Chancery Division",
+    "title": "Barings v Coopers & Lybrand",
+    "lines": [
+     "Judgment, 11 June 2003",
+     "!so great as to be the only cause of the losses suffered"
+    ],
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.15
+  },
+  {
+   "say": "Today: how one man hid the losses, why nobody in London stopped him, and who paid.",
+   "visual": {
+    "type": "list",
+    "title": "In this case file",
+    "items": [
+     "The error account",
+     "The star",
+     "The money",
+     "The earthquake",
+     "Run",
+     "The verdicts"
+    ],
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.15
+  },
+  {
+   "say": "Chapter one. The error account. Why would a new manager hide one account from his own head office?",
+   "visual": {
+    "type": "chapter",
+    "n": 1,
+    "text": "The error account",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.15,
+   "chapter": "The error account"
+  },
+  {
+   "say": "Nick Leeson joined Barings in London in July nineteen eighty-nine, as a clerk in futures and options settlements.",
+   "visual": {
+    "type": "timeline",
+    "date": "31 Jul 1989",
+    "text": "Leeson joins Barings Securities in London as a settlements clerk",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.15
+  },
+  {
+   "say": "In nineteen ninety-one, a court had entered a judgment debt of six hundred and thirty-nine pounds against him. He left it off an application to the City regulator, and Barings did not pursue the application.",
+   "visual": {
+    "type": "stat",
+    "value": "£639",
+    "label": "unsatisfied judgment debt, Feb 1991, not disclosed",
+    "red": false,
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "His background was entirely in settlements: the paperwork that follows a trade, not the trade itself.",
+   "visual": {
+    "type": "quote",
+    "text": "no previous trading experience",
+    "by": "High Court, 2003, on Leeson in 1992",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "In March nineteen ninety-two he was put in charge of the bank's operation on the Singapore futures exchange, SIMEX, for a six-month trial.",
+   "visual": {
+    "type": "timeline",
+    "date": "19 Mar 1992",
+    "text": "Appointed to run the SIMEX operation, on trial",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "His title was derivatives operations manager. He arrived in Singapore that April.",
+   "visual": {
+    "type": "document",
+    "header": "Barings Futures (Singapore)",
+    "title": "Nick Leeson",
+    "lines": [
+     "Derivatives Operations Manager",
+     "!No previous trading experience"
+    ],
+    "stamp": "APR 1992",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "On the third of July nineteen ninety-two, he opened account eight eight eight eight eight. The form called it a BFS error account.",
+   "visual": {
+    "type": "quote",
+    "text": "BFS error account",
+    "by": "Account form for 88888, cited by the High Court",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Five days later, he arranged for its activity to be left out of the reports sent to London.",
+   "visual": {
+    "type": "timeline",
+    "date": "8 Jul 1992",
+    "text": "88888 removed from the feed to London",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Within three months, the account was nine point two million Singapore dollars in the red. About three point six million pounds.",
+   "visual": {
+    "type": "stat",
+    "value": "S$9.2m",
+    "label": "deficit on 88888, 30 Sep 1992 (about £3.6m)",
+    "red": true,
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "To hide it at the end of September, he had London send six hundred and seventy million yen, and backed it with a forged confirmation.",
+   "visual": {
+    "type": "list",
+    "title": "30 Sep 1992, per the judgment",
+    "items": [
+     "¥664m hole in 88888",
+     "¥670m sent from London",
+     "Forged confirmation"
+    ],
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "The judge called it window-dressing. And Barings' Singapore auditors at the time, Deloitte and Touche, should have caught it, he found.",
+   "visual": {
+    "type": "quote",
+    "text": "window-dressing",
+    "by": "High Court, 2003, on September 1992",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter two. The star. How did a hidden loss look like a profit from London?",
+   "visual": {
+    "type": "chapter",
+    "n": 2,
+    "text": "The star",
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35,
+   "chapter": "The star"
+  },
+  {
+   "say": "Leeson was not only a trader. He was also in charge of the back office that checked and settled the trades.",
+   "visual": {
+    "type": "stats",
+    "title": "Leeson's two jobs",
+    "items": [
+     [
+      "Front office",
+      "trading"
+     ],
+     [
+      "Back office",
+      "settlement and records"
+     ]
+    ],
+    "hi": 1,
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "The Chancellor told Parliament that made his deception easier.",
+   "visual": {
+    "type": "quote",
+    "text": "Leeson's deception was made easier as he was not only a trader but also in charge of the so-called 'back office'",
+    "by": "Kenneth Clarke, 18 Jul 1995",
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "In nineteen ninety-four, Barings' own internal auditors recommended taking the back office away from him.",
+   "visual": {
+    "type": "timeline",
+    "date": "1994",
+    "text": "Internal auditors: a trader should not run the back office",
+    "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)"
+   },
+   "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)",
+   "pause": 0.35
+  },
+  {
+   "say": "Coopers and Lybrand in Singapore, auditing his unit's accounts for nineteen ninety-four, said its controls were satisfactory. The Board found that hard to reconcile with what it saw.",
+   "visual": {
+    "type": "quote",
+    "text": "the controls of BFS were satisfactory",
+    "by": "Auditors' view, cited by Kenneth Clarke, 18 Jul 1995",
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Barings failed to implement that recommendation.",
+   "visual": {
+    "type": "document",
+    "header": "Board of Banking Supervision, 1995",
+    "title": "Internal audit, 1994",
+    "lines": [
+     "Recommendation: remove back-office role",
+     "!Barings failed to implement this recommendation."
+    ],
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Meanwhile, London believed he was making money from switching, buying on one exchange and selling on another.",
+   "visual": {
+    "type": "list",
+    "title": "What London thought he did",
+    "items": [
+     "Buy on one exchange",
+     "Sell on another",
+     "Keep the small gap"
+    ],
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "For nineteen ninety-four, the switching profits came to more than thirty-six million pounds.",
+   "visual": {
+    "type": "bars",
+    "title": "1994 switching profits, as reported",
+    "items": [
+     [
+      "Nikkei",
+      12.5,
+      "£12.5m"
+     ],
+     [
+      "JGB and Euroyen",
+      23.9,
+      "£23.9m"
+     ],
+     [
+      "Total",
+      36.5,
+      "£36.5m"
+     ]
+    ],
+    "hi": 2,
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "The real figures ran the other way. The losses passed twenty million pounds by the end of nineteen ninety-three, and two hundred million by the end of nineteen ninety-four.",
+   "visual": {
+    "type": "line",
+    "title": "Cumulative hidden loss",
+    "points": [
+     [
+      "End 1993",
+      20,
+      "£20m+"
+     ],
+     [
+      "End 1994",
+      200,
+      "£200m+"
+     ],
+     [
+      "Feb 1995",
+      827,
+      "£827m"
+     ]
+    ],
+    "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)"
+   },
+   "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)",
+   "pause": 0.35
+  },
+  {
+   "say": "The Singapore inspectors later reported that Peter Norris, who ran Barings' investment arm, approved a sizeable bonus for Leeson for nineteen ninety-four.",
+   "visual": {
+    "type": "timeline",
+    "date": "1994",
+    "text": "Bonus approved, per the Singapore inspectors",
+    "src": "AP via Deseret News, 17 Oct 1995"
+   },
+   "src": "AP via Deseret News, 17 Oct 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Leeson's own description, years later: It was a bizarre structure, and one which allowed me to run my own show without anyone interfering.",
+   "visual": {
+    "type": "quote",
+    "text": "It was a bizarre structure, and one which allowed me to run my own show without anyone interfering.",
+    "by": "Nick Leeson, quoted by Britannica",
+    "src": "Britannica, Bankruptcy of Barings Bank"
+   },
+   "src": "Britannica, Bankruptcy of Barings Bank",
+   "pause": 0.35
+  },
+  {
+   "say": "No one within Barings accepted responsibility for Leeson's activities for the whole of nineteen ninety-four.",
+   "visual": {
+    "type": "quote",
+    "text": "No one within Barings accepted responsibility for Leeson's activities for the whole of 1994.",
+    "by": "Board of Banking Supervision, via Kenneth Clarke",
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter three. The money. If the profits were real, why did Singapore keep asking London for cash?",
+   "visual": {
+    "type": "chapter",
+    "n": 3,
+    "text": "The money",
+    "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)"
+   },
+   "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)",
+   "pause": 0.35,
+   "chapter": "The money"
+  },
+  {
+   "say": "Trades on a futures exchange need margin, cash put up against losses. Leeson's needed more and more of it.",
+   "visual": {
+    "type": "stat",
+    "value": "Margin",
+    "label": "cash a futures exchange demands to cover open positions",
+    "red": false,
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "The Chancellor said the money came primarily from London, advanced with no independent check on the validity of the requests.",
+   "visual": {
+    "type": "quote",
+    "text": "It was advanced to Singapore with no independent check on the validity of the requests",
+    "by": "Kenneth Clarke, 18 Jul 1995",
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "London thought it was lending to clients. The Chancellor said more than three hundred million pounds had gone out against collateral of only about thirty-one million.",
+   "visual": {
+    "type": "bars",
+    "title": "What London thought it had lent",
+    "items": [
+     [
+      "Advanced, 'to clients'",
+      300,
+      "£300m+"
+     ],
+     [
+      "Collateral held",
+      31,
+      "about £31m"
+     ]
+    ],
+    "hi": 1,
+    "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)"
+   },
+   "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)",
+   "pause": 0.35
+  },
+  {
+   "say": "Who in London was meant to watch him? His managers in Singapore, James Bax and Simon Jones, told the court they did not regard themselves as responsible for supervising his trading.",
+   "visual": {
+    "type": "list",
+    "title": "Who supervised Leeson's trading?",
+    "items": [
+     "James Bax: not me",
+     "Simon Jones: not me",
+     "London: 'switching' profits"
+    ],
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Barings' treasurer in London, Tony Hawes, the judge found, knew of the link between the funding and Leeson's accounts by April nineteen ninety-four, but did not probe his explanations.",
+   "visual": {
+    "type": "timeline",
+    "date": "Apr 1994",
+    "text": "Hawes knows of the funding link, per the judgment",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "The judge put it plainly.",
+   "visual": {
+    "type": "quote",
+    "text": "In fact this funding was margining Leeson's unauthorised trading",
+    "by": "High Court, 2003, para 6",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "At the end of nineteen ninety-four, a fifty-million-pound hole appeared at year end. Leeson covered it with a fake trade.",
+   "visual": {
+    "type": "stat",
+    "value": "¥7.778bn",
+    "label": "false trade credited to 88888, 31 Dec 1994 (about £50m)",
+    "red": true,
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "When the auditors asked, he said the money was due from an American firm, Spear, Leeds and Kellogg.",
+   "visual": {
+    "type": "timeline",
+    "date": "Jan 1995",
+    "text": "Leeson blames an OTC trade with Spear, Leeds & Kellogg",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "On the second of February, he produced forged confirmations and a forged Citibank statement.",
+   "visual": {
+    "type": "document",
+    "header": "Forged papers, 2 Feb 1995",
+    "title": "The fifty million pound answer",
+    "lines": [
+     "SLK confirmation: forged",
+     "BSL confirmation: forged",
+     "!Citibank statement: forged"
+    ],
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter four. The earthquake. What happens to a bet on calm markets when the ground moves?",
+   "visual": {
+    "type": "chapter",
+    "n": 4,
+    "text": "The earthquake",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35,
+   "chapter": "The earthquake"
+  },
+  {
+   "say": "Leeson had been selling options on the Nikkei, a bet that the market would not move much.",
+   "visual": {
+    "type": "list",
+    "title": "Leeson's book, per the RBA",
+    "items": [
+     "Long Nikkei futures",
+     "Short Japanese government bond futures",
+     "Short volatility in Nikkei options"
+    ],
+    "src": "Reserve Bank of Australia Bulletin, Nov 1995"
+   },
+   "src": "Reserve Bank of Australia Bulletin, Nov 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "On the seventeenth of January nineteen ninety-five, an earthquake struck Kobe.",
+   "visual": {
+    "type": "timeline",
+    "date": "17 Jan 1995",
+    "text": "Kobe earthquake; the Nikkei falls",
+    "src": "Britannica, Bankruptcy of Barings Bank"
+   },
+   "src": "Britannica, Bankruptcy of Barings Bank",
+   "pause": 0.35
+  },
+  {
+   "say": "Nikkei futures fell sharply. The judge found it caused him substantial losses.",
+   "visual": {
+    "type": "quote",
+    "text": "substantial losses",
+    "by": "High Court, 2003, on the Kobe earthquake",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Already, on the sixteenth of January, the exchange had written to Barings about breaches of its rules on customer funds.",
+   "visual": {
+    "type": "timeline",
+    "date": "16 Jan 1995",
+    "text": "SIMEX letter: breaches of customer-fund rules",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "And still the money flowed. The dollar funding more than doubled between the fifteenth and twenty-fourth of February.",
+   "visual": {
+    "type": "line",
+    "title": "Dollar funding to Singapore",
+    "points": [
+     [
+      "30 Dec 1994",
+      205,
+      "$205m"
+     ],
+     [
+      "Collapse",
+      639,
+      "$639m"
+     ]
+    ],
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "By the collapse it reached six hundred and thirty-nine million dollars. That's four hundred and three million pounds.",
+   "visual": {
+    "type": "stat",
+    "value": "$639m",
+    "label": "£403m dollar funding at the collapse",
+    "red": true,
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "By then, Australia's central bank noted, funding to Leeson's unit was twice Barings Group capital.",
+   "visual": {
+    "type": "quote",
+    "text": "twice Barings Group capital",
+    "by": "Reserve Bank of Australia, Nov 1995, on funding to BFS",
+    "src": "Reserve Bank of Australia Bulletin, Nov 1995"
+   },
+   "src": "Reserve Bank of Australia Bulletin, Nov 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter five. Run. What did Leeson do when London finally asked the right question?",
+   "visual": {
+    "type": "chapter",
+    "n": 5,
+    "text": "Run",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35,
+   "chapter": "Run"
+  },
+  {
+   "say": "On the twenty-third of February, after a meeting had been called about the funding, Leeson left it, and fled with his wife to Malaysia.",
+   "visual": {
+    "type": "timeline",
+    "date": "23 Feb 1995",
+    "text": "Leeson walks out and flies to Kuala Lumpur",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "The next day, he faxed in his resignation.",
+   "visual": {
+    "type": "timeline",
+    "date": "24 Feb 1995",
+    "text": "Resignation by fax",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "That weekend, the Bank of England tried to save Barings. British banks offered capital, but no one would take on open-ended, unlimited liabilities.",
+   "visual": {
+    "type": "quote",
+    "text": "Other parties were not prepared to take on open-ended and therefore unlimited liabilities.",
+    "by": "Kenneth Clarke, 27 Feb 1995",
+    "src": "Hansard, HC Deb 27 Feb 1995"
+   },
+   "src": "Hansard, HC Deb 27 Feb 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "On Sunday the twenty-sixth of February, Barings collapsed and applied for administration.",
+   "visual": {
+    "type": "document",
+    "header": "House of Commons, 27 Feb 1995",
+    "title": "Barings",
+    "lines": [
+     "Unable to continue trading",
+     "!applying for administration"
+    ],
+    "stamp": "26 FEB 1995",
+    "src": "Hansard, HC Deb 27 Feb 1995"
+   },
+   "src": "Hansard, HC Deb 27 Feb 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "The Chancellor told MPs the losses appeared to be more than six hundred million pounds. On Leeson, he said this.",
+   "visual": {
+    "type": "quote",
+    "text": "Mr. Leeson has left his desk, no doubt because he finds it, at the very least, embarrassing",
+    "by": "Kenneth Clarke, 27 Feb 1995",
+    "src": "Hansard, HC Deb 27 Feb 1995"
+   },
+   "src": "Hansard, HC Deb 27 Feb 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Within days, the question was no longer how much. It was who else knew.",
+   "visual": {
+    "type": "title",
+    "text": "Who knew?",
+    "sub": "The question the inquiries had to answer",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "Leeson was detained at Frankfurt airport on the second of March.",
+   "visual": {
+    "type": "timeline",
+    "date": "2 Mar 1995",
+    "text": "Detained on arrival at Frankfurt",
+    "src": "Singapore NLB Infopedia, Collapse of Barings"
+   },
+   "src": "Singapore NLB Infopedia, Collapse of Barings",
+   "pause": 0.35
+  },
+  {
+   "say": "In Singapore, the finance minister appointed two inspectors, Michael Lim Choo San and Nicky Tan, to find out what happened at Barings Futures.",
+   "visual": {
+    "type": "timeline",
+    "date": "9 Mar 1995",
+    "text": "Singapore appoints inspectors",
+    "src": "Singapore NLB Infopedia, Collapse of Barings"
+   },
+   "src": "Singapore NLB Infopedia, Collapse of Barings",
+   "pause": 0.35
+  },
+  {
+   "say": "The Dutch group ING bought Barings for a symbolic one pound.",
+   "visual": {
+    "type": "stat",
+    "value": "£1",
+    "label": "what ING paid for Barings, 1995",
+    "red": false,
+    "src": "ING, 5 Mar 2025"
+   },
+   "src": "ING, 5 Mar 2025",
+   "pause": 0.35
+  },
+  {
+   "say": "Chapter six. The verdicts. When two inquiries and two English courts looked at Barings, who did they blame?",
+   "visual": {
+    "type": "chapter",
+    "n": 6,
+    "text": "The verdicts",
+    "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)"
+   },
+   "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)",
+   "pause": 0.35,
+   "chapter": "The verdicts"
+  },
+  {
+   "say": "In July, the Board of Banking Supervision reported. The final loss: eight hundred and twenty-seven million pounds. Nine hundred and twenty-seven million, with the costs of closing the positions.",
+   "visual": {
+    "type": "stats",
+    "title": "The bill",
+    "items": [
+     [
+      "£827m",
+      "loss, Feb 1995"
+     ],
+     [
+      "£927m",
+      "including closing-out costs"
+     ]
+    ],
+    "hi": 1,
+    "src": "Reserve Bank of Australia Bulletin, Nov 1995"
+   },
+   "src": "Reserve Bank of Australia Bulletin, Nov 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "It said such a massive unauthorised position could not have been built if there had been an effective system of controls.",
+   "visual": {
+    "type": "quote",
+    "text": "Such a massive unauthorised position could not have been established if there had been an effective system",
+    "by": "Board of Banking Supervision, via Kenneth Clarke",
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "It also found an error of judgment at the Bank of England, which in nineteen ninety-three had given Barings an informal concession on its large-exposure limit.",
+   "visual": {
+    "type": "list",
+    "title": "Criticisms of the Bank of England",
+    "items": [
+     "'An error of judgment' in 1993",
+     "Informal concession on the 25% limit",
+     "'A lack of rigour'"
+    ],
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "But it did not consider that the collapse pointed to the need for any fundamental change in how banks were supervised.",
+   "visual": {
+    "type": "quote",
+    "text": "The board does not consider that the events leading up to the collapse point to the need for any fundamental change",
+    "by": "Board of Banking Supervision, via Kenneth Clarke",
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Gordon Brown told the Commons the Bank should have been the first to know, but apparently was the last to be told.",
+   "visual": {
+    "type": "quote",
+    "text": "should have been the first to know, but apparently was the last to be told",
+    "by": "Gordon Brown MP, 18 Jul 1995",
+    "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)"
+   },
+   "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)",
+   "pause": 0.35
+  },
+  {
+   "say": "In October, Singapore's inspectors went further. They named Peter Norris and Leeson's boss, James Bax, and said they were unable to accept their denials.",
+   "visual": {
+    "type": "document",
+    "header": "Singapore inspectors' report",
+    "title": "Barings Futures (Singapore)",
+    "lines": [
+     "Peter Norris and James Bax named",
+     "!we are unable to accept their denial"
+    ],
+    "stamp": "17 OCT 1995",
+    "src": "AP via Deseret News, 17 Oct 1995"
+   },
+   "src": "AP via Deseret News, 17 Oct 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "The report blamed institutional incompetence and a total failure of internal controls.",
+   "visual": {
+    "type": "list",
+    "title": "Singapore inspectors, Oct 1995, as reported",
+    "items": [
+     "'Institutional incompetence'",
+     "A lack of understanding of futures",
+     "'Total failure of internal bank controls'"
+    ],
+    "src": "AP via Deseret News, 17 Oct 1995"
+   },
+   "src": "AP via Deseret News, 17 Oct 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Both men denied involvement. No court has found that anyone in London knew of the fraud.",
+   "visual": {
+    "type": "title",
+    "text": "Denied",
+    "sub": "Norris and Bax denied involvement",
+    "kicker": "Labelled",
+    "src": "AP via Deseret News, 17 Oct 1995"
+   },
+   "src": "AP via Deseret News, 17 Oct 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "The Board of Banking Supervision had been careful too. Its words: we cannot rule out the possibility that Leeson may have been acting in concert with one or more persons.",
+   "visual": {
+    "type": "quote",
+    "text": "we cannot rule out the possibility that Leeson may have been acting in concert with one or more persons",
+    "by": "Board of Banking Supervision, quoted by Diane Abbott MP",
+    "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)"
+   },
+   "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)",
+   "pause": 0.35
+  },
+  {
+   "say": "Leeson was extradited in November. On the first of December he pleaded guilty to two charges of fraud and forgery.",
+   "visual": {
+    "type": "timeline",
+    "date": "1 Dec 1995",
+    "text": "Guilty plea in Singapore",
+    "src": "Singapore NLB Infopedia, Collapse of Barings"
+   },
+   "src": "Singapore NLB Infopedia, Collapse of Barings",
+   "pause": 0.35
+  },
+  {
+   "say": "He was sentenced to six and a half years, and released in July nineteen ninety-nine.",
+   "visual": {
+    "type": "stats",
+    "title": "Nick Leeson",
+    "items": [
+     [
+      "6.5 years",
+      "sentence, Dec 1995"
+     ],
+     [
+      "3 Jul 1999",
+      "released, one-third remission"
+     ]
+    ],
+    "hi": 1,
+    "src": "Singapore NLB Infopedia, Collapse of Barings"
+   },
+   "src": "Singapore NLB Infopedia, Collapse of Barings",
+   "pause": 0.35
+  },
+  {
+   "say": "In nineteen ninety-eight, in a case brought to disqualify Barings directors, the High Court said this.",
+   "visual": {
+    "type": "quote",
+    "text": "the exercise of the power of delegation does not absolve a director from the duty to supervise",
+    "by": "High Court, Re Barings plc (No 5), 1998",
+    "src": "Re Barings plc (No 5), ChD 25 Nov 1998 (swarb.co.uk)"
+   },
+   "src": "Re Barings plc (No 5), ChD 25 Nov 1998 (swarb.co.uk)",
+   "pause": 0.35
+  },
+  {
+   "say": "Then, in June two thousand and three, came the auditors' trial. Claims against Coopers and Lybrand settled soon after it began. The judgment was on Deloitte and Touche in Singapore.",
+   "visual": {
+    "type": "timeline",
+    "date": "11 Jun 2003",
+    "text": "Judgment: BFS v Deloitte & Touche (Singapore)",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Mr Justice Evans-Lombe found Deloitte and Touche's audits negligent. He then turned to Barings itself.",
+   "visual": {
+    "type": "quote",
+    "text": "a very high level of fault by BFS and those to whom the board of BFS delegated their functions",
+    "by": "Mr Justice Evans-Lombe, 2003",
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Deloitte's damages were cut by between fifty and eighty per cent. From the end of April nineteen ninety-four, it was not liable at all.",
+   "visual": {
+    "type": "stats",
+    "title": "The auditors' liability",
+    "items": [
+     [
+      "50–80%",
+      "cut, Nov 1992 to Apr 1994"
+     ],
+     [
+      "Nil",
+      "from end-April 1994"
+     ]
+    ],
+    "hi": 1,
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Barings' own fault, the judge said, was so great as to be the only cause of the losses.",
+   "visual": {
+    "type": "document",
+    "header": "High Court, 11 June 2003",
+    "title": "Barings v Coopers & Lybrand",
+    "lines": [
+     "Contributory fault of BFS",
+     "!so great as to be the only cause of the losses suffered"
+    ],
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.35
+  },
+  {
+   "say": "Our analysis. This is our reading of the record, not a finding by any court or regulator.",
+   "visual": {
+    "type": "title",
+    "text": "What broke Barings?",
+    "sub": "Our reading of the record",
+    "kicker": "Our analysis",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35,
+   "chapter": "Our analysis"
+  },
+  {
+   "say": "Leeson committed the fraud. He admitted it and went to prison. But the paperwork keeps pointing back to London.",
+   "visual": {
+    "type": "list",
+    "title": "What the record shows",
+    "items": [
+     "One man ran trading and the checks",
+     "An audit warning ignored",
+     "Money sent without a check",
+     "Profits nobody questioned"
+    ],
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "The Board itself said the failings could not be blamed on the complexity of the business. These were basic checks: who does the trade, who records it, and who asks where the money goes.",
+   "visual": {
+    "type": "quote",
+    "text": "could not be attributed to the complexity of the business carried out within BFS",
+    "by": "Board of Banking Supervision, via the RBA",
+    "src": "Reserve Bank of Australia Bulletin, Nov 1995"
+   },
+   "src": "Reserve Bank of Australia Bulletin, Nov 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Barings' own internal auditors saw the danger in nineteen ninety-four. Nobody acted on it.",
+   "visual": {
+    "type": "stat",
+    "value": "1994",
+    "label": "the year the warning was written and ignored",
+    "red": true,
+    "src": "Hansard, HL Deb 18 Jul 1995"
+   },
+   "src": "Hansard, HL Deb 18 Jul 1995",
+   "pause": 0.35
+  },
+  {
+   "say": "Thirty years on, in February twenty twenty-five, Bloomberg reported Leeson's warning that sweeping deregulation risks paving the way for a repeat.",
+   "visual": {
+    "type": "quote",
+    "text": "risks paving the way for a repeat",
+    "by": "Bloomberg's summary of Nick Leeson, Feb 2025",
+    "src": "Bloomberg, 21 Feb 2025"
+   },
+   "src": "Bloomberg, 21 Feb 2025",
+   "pause": 0.35
+  },
+  {
+   "say": "Our verdict: one clerk hid the losses. A bank that never asked how he made his profits paid for them.",
+   "visual": {
+    "type": "quote",
+    "text": "One clerk hid the losses. A bank that never asked how he made his profits paid for them.",
+    "by": "Filed Under Failure, our analysis",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "Another fraud that hid in Asia while the auditors signed off: our Wirecard case file is linked on screen.",
+   "visual": {
+    "type": "title",
+    "text": "Wirecard",
+    "sub": "The €1.9bn nobody could find",
+    "kicker": "Watch next",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "Next Saturday: NMC Health. How did a hospital empire listed in London fall into administration months after a short-seller's report?",
+   "visual": {
+    "type": "title",
+    "text": "NMC Health",
+    "sub": "How did a London-listed hospital empire fall so fast?",
+    "kicker": "Next Saturday",
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.35
+  },
+  {
+   "say": "Every fact here is sourced in the description. Subscribe so the next case file finds you.",
+   "visual": {
+    "type": "document",
+    "header": "Filed Under Failure",
+    "title": "Case file 014: Barings",
+    "lines": [
+     "Sources in the description",
+     "!Next: NMC Health, Saturday"
+    ],
+    "src": "Filed Under Failure"
+   },
+   "src": "Filed Under Failure",
+   "pause": 0.8
+  }
+ ],
+ "shorts": [
+  {
+   "id": "a",
+   "title": "Nick Leeson's account 88888: opened as an 'error account', hidden from London #Shorts",
+   "hook": "Account 88888",
+   "blurb": "On 3 July 1992 Nick Leeson opened account 88888 at Barings Futures (Singapore), described on its form as a 'BFS error account'. Five days later its activity was left out of the reports sent to London (High Court, 2003).",
+   "scenes": [
+    {
+     "say": "On the third of July nineteen ninety-two, Nick Leeson opened an account at Barings in Singapore. Its number: eight eight eight eight eight.",
+     "caption": "3 July 1992: account 88888",
+     "visual": {
+      "type": "document",
+      "header": "Barings Futures (Singapore)",
+      "title": "Account 88888",
+      "lines": [
+       "Opened 3 July 1992",
+       "!BFS error account"
+      ],
+      "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "The form called it an error account. He had arrived in Singapore only three months earlier.",
+     "caption": "Called an \"error account\"",
+     "visual": {
+      "type": "quote",
+      "text": "BFS error account",
+      "by": "Account form, cited by the High Court",
+      "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "Five days later, he arranged for its activity to be left out of the reports sent to London.",
+     "caption": "Hidden from London's reports",
+     "visual": {
+      "type": "timeline",
+      "date": "8 Jul 1992",
+      "text": "88888 left out of the feed to London",
+      "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "By the collapse in February nineteen ninety-five, Barings' losses had reached eight hundred and twenty-seven million pounds.",
+     "caption": "Losses: £827m",
+     "visual": {
+      "type": "stat",
+      "value": "£827m",
+      "label": "cumulative loss after the collapse",
+      "red": true,
+      "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement)"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "So why did nobody in London look? The full story is in the video linked below.",
+     "caption": "Why did nobody look?",
+     "visual": {
+      "type": "title",
+      "text": "Why did nobody look?",
+      "sub": "Full episode linked below",
+      "src": "Filed Under Failure"
+     },
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Nick Leeson ran the trades and the back office. Barings' own auditors warned in 1994 #Shorts",
+   "hook": "He checked his own trades",
+   "blurb": "In 1994 Barings' internal auditors recommended that Nick Leeson, a trader, should not also run the back office in Singapore. Barings failed to implement the recommendation (Board of Banking Supervision report, as told to Parliament on 18 July 1995).",
+   "scenes": [
+    {
+     "say": "In nineteen ninety-four, Barings' own internal auditors warned that Nick Leeson should not run the back office.",
+     "caption": "1994: the auditors' warning",
+     "visual": {
+      "type": "document",
+      "header": "Barings internal audit, 1994",
+      "title": "Barings Futures (Singapore)",
+      "lines": [
+       "Trader: Nick Leeson",
+       "!should not have this responsibility for the back office"
+      ],
+      "src": "Hansard, HL Deb 18 Jul 1995"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "He was the trader in Singapore. He also ran the office that checked and settled his trades.",
+     "caption": "Trader AND back office",
+     "visual": {
+      "type": "stats",
+      "title": "Leeson's two jobs",
+      "items": [
+       [
+        "Front office",
+        "trading"
+       ],
+       [
+        "Back office",
+        "settlement"
+       ]
+      ],
+      "hi": 1,
+      "src": "Hansard, HL Deb 18 Jul 1995"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "The Chancellor later told Parliament that made his deception easier.",
+     "caption": "\"made his deception easier\"",
+     "visual": {
+      "type": "quote",
+      "text": "Leeson's deception was made easier",
+      "by": "Kenneth Clarke, 18 Jul 1995",
+      "src": "Hansard, HL Deb 18 Jul 1995"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "Barings failed to implement the recommendation. And no one in the bank accepted responsibility for his activities for the whole of nineteen ninety-four.",
+     "caption": "Nobody took responsibility",
+     "visual": {
+      "type": "quote",
+      "text": "No one within Barings accepted responsibility for Leeson's activities for the whole of 1994.",
+      "by": "Board of Banking Supervision",
+      "src": "Hansard, HL Deb 18 Jul 1995"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "So who should have stopped him? The full story is in the video linked below.",
+     "caption": "Who should have stopped him?",
+     "visual": {
+      "type": "title",
+      "text": "Who should have stopped him?",
+      "sub": "Full episode linked below",
+      "src": "Filed Under Failure"
+     },
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Barings: the money sent to Nick Leeson more than doubled in nine days in Feb 1995 #Shorts",
+   "hook": "$205m to $639m",
+   "blurb": "Barings' dollar funding to its Singapore futures unit was $205m on 30 Dec 1994 and more than doubled between 15 and 24 February 1995, reaching $639m (£403m) at the collapse (High Court, 2003). It was sent 'with no independent check on the validity of the requests' (Kenneth Clarke, 18 July 1995).",
+   "scenes": [
+    {
+     "say": "In Barings' final days, the money London sent to Nick Leeson in Singapore more than doubled in nine days.",
+     "caption": "Doubled in 9 days",
+     "visual": {
+      "type": "timeline",
+      "date": "15–24 Feb 1995",
+      "text": "Dollar funding more than doubles",
+      "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "At the end of nineteen ninety-four, it stood at two hundred and five million dollars.",
+     "caption": "Dec 1994: $205m",
+     "visual": {
+      "type": "stat",
+      "value": "$205m",
+      "label": "dollar funding, 30 Dec 1994",
+      "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "By the collapse, it was six hundred and thirty-nine million dollars. That's four hundred and three million pounds.",
+     "caption": "Collapse: $639m",
+     "visual": {
+      "type": "bars",
+      "title": "Dollar funding to Singapore",
+      "items": [
+       [
+        "30 Dec 1994",
+        205,
+        "$205m"
+       ],
+       [
+        "Collapse",
+        639,
+        "$639m"
+       ]
+      ],
+      "hi": 1,
+      "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "The Chancellor said it was sent with no independent check on the validity of the requests.",
+     "caption": "\"no independent check\"",
+     "visual": {
+      "type": "quote",
+      "text": "with no independent check on the validity of the requests",
+      "by": "Kenneth Clarke, 18 Jul 1995",
+      "src": "Hansard, HL Deb 18 Jul 1995"
+     },
+     "pause": 0.25
+    },
+    {
+     "say": "London thought it was lending to clients. So what was it really paying for? The full story is in the video linked below.",
+     "caption": "What was it paying for?",
+     "visual": {
+      "type": "title",
+      "text": "What was London paying for?",
+      "sub": "Full episode linked below",
+      "src": "Filed Under Failure"
+     },
+     "pause": 0.25
+    }
+   ]
+  }
+ ]
+}
