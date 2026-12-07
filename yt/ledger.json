@@ -1775,12 +1775,14 @@
     "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
    },
    "apiApplied": [
-    "013-ep-a0"
+    "013-ep-a0",
+    "013-ep-thumb0"
    ],
    "videoId": "Jy-U8PJ0FwI",
    "url": "https://www.youtube.com/watch?v=Jy-U8PJ0FwI",
    "uploadedAt": "2026-12-05T13:14:12.542369+05:00",
-   "publishAt": "2026-12-12T16:00:00Z"
+   "publishAt": "2026-12-12T16:00:00Z",
+   "thumbSet": true
   }
  ],
  "history": [
