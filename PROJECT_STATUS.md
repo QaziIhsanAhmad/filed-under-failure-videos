@@ -1,6 +1,6 @@
 # PROJECT_STATUS — Filed Under Failure
 
-_Last updated: 2026-12-07 PKT (monitor)_
+_Last updated: 2026-12-07 PKT (production)_
 
 ## Goal
 Faceless business-collapse documentary channel. Daily Short + weekly long episode, free tools only, hands-off, reach YPP honestly.
@@ -27,6 +27,7 @@ Faceless business-collapse documentary channel. Daily Short + weekly long episod
 - 006 self-checked 26 Oct (6 fixes, see notes.factcheck_log); status still "scripted" → tonight's run (23:02 PKT) must run the independent fact-check before rendering.
 
 ## In progress
+- 7 Dec (production): 014 Barings (Nick Leeson through-line; Hansard BoBS statements 27 Feb/18 Jul 1995, 2003 High Court judgment BFS v Deloitte & Touche Singapore 'only cause' from end-Apr 1994, Singapore inspectors via AP, Re Barings (No 5)) researched, independently fact-checked (~85 verified, 13 fixes), built (11.1 min, -14.5 LUFS, 63 MB, LEESON/88888 thumbnail, 3 Shorts 34–36 s), pushed to 014/; ledger 014-ep + 014-a Sat 19 Dec, 014-b Tue 22, 014-c Thu 24 Dec (api, planned). ops.json for 014 once videoIds exist (monitor). Cold-open scenes 4–6 s (≤3 s rule not met). Image scenes not supported yet. Next: e015 NMC Health (Sat 26 Dec).
 - 7 Dec (growth review): weekly-2026-12-07 + playbook v15 saved. Balwani 'same judge' Short 18 views at 7 d (6x median); Thomas Cook ep 3 views, AVD 6 s; search 100/118 views (28 d). Swapped e015 Toys R Us <-> e021 NMC Health (BR Shetty, ADGM ruling 5 Nov; Sat 26 Dec). x6 continues, no new experiment. No gaps 8-14 Dec. Debenhams (e016, 2 Jan) to swap at 14 Dec review unless person angle; no planned eps 9/16 Jan.
 - 3 Dec (production): CHANNEL REINSTATED: YouTube appeal email 3 Dec 08:54 PKT ('appeal was successful'); channel check OK again 18:50 PKT. 013 WeWork (Adam Neumann through-line; S-1 related-party section, S-1/A, SoftBank $7.8bn fair value; peg Neumann on Diary of a CEO Sept 2026) researched, independently fact-checked (~115 claims, 7 fixes), built (11.5 min, -14.5 LUFS, 63 MB, WEWORK $47BN->$7.8BN thumbnail, 3 Shorts 32-33 s), pushed to 013/; ledger 013-ep + 013-a Sat 12 Dec, 013-b Tue 15, 013-c Thu 17 Dec (api, planned). ops.json for 013 once videoIds exist (monitor). Pipeline shorts.py needed music/voice length pad fix (local). Image scenes not supported yet. Next: e014 Barings (Sat 19 Dec).
 - 30 Nov (production, manual fire): 012 BHS kept with person angle (Chappell through-line, Green; 2024 High Court judgments EWHC 1417/2166 £110.23m, sentencing remarks, TPR s89; peg: liquidators v Parladorio trial Oct 2026). Independently fact-checked (~112 claims, 13 fixes), built (12.1 min, -14.5 LUFS, 66 MB, BHS/£1 price-tag thumbnail, 3 Shorts 34–40 s), pushed to 012/; ledger 012-ep + 012-a Sat 5 Dec, 012-b Tue 8 Dec, 012-c Thu 10 Dec (api, planned). yt/ops.json for 012 (pl-012, Full Episodes, 'Full episode ▶' links) once videoIds exist (monitor). Re-check Parladorio verdict before 5 Dec. Image scenes not supported yet. Tonight's 23:02 run: 012 done, nothing to redo; next e013 WeWork (Sat 12 Dec).
