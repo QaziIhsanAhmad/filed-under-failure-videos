@@ -1783,6 +1783,66 @@
    "uploadedAt": "2026-12-05T13:14:12.542369+05:00",
    "publishAt": "2026-12-12T16:00:00Z",
    "thumbSet": true
+  },
+  {
+   "id": "014-ep",
+   "type": "video",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "title": "Nick Leeson: The £827m Secret in Account 88888",
+   "file": "014/014-barings.mp4",
+   "lane": "api",
+   "status": "planned",
+   "description": "Barings Bank collapse explained from the official inquiry and the High Court: how Nick Leeson hid £827m of losses in account 88888, and why a judge said Barings' own fault was the only cause from 1994.\n\nIn 1992 a 25-year-old settlements clerk with no trading experience was sent to run Barings' futures operation in Singapore. Within months he opened account 88888, an 'error account' kept out of the reports to London. We follow the paperwork: the Board of Banking Supervision's 1995 report as told to Parliament, the internal audit warning nobody acted on, the funding London sent without checking, the Kobe earthquake, Leeson's flight, the Singapore inspectors' findings, the 1998 directors' case and the 2003 auditors' judgment. Quotes are those of the people and bodies cited; reported figures are labelled; 'Our analysis' is our own reading.\n\nAnother fraud that hid in Asia while the auditors signed off: https://youtu.be/7HdQFaQpqzY\nSubscribe for the next case file: https://www.youtube.com/@FiledUnderFailure-d6j?sub_confirmation=1\n\nChapters\n0:00 Cold open\n0:30 The error account\n2:07 The star\n3:44 The money\n5:09 The earthquake\n6:05 Run\n7:16 The verdicts\n9:48 Our analysis\n\nSources\n[1] Hansard, HC Deb 18 July 1995, Barings (Chancellor's statement on the Board of Banking Supervision report): https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings\n[2] Hansard, HL Deb 18 July 1995, Barings (statement repeated in the Lords): https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings\n[3] Board of Banking Supervision, Report into the collapse of Barings Bank (HC 673, 18 July 1995): https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank\n[4] Hansard, HC Deb 27 February 1995, Barings: https://api.parliament.uk/historic-hansard/commons/1995/feb/27/barings\n[5] High Court, Barings plc & Anor v Coopers & Lybrand & Ors [2003] EWHC 1319 (Ch), 11 June 2003: https://caselaw.nationalarchives.gov.uk/ewhc/ch/2003/1319\n[6] Reserve Bank of Australia Bulletin, Implications of the Barings Collapse for Bank Supervisors (Nov 1995): https://www.rba.gov.au/publications/bulletin/1995/nov/1.html\n[7] National Library Board Singapore, Infopedia: Collapse of Barings: https://eresources.nlb.gov.sg/infopedia/articles/SIP_1531_2009-06-11.html\n[8] AP via Deseret News, Singapore says Barings is entirely to blame for fiasco (17 Oct 1995): https://www.deseret.com/1995/10/17/19199233/singapore-says-barings-is-entirely-to-blame-for-fiasco/\n[9] Britannica, Bankruptcy of Barings Bank: https://www.britannica.com/event/bankruptcy-of-Barings-Bank\n[10] ING, ING's £1 deal: 30 years of UK growth (5 Mar 2025): https://ing.com/news/2025/03/ings-1-deal-30-years-of-uk-growth.html\n[11] Re Barings plc (No 5), Secretary of State for Trade and Industry v Baker, ChD 25 Nov 1998 (summary, swarb.co.uk): https://swarb.co.uk/?p=77300\n[12] Bloomberg, 'Original Rogue Trader' Nick Leeson talks Barings (21 Feb 2025): https://www.bloomberg.com/news/videos/2025-02-21/leeson-we-had-one-compliance-officer-at-barings-video\n\nFiled Under Failure tells business collapses and comebacks from the public record. Findings and quotes are those of the bodies cited. Narration uses a synthetic voice; graphics are our own. Music: original.\n\n#BaringsBank #NickLeeson #BaringsBankcollapse",
+   "altered": {
+    "disclose": false,
+    "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
+   }
+  },
+  {
+   "id": "014-a",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "type": "short",
+   "title": "Nick Leeson's account 88888: opened as an 'error account', hidden from London #Shorts",
+   "file": "014/014-barings-short-a.mp4",
+   "lane": "api",
+   "status": "planned",
+   "description": "Full episode ▶ \"Nick Leeson: The £827m Secret in Account 88888\" on Filed Under Failure.\n\nOn 3 July 1992 Nick Leeson opened account 88888 at Barings Futures (Singapore), described on its form as a 'BFS error account'. Five days later its activity was left out of the reports sent to London (High Court, 2003).\n\nSources: Hansard, HC Deb 18 July 1995, Barings (Chancellor's statement on the Board of Banking Supervision report); Hansard, HL Deb 18 July 1995, Barings (statement repeated in the Lords); Board of Banking Supervision, Report into the collapse of Barings Bank (HC 673, 18 July 1995) (full list in the episode description).\nNarration uses a synthetic voice; graphics are our own.\n\n#Shorts #BaringsBank #NickLeeson #BaringsBankcollapse",
+   "altered": {
+    "disclose": false,
+    "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
+   }
+  },
+  {
+   "id": "014-b",
+   "date": "2026-12-22",
+   "time": "21:00",
+   "type": "short",
+   "title": "Nick Leeson ran the trades and the back office. Barings' own auditors warned in 1994 #Shorts",
+   "file": "014/014-barings-short-b.mp4",
+   "lane": "api",
+   "status": "planned",
+   "description": "Full episode ▶ \"Nick Leeson: The £827m Secret in Account 88888\" on Filed Under Failure.\n\nIn 1994 Barings' internal auditors recommended that Nick Leeson, a trader, should not also run the back office in Singapore. Barings failed to implement the recommendation (Board of Banking Supervision report, as told to Parliament on 18 July 1995).\n\nSources: Hansard, HC Deb 18 July 1995, Barings (Chancellor's statement on the Board of Banking Supervision report); Hansard, HL Deb 18 July 1995, Barings (statement repeated in the Lords); Board of Banking Supervision, Report into the collapse of Barings Bank (HC 673, 18 July 1995) (full list in the episode description).\nNarration uses a synthetic voice; graphics are our own.\n\n#Shorts #BaringsBank #NickLeeson #BaringsBankcollapse",
+   "altered": {
+    "disclose": false,
+    "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
+   }
+  },
+  {
+   "id": "014-c",
+   "date": "2026-12-24",
+   "time": "21:00",
+   "type": "short",
+   "title": "Barings: the money sent to Nick Leeson more than doubled in nine days in Feb 1995 #Shorts",
+   "file": "014/014-barings-short-c.mp4",
+   "lane": "api",
+   "status": "planned",
+   "description": "Full episode ▶ \"Nick Leeson: The £827m Secret in Account 88888\" on Filed Under Failure.\n\nBarings' dollar funding to its Singapore futures unit was $205m on 30 Dec 1994 and more than doubled between 15 and 24 February 1995, reaching $639m (£403m) at the collapse (High Court, 2003). It was sent 'with no independent check on the validity of the requests' (Kenneth Clarke, 18 July 1995).\n\nSources: Hansard, HC Deb 18 July 1995, Barings (Chancellor's statement on the Board of Banking Supervision report); Hansard, HL Deb 18 July 1995, Barings (statement repeated in the Lords); Board of Banking Supervision, Report into the collapse of Barings Bank (HC 673, 18 July 1995) (full list in the episode description).\nNarration uses a synthetic voice; graphics are our own.\n\n#Shorts #BaringsBank #NickLeeson #BaringsBankcollapse",
+   "altered": {
+    "disclose": false,
+    "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
+   }
   }
  ],
  "history": [

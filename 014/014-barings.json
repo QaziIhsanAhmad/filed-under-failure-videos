@@ -51,11 +51,13 @@
   "legal": "Leeson's fraud: guilty plea (Singapore, 1 Dec 1995). Singapore inspectors' criticisms of Norris/Bax labelled as reported by AP, with their denials; stated that no court has found anyone in London knew. Auditors' negligence and contributory-fault findings from the 2003 judgment. Bloomberg's paraphrase of Leeson labelled as Bloomberg's summary. 'Our analysis' labelled.",
   "links": "Related: 007 Wirecard (https://youtu.be/7HdQFaQpqzY). Next: 015 NMC Health (Sat 26 Dec).",
   "image_scenes": "not supported yet",
-  "factcheck_log": "7 Dec 2026 independent sub-agent: ~85 claims verified (whole 2003 judgment read; Hansard 27 Feb + 18 Jul (HC/HL), RBA, NLB, AP, Britannica, ING, swarb, Bloomberg). Fixed: Hawes = treasurer (not settlements); 2003 judgment was BFS v Deloitte & Touche Singapore (C&L claims settled), negligence/contributory findings attributed to D&T; 'no previous trading experience' verbatim; £827m line attributed to Clarke's Commons statement; 88888 hid 'most' of £827m (judgment £791m on 88888); Osaka and 'straddles' dropped (not in sources); 'applied for administration' on 26 Feb; 'two inquiries and two English courts'; 'served about 3.5 years' removed; C&L Singapore = 1994 auditor; Short c title wording."
+  "factcheck_log": "7 Dec 2026 independent sub-agent: ~85 claims verified (whole 2003 judgment read; Hansard 27 Feb + 18 Jul (HC/HL), RBA, NLB, AP, Britannica, ING, swarb, Bloomberg). Fixed: Hawes = treasurer (not settlements); 2003 judgment was BFS v Deloitte & Touche Singapore (C&L claims settled), negligence/contributory findings attributed to D&T; 'no previous trading experience' verbatim; £827m line attributed to Clarke's Commons statement; 88888 hid 'most' of £827m (judgment £791m on 88888); Osaka and 'straddles' dropped (not in sources); 'applied for administration' on 26 Feb; 'two inquiries and two English courts'; 'served about 3.5 years' removed; C&L Singapore = 1994 auditor; Short c title wording.",
+  "build": "7 Dec 2026: 11.1 min, -14.5 LUFS, 63 MB; thumbnail LEESON (~30% height) + 88888 board + '£827 million' Hansard excerpt (thumb014 variant of yt/thumb_hero.py); Shorts 35.8/33.8/34.2 s, 1080x1920. Cold open: scene 1 6.2 s, promise at 6 s, 'Today' line ~20 s, chapter 1 at 0:30; scenes 3-6 s (<=3 s rule not met by TTS sentence lengths).",
+  "ledger": "014-ep + 014-a Sat 19 Dec, 014-b Tue 22 Dec, 014-c Thu 24 Dec 21:00 PKT (lane api, planned). ops.json (pl-014, Full Episodes, 'Full episode ▶' links) once videoIds exist (monitor)."
  },
  "scenes": [
   {
-   "say": "One account, numbered eight eight eight eight eight. How did it hide most of an eight-hundred-and-twenty-seven-million-pound loss?",
+   "say": "One account hid most of an eight-hundred-and-twenty-seven-million-pound loss. How?",
    "visual": {
     "type": "document",
     "header": "House of Commons, 18 Jul 1995",
@@ -70,6 +72,21 @@
    "src": "Hansard, HC Deb 18 Jul 1995 (BoBS report statement); Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
    "pause": 0.15,
    "chapter": "Cold open"
+  },
+  {
+   "say": "By the end, you'll see who a High Court judge said was really to blame.",
+   "visual": {
+    "type": "document",
+    "header": "High Court, Chancery Division",
+    "title": "Barings v Coopers & Lybrand",
+    "lines": [
+     "Judgment, 11 June 2003",
+     "!so great as to be the only cause of the losses suffered"
+    ],
+    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
+   },
+   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
+   "pause": 0.15
   },
   {
    "say": "It sat inside Barings, a bank founded in seventeen sixty-two.",
@@ -126,21 +143,6 @@
    "pause": 0.15
   },
   {
-   "say": "By the end, you'll see who a High Court judge said was really to blame.",
-   "visual": {
-    "type": "document",
-    "header": "High Court, Chancery Division",
-    "title": "Barings v Coopers & Lybrand",
-    "lines": [
-     "Judgment, 11 June 2003",
-     "!so great as to be the only cause of the losses suffered"
-    ],
-    "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)"
-   },
-   "src": "Barings v Coopers & Lybrand [2003] EWHC 1319 (Ch)",
-   "pause": 0.15
-  },
-  {
    "say": "Today: how one man hid the losses, why nobody in London stopped him, and who paid.",
    "visual": {
     "type": "list",
@@ -156,7 +158,7 @@
     "src": "Filed Under Failure"
    },
    "src": "Filed Under Failure",
-   "pause": 0.15
+   "pause": 1.0
   },
   {
    "say": "Chapter one. The error account. Why would a new manager hide one account from his own head office?",
