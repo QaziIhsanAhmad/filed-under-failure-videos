@@ -1,0 +1,23 @@
+1
+00:00:00,250 --> 00:00:07,759
+Automate the check. Review the edge cases. Here's how Identixa, the identity platform we built, splits the work.
+
+2
+00:00:08,609 --> 00:00:14,156
+First, your app sends the ID document and a selfie through one REST API.
+
+3
+00:00:15,006 --> 00:00:24,286
+Second, the checks run on their own. OCR reads the document, face matching compares the photos, and the name is screened against watchlists.
+
+4
+00:00:25,136 --> 00:00:34,011
+Third, the edge cases. A low face match score or a possible watchlist match goes to a review dashboard, where a person decides.
+
+5
+00:00:34,861 --> 00:00:43,949
+Clear passes go straight back to your app. Reviewers only see the cases that need judgement, and every decision is kept in an audit trail.
+
+6
+00:00:44,799 --> 00:00:54,313
+Adding identity checks to your product? Plan the review queue from day one. Book a free 30-minute scoping call at xenovasolutions.com.

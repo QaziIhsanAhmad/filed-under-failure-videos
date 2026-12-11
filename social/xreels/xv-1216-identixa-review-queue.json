@@ -1,0 +1,65 @@
+{
+ "id": "xv-1216-identixa-review-queue",
+ "cal": "xv-1216",
+ "date": "2026-12-16",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "Identity checks, explained",
+   "title": "Automate the check. *Review the edge cases.*",
+   "body": "How Identixa, the platform we built, splits the work.",
+   "say": "Automate the check. Review the edge cases. Here's how Identixa, the identity platform we built, splits the work."
+  },
+  {
+   "layout": "step",
+   "n": "01",
+   "kicker": "One API call",
+   "title": "Your app sends the ID and a selfie",
+   "body": "Everything goes through *one REST API.*",
+   "say": "First, your app sends the I D document and a selfie through one rest A P I.",
+   "sub": "First, your app sends the ID document and a selfie through one REST API."
+  },
+  {
+   "layout": "step",
+   "n": "02",
+   "kicker": "Checks run automatically",
+   "title": "OCR, face match, AML screening",
+   "body": "The document is read, the faces compared and the name *screened against watchlists.*",
+   "say": "Second, the checks run on their own. O C R reads the document, face matching compares the photos, and the name is screened against watchlists.",
+   "sub": "Second, the checks run on their own. OCR reads the document, face matching compares the photos, and the name is screened against watchlists."
+  },
+  {
+   "layout": "step",
+   "n": "03",
+   "kicker": "The review queue",
+   "title": "Edge cases go to a person",
+   "body": "A low face-match score or a possible watchlist match *waits on a review dashboard.*",
+   "say": "Third, the edge cases. A low face match score or a possible watchlist match goes to a review dashboard, where a person decides."
+  },
+  {
+   "layout": "flow",
+   "kicker": "Why split it",
+   "title": "Speed for most users. *Judgement where it counts.*",
+   "nodes": [
+    {"label": "Clear pass", "sub": "result back through the API"},
+    {"label": "Edge case", "sub": "a reviewer approves or rejects"},
+    {"label": "Every decision", "sub": "kept in an audit trail"}
+   ],
+   "say": "Clear passes go straight back to your app. Reviewers only see the cases that need judgement, and every decision is kept in an audit trail."
+  },
+  {
+   "layout": "cta",
+   "kicker": "Adding identity checks?",
+   "title": "Plan the review queue *from day one.*",
+   "body": "Book a free 30-minute scoping call.",
+   "cta": "xenovasolutions.com/contact",
+   "say": "Adding identity checks to your product? Plan the review queue from day one. Book a free thirty minute scoping call at xenova solutions dot com.",
+   "sub": "Adding identity checks to your product? Plan the review queue from day one. Book a free 30-minute scoping call at xenovasolutions.com."
+  }
+ ],
+ "post": {
+  "yt_title": "Identity check API + human review queue, explained #Shorts",
+  "caption": "Automate the check. Review the edge cases.\n\nHow Identixa, the identity verification platform we built, splits the work:\n01 Your app sends the ID and a selfie through one REST API\n02 OCR, face matching and AML screening run automatically\n03 Low scores and possible watchlist matches go to a review dashboard\n\nAdding identity checks? Book a free 30-minute scoping call. Link in bio.\n\n#kyc #identityverification #fintech #api #compliance #softwaredevelopment",
+  "yt_description": "How an identity check API and a human review queue work together, explained with Identixa, the identity verification platform built by Xenova Solutions: your app sends the ID document and a selfie through one REST API, OCR, face matching and AML screening run automatically, and edge cases (low face-match scores, possible watchlist matches) go to a review dashboard where a person decides.\n\nAdding identity checks to your product? Book a free 30-minute scoping call: https://xenovasolutions.com/contact\n\n#KYC #FinTech #Shorts"
+ }
+}

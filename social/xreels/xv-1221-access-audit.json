@@ -1,0 +1,65 @@
+{
+ "id": "xv-1221-access-audit",
+ "cal": "xv-1221",
+ "date": "2026-12-21",
+ "scenes": [
+  {
+   "layout": "hook",
+   "kicker": "Security basics, explained",
+   "title": "Remove old logins *today.*",
+   "body": "A quick audit: who still has access?",
+   "say": "Remove old logins today. Here's a quick audit of who still has access to your business tools."
+  },
+  {
+   "layout": "step",
+   "n": "01",
+   "kicker": "List your tools",
+   "title": "Write down every system",
+   "body": "Email, file storage, CRM, payments, *website and domain.*",
+   "say": "First, list every tool your business runs on. Email, file storage, your C R M, payments, your website and your domain.",
+   "sub": "First, list every tool your business runs on. Email, file storage, your CRM, payments, your website and your domain."
+  },
+  {
+   "layout": "step",
+   "n": "02",
+   "kicker": "Check the user lists",
+   "title": "Compare with your team today",
+   "body": "Look for people who left and *contractors whose work is done.*",
+   "say": "Second, open the user list in each tool and compare it with your team today. Look for people who left, and contractors whose work is done."
+  },
+  {
+   "layout": "step",
+   "n": "03",
+   "kicker": "Remove and reset",
+   "title": "Remove access, change shared passwords",
+   "body": "If a login was shared, *change it after anyone leaves.*",
+   "say": "Third, remove those accounts. And if a password was shared, change it, because everyone who knew it still does."
+  },
+  {
+   "layout": "flow",
+   "kicker": "Keep it tidy",
+   "title": "Make it a habit, *not a clean-up.*",
+   "nodes": [
+    {"label": "Someone leaves", "sub": "remove access the same day"},
+    {"label": "Admin rights", "sub": "only for people who need them"},
+    {"label": "Two-factor sign-in", "sub": "on for every account"}
+   ],
+   "say": "Then make it a habit. Remove access the day someone leaves, keep admin rights for the people who need them, and turn on two factor sign in everywhere.",
+   "sub": "Then make it a habit. Remove access the day someone leaves, keep admin rights for the people who need them, and turn on two-factor sign-in everywhere."
+  },
+  {
+   "layout": "cta",
+   "kicker": "Not sure who can see what?",
+   "title": "Let's map your *access together.*",
+   "body": "Book a free 30-minute scoping call.",
+   "cta": "xenovasolutions.com/contact",
+   "say": "Not sure who can see what? Book a free thirty minute scoping call at xenova solutions dot com.",
+   "sub": "Not sure who can see what? Book a free 30-minute scoping call at xenovasolutions.com."
+  }
+ ],
+ "post": {
+  "yt_title": "Who still has access? A quick login audit for small businesses #Shorts",
+  "caption": "Remove old logins today.\n\nA quick access audit:\n01 List every tool: email, files, CRM, payments, website, domain\n02 Compare each user list with your team today\n03 Remove leavers and finished contractors; change shared passwords\nThen: same-day offboarding, admin rights only where needed, two-factor on.\n\nNot sure who can see what? Book a free 30-minute scoping call. Link in bio.\n\n#cybersecurity #smallbusiness #accessmanagement #offboarding #2fa #itsecurity",
+  "yt_description": "A quick access audit for small businesses: list every tool (email, file storage, CRM, payments, website, domain), compare each user list with your current team, remove people who left and contractors whose work is done, and change any shared passwords. Then make it a habit: remove access the day someone leaves, keep admin rights to the people who need them, and turn on two-factor sign-in.\n\nNot sure who can see what? Book a free 30-minute scoping call: https://xenovasolutions.com/contact\n\n#CyberSecurity #SmallBusiness #Shorts"
+ }
+}

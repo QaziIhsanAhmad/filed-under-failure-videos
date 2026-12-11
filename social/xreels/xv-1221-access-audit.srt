@@ -1,0 +1,23 @@
+1
+00:00:00,250 --> 00:00:06,202
+Remove old logins today. Here's a quick audit of who still has access to your business tools.
+
+2
+00:00:07,052 --> 00:00:15,649
+First, list every tool your business runs on. Email, file storage, your CRM, payments, your website and your domain.
+
+3
+00:00:16,499 --> 00:00:25,545
+Second, open the user list in each tool and compare it with your team today. Look for people who left, and contractors whose work is done.
+
+4
+00:00:26,395 --> 00:00:33,328
+Third, remove those accounts. And if a password was shared, change it, because everyone who knew it still does.
+
+5
+00:00:34,178 --> 00:00:43,501
+Then make it a habit. Remove access the day someone leaves, keep admin rights for the people who need them, and turn on two-factor sign-in everywhere.
+
+6
+00:00:44,351 --> 00:00:50,751
+Not sure who can see what? Book a free 30-minute scoping call at xenovasolutions.com.
