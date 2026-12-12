@@ -1,4 +1,29 @@
 {
- "generated": "2026-12-11T20:48:50.726460+05:00",
- "items": []
+ "generated": "2026-12-12T06:21:33.610139+05:00",
+ "items": [
+  {
+   "id": "014-ep-a0",
+   "row": "014-ep",
+   "kind": "video",
+   "channel": "fuf",
+   "file": "014/014-barings.mp4",
+   "ctype": "video/mp4",
+   "size": 63422243,
+   "meta": "{\"snippet\": {\"title\": \"Nick Leeson: The £827m Secret in Account 88888\", \"description\": \"Barings Bank collapse explained from the official inquiry and the High Court: how Nick Leeson hid £827m of losses in account 88888, and why a judge said Barings' own fault was the only cause from 1994.\\n\\nAnother fraud that hid in Asia while the auditors signed off: https://youtu.be/7HdQFaQpqzY\\nSubscribe for the next case file: https://www.youtube.com/@FiledUnderFailure-d6j?sub_confirmation=1\\n\\nChapters\\n0:00 Cold open\\n0:30 The error account\\n2:07 The star\\n3:44 The money\\n5:09 The earthquake\\n6:05 Run\\n7:16 The verdicts\\n9:48 Our analysis\\n\\nSources\\n[1] Hansard, HC Deb 18 July 1995, Barings (Chancellor's statement on the Board of Banking Supervision report): https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings\\n[2] Hansard, HL Deb 18 July 1995, Barings (statement repeated in the Lords): https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings\\n[3] Board of Banking Supervision, Report into the collapse of Barings Bank (HC 673, 18 July 1995): https://www.gov.uk/government/publications/report-into-the-collapse-of-barings-bank\\n[4] Hansard, HC Deb 27 February 1995, Barings: https://api.parliament.uk/historic-hansard/commons/1995/feb/27/barings\\n[5] High Court, Barings plc & Anor v Coopers & Lybrand & Ors [2003] EWHC 1319 (Ch), 11 June 2003: https://caselaw.nationalarchives.gov.uk/ewhc/ch/2003/1319\\n[6] Reserve Bank of Australia Bulletin, Implications of the Barings Collapse for Bank Supervisors (Nov 1995): https://www.rba.gov.au/publications/bulletin/1995/nov/1.html\\n[7] National Library Board Singapore, Infopedia: Collapse of Barings: https://eresources.nlb.gov.sg/infopedia/articles/SIP_1531_2009-06-11.html\\n[8] AP via Deseret News, Singapore says Barings is entirely to blame for fiasco (17 Oct 1995): https://www.deseret.com/1995/10/17/19199233/singapore-says-barings-is-entirely-to-blame-for-fiasco/\\n[9] Britannica, Bankruptcy of Barings Bank: https://www.britannica.com/event/bankruptcy-of-Barings-Bank\\n[10] ING, ING's £1 deal: 30 years of UK growth (5 Mar 2025): https://ing.com/news/2025/03/ings-1-deal-30-years-of-uk-growth.html\\n[11] Re Barings plc (No 5), Secretary of State for Trade and Industry v Baker, ChD 25 Nov 1998 (summary, swarb.co.uk): https://swarb.co.uk/?p=77300\\n[12] Bloomberg, 'Original Rogue Trader' Nick Leeson talks Barings (21 Feb 2025): https://www.bloomberg.com/news/videos/2025-02-21/leeson-we-had-one-compliance-officer-at-barings-video\\n\\nFiled Under Failure tells business collapses and comebacks from the public record. Findings and quotes are those of the bodies cited. Narration uses a synthetic voice; graphics are our own. Music: original.\\n\\n#BaringsBank #NickLeeson #BaringsBankcollapse\", \"tags\": [\"Barings Bank\", \"Nick Leeson\", \"Barings Bank collapse\", \"rogue trader\", \"account 88888\", \"Barings explained\", \"Bank of England\", \"business documentary\"], \"categoryId\": \"27\", \"defaultLanguage\": \"en\", \"defaultAudioLanguage\": \"en\"}, \"status\": {\"selfDeclaredMadeForKids\": false, \"containsSyntheticMedia\": false, \"privacyStatus\": \"private\", \"publishAt\": \"2026-12-19T16:00:00Z\"}}",
+   "path": "/../upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+   "publishAt": "2026-12-19T16:00:00Z"
+  },
+  {
+   "id": "014-a-a0",
+   "row": "014-a",
+   "kind": "video",
+   "channel": "fuf",
+   "file": "014/014-barings-short-a.mp4",
+   "ctype": "video/mp4",
+   "size": 4502653,
+   "meta": "{\"snippet\": {\"title\": \"Nick Leeson's account 88888: opened as an 'error account', hidden from London #Shorts\", \"description\": \"Full episode ▶ \\\"Nick Leeson: The £827m Secret in Account 88888\\\" on Filed Under Failure.\\n\\nOn 3 July 1992 Nick Leeson opened account 88888 at Barings Futures (Singapore), described on its form as a 'BFS error account'. Five days later its activity was left out of the reports sent to London (High Court, 2003).\\n\\nSources: Hansard, HC Deb 18 July 1995, Barings (Chancellor's statement on the Board of Banking Supervision report); Hansard, HL Deb 18 July 1995, Barings (statement repeated in the Lords); Board of Banking Supervision, Report into the collapse of Barings Bank (HC 673, 18 July 1995) (full list in the episode description).\\nNarration uses a synthetic voice; graphics are our own.\\n\\n#Shorts #BaringsBank #NickLeeson #BaringsBankcollapse\", \"tags\": [\"Barings Bank\", \"Nick Leeson\", \"Barings Bank collapse\", \"rogue trader\", \"account 88888\", \"Barings explained\", \"Bank of England\", \"business documentary\"], \"categoryId\": \"27\", \"defaultLanguage\": \"en\", \"defaultAudioLanguage\": \"en\"}, \"status\": {\"selfDeclaredMadeForKids\": false, \"containsSyntheticMedia\": false, \"privacyStatus\": \"private\", \"publishAt\": \"2026-12-19T16:00:00Z\"}}",
+   "path": "/../upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+   "publishAt": "2026-12-19T16:00:00Z"
+  }
+ ]
 }

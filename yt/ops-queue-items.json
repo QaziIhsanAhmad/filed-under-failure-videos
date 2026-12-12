@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "id": "pi-013-mTcOGmz555w",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "body": "{\"snippet\": {\"playlistId\": \"PLb3H27eQbGn0\", \"position\": 2, \"resourceId\": {\"kind\": \"youtube#video\", \"videoId\": \"mTcOGmz555w\"}}}"
+ },
+ {
+  "id": "get-mTcOGmz555w",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=mTcOGmz555w",
+  "body": ""
+ },
+ {
+  "id": "pi-013-VtDAqxADTNQ",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "body": "{\"snippet\": {\"playlistId\": \"PLb3H27eQbGn0\", \"position\": 3, \"resourceId\": {\"kind\": \"youtube#video\", \"videoId\": \"VtDAqxADTNQ\"}}}"
+ },
+ {
+  "id": "get-VtDAqxADTNQ",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=VtDAqxADTNQ",
+  "body": ""
+ }
+]
