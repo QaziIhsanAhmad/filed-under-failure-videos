@@ -4934,5 +4934,117 @@
     "defaultAudioLanguage": "en"
    }
   }
+ },
+ {
+  "id": "pi-013-mTcOGmz555w",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-013"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-013",
+    "position": 2,
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "mTcOGmz555w"
+    }
+   }
+  }
+ },
+ {
+  "id": "get-mTcOGmz555w",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=mTcOGmz555w"
+ },
+ {
+  "id": "upd-mTcOGmz555w",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "after": [
+   "get-mTcOGmz555w"
+  ],
+  "transform": {
+   "kind": "replace_line",
+   "prefix": "Full episode",
+   "text": "Full episode ▶ https://youtu.be/Jy-U8PJ0FwI"
+  },
+  "body": {
+   "id": "mTcOGmz555w",
+   "snippet": {
+    "title": "Adam Neumann: WeWork gave a Neumann-run entity $5.9m for the 'we' trademarks #Shorts",
+    "categoryId": "27",
+    "description": "@desc:get-mTcOGmz555w",
+    "tags": [
+     "WeWork",
+     "WeWork collapse",
+     "Adam Neumann",
+     "WeWork IPO",
+     "WeWork explained",
+     "SoftBank",
+     "Masayoshi Son",
+     "business documentary"
+    ],
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+   }
+  }
+ },
+ {
+  "id": "pi-013-VtDAqxADTNQ",
+  "method": "POST",
+  "path": "/v3/playlistItems?part=snippet",
+  "after": [
+   "pl-013"
+  ],
+  "body": {
+   "snippet": {
+    "playlistId": "@res:pl-013",
+    "position": 3,
+    "resourceId": {
+     "kind": "youtube#video",
+     "videoId": "VtDAqxADTNQ"
+    }
+   }
+  }
+ },
+ {
+  "id": "get-VtDAqxADTNQ",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet&id=VtDAqxADTNQ"
+ },
+ {
+  "id": "upd-VtDAqxADTNQ",
+  "method": "PUT",
+  "path": "/v3/videos?part=snippet",
+  "after": [
+   "get-VtDAqxADTNQ"
+  ],
+  "transform": {
+   "kind": "replace_line",
+   "prefix": "Full episode",
+   "text": "Full episode ▶ https://youtu.be/Jy-U8PJ0FwI"
+  },
+  "body": {
+   "id": "VtDAqxADTNQ",
+   "snippet": {
+    "title": "WeWork: valued at $47bn in January 2019, $7.8bn on SoftBank's books by September #Shorts",
+    "categoryId": "27",
+    "description": "@desc:get-VtDAqxADTNQ",
+    "tags": [
+     "WeWork",
+     "WeWork collapse",
+     "Adam Neumann",
+     "WeWork IPO",
+     "WeWork explained",
+     "SoftBank",
+     "Masayoshi Son",
+     "business documentary"
+    ],
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+   }
+  }
  }
 ]
