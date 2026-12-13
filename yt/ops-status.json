@@ -285,10 +285,10 @@
  "pi-013-QevytVpPW_M": "done",
  "get-QevytVpPW_M": "done",
  "upd-QevytVpPW_M": "done",
- "pi-013-mTcOGmz555w": "queued",
- "get-mTcOGmz555w": "queued",
- "upd-mTcOGmz555w": "waiting",
- "pi-013-VtDAqxADTNQ": "queued",
- "get-VtDAqxADTNQ": "queued",
- "upd-VtDAqxADTNQ": "waiting"
+ "pi-013-mTcOGmz555w": "done",
+ "get-mTcOGmz555w": "done",
+ "upd-mTcOGmz555w": "queued",
+ "pi-013-VtDAqxADTNQ": "done",
+ "get-VtDAqxADTNQ": "done",
+ "upd-VtDAqxADTNQ": "queued"
 }
