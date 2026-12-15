@@ -1744,7 +1744,7 @@
    "title": "Adam Neumann: WeWork gave a Neumann-run entity $5.9m for the 'we' trademarks #Shorts",
    "file": "013/013-wework-short-b.mp4",
    "lane": "api",
-   "status": "scheduled",
+   "status": "published",
    "description": "Full episode ▶ \"Adam Neumann's WeWork: From $47bn to $7.8bn in 9 Months\" on Filed Under Failure.\n\nWeWork's 2019 IPO filing disclosed that WE Holdings LLC assigned the 'we' family trademarks to the company for partnership interests worth about $5.9m. A 3 Sep 2019 amendment said the deal was unwound.\n\nSources: SEC, The We Company, Form S-1 (14 Aug 2019); SEC, The We Company, Form S-1/A (3 Sep 2019); Fortune, WeWork cuts power of founder Adam Neumann (13 Sep 2019) (full list in the episode description).\nNarration uses a synthetic voice; graphics are our own.\n\n#Shorts #WeWork #WeWorkcollapse #AdamNeumann",
    "altered": {
     "disclose": false,
@@ -1756,7 +1756,9 @@
    "videoId": "mTcOGmz555w",
    "url": "https://www.youtube.com/shorts/mTcOGmz555w",
    "uploadedAt": "2026-12-09T13:14:09.715882+05:00",
-   "publishAt": "2026-12-15T16:00:00Z"
+   "publishAt": "2026-12-15T16:00:00Z",
+   "verifiedAt": "2026-12-15T22:03:31.721555+05:00",
+   "verification": "channel page"
   },
   {
    "id": "013-c",
@@ -1821,12 +1823,14 @@
     "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
    },
    "apiApplied": [
-    "014-ep-a0"
+    "014-ep-a0",
+    "014-ep-thumb0"
    ],
    "videoId": "cXaA6U63x3M",
    "url": "https://www.youtube.com/watch?v=cXaA6U63x3M",
    "uploadedAt": "2026-12-13T13:14:14.642493+05:00",
-   "publishAt": "2026-12-19T16:00:00Z"
+   "publishAt": "2026-12-19T16:00:00Z",
+   "thumbSet": true
   },
   {
    "id": "014-a",
@@ -1858,12 +1862,19 @@
    "title": "Nick Leeson ran the trades and the back office. Barings' own auditors warned in 1994 #Shorts",
    "file": "014/014-barings-short-b.mp4",
    "lane": "api",
-   "status": "planned",
+   "status": "scheduled",
    "description": "Full episode ▶ \"Nick Leeson: The £827m Secret in Account 88888\" on Filed Under Failure.\n\nIn 1994 Barings' internal auditors recommended that Nick Leeson, a trader, should not also run the back office in Singapore. Barings failed to implement the recommendation (Board of Banking Supervision report, as told to Parliament on 18 July 1995).\n\nSources: Hansard, HC Deb 18 July 1995, Barings (Chancellor's statement on the Board of Banking Supervision report); Hansard, HL Deb 18 July 1995, Barings (statement repeated in the Lords); Board of Banking Supervision, Report into the collapse of Barings Bank (HC 673, 18 July 1995) (full list in the episode description).\nNarration uses a synthetic voice; graphics are our own.\n\n#Shorts #BaringsBank #NickLeeson #BaringsBankcollapse",
    "altered": {
     "disclose": false,
     "reason": "Generic synthetic narrator (Kokoro bm_george) not imitating any real person; quotes attributed by the narrator and shown as on-screen text; original code-generated charts, text graphics and music; no realistic synthetic imagery or altered real footage."
-   }
+   },
+   "apiApplied": [
+    "014-b-a0"
+   ],
+   "videoId": "g-9-jIwFqHI",
+   "url": "https://www.youtube.com/shorts/g-9-jIwFqHI",
+   "uploadedAt": "2026-12-15T13:14:15.236767+05:00",
+   "publishAt": "2026-12-22T16:00:00Z"
   },
   {
    "id": "014-c",
