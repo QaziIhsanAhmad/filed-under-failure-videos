@@ -1768,7 +1768,7 @@
    "title": "WeWork: valued at $47bn in January 2019, $7.8bn on SoftBank's books by September #Shorts",
    "file": "013/013-wework-short-c.mp4",
    "lane": "api",
-   "status": "scheduled",
+   "status": "published",
    "description": "Full episode ▶ \"Adam Neumann's WeWork: From $47bn to $7.8bn in 9 Months\" on Filed Under Failure.\n\nSoftBank invested in WeWork in January 2019 at a $47bn valuation (Fortune). SoftBank's 6 Nov 2019 release put the fair value of WeWork's entire equity at $7.8bn as of 30 Sep 2019.\n\nSources: SEC, The We Company, Form S-1 (14 Aug 2019); SEC, The We Company, Form S-1/A (3 Sep 2019); Fortune, WeWork cuts power of founder Adam Neumann (13 Sep 2019) (full list in the episode description).\nNarration uses a synthetic voice; graphics are our own.\n\n#Shorts #WeWork #WeWorkcollapse #AdamNeumann",
    "altered": {
     "disclose": false,
@@ -1780,7 +1780,9 @@
    "videoId": "VtDAqxADTNQ",
    "url": "https://www.youtube.com/shorts/VtDAqxADTNQ",
    "uploadedAt": "2026-12-11T13:14:09.499474+05:00",
-   "publishAt": "2026-12-17T16:00:00Z"
+   "publishAt": "2026-12-17T16:00:00Z",
+   "verifiedAt": "2026-12-18T00:59:48.578352+05:00",
+   "verification": "channel page"
   },
   {
    "id": "013-ep",
