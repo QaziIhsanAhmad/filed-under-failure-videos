@@ -1,6 +1,6 @@
 {
  "site": "https://xenovasolutions.com",
- "date": "2026-12-01",
+ "date": "2027-01-01",
  "bots": {
   "OAI-SearchBot": "allowed",
   "ChatGPT-User": "allowed",
@@ -34,7 +34,7 @@
   {
    "url": "https://xenovasolutions.com/ai-chatbot-cost/",
    "status": 200,
-   "ms": 458,
+   "ms": 310,
    "issues": [
     "title over 65 chars"
    ],
@@ -60,7 +60,7 @@
   {
    "url": "https://xenovasolutions.com/clinic-website-online-booking-ai/",
    "status": 200,
-   "ms": 433,
+   "ms": 209,
    "issues": [
     "title over 65 chars"
    ],
@@ -86,7 +86,7 @@
   {
    "url": "https://xenovasolutions.com/answer-engine-optimisation/",
    "status": 200,
-   "ms": 437,
+   "ms": 209,
    "issues": [
     "title over 65 chars"
    ],
@@ -112,7 +112,7 @@
   {
    "url": "https://xenovasolutions.com/rag-vs-fine-tuning/",
    "status": 200,
-   "ms": 432,
+   "ms": 209,
    "issues": [
     "title over 65 chars"
    ],
@@ -138,7 +138,7 @@
   {
    "url": "https://xenovasolutions.com/ai-chatbot-shopify/",
    "status": 200,
-   "ms": 436,
+   "ms": 311,
    "issues": [
     "title over 65 chars"
    ],
@@ -164,7 +164,7 @@
   {
    "url": "https://xenovasolutions.com/get-recommended-by-chatgpt/",
    "status": 200,
-   "ms": 292,
+   "ms": 311,
    "issues": [
     "title over 65 chars"
    ],
@@ -190,7 +190,7 @@
   {
    "url": "https://xenovasolutions.com/ai-agent-use-cases/",
    "status": 200,
-   "ms": 431,
+   "ms": 311,
    "issues": [
     "title over 65 chars"
    ],
@@ -216,7 +216,7 @@
   {
    "url": "https://xenovasolutions.com/automate-customer-support-ai/",
    "status": 200,
-   "ms": 436,
+   "ms": 311,
    "issues": [
     "title over 65 chars"
    ],
@@ -242,7 +242,7 @@
   {
    "url": "https://xenovasolutions.com/voice-ai-agent-bookings/",
    "status": 200,
-   "ms": 425,
+   "ms": 310,
    "issues": [
     "title over 65 chars"
    ],
@@ -268,7 +268,7 @@
   {
    "url": "https://xenovasolutions.com/ai-document-search-rag/",
    "status": 200,
-   "ms": 444,
+   "ms": 311,
    "issues": [
     "title over 65 chars"
    ],
@@ -294,7 +294,7 @@
   {
    "url": "https://xenovasolutions.com/offshore-ai-development-team/",
    "status": 200,
-   "ms": 291,
+   "ms": 311,
    "issues": [
     "title over 65 chars"
    ],
@@ -320,7 +320,7 @@
   {
    "url": "https://xenovasolutions.com/",
    "status": 200,
-   "ms": 290,
+   "ms": 311,
    "issues": [],
    "title": "AI & Software Development Company for UK Businesses | Xenova",
    "title_len": 60,
@@ -342,7 +342,7 @@
   {
    "url": "https://xenovasolutions.com/insights/",
    "status": 200,
-   "ms": 358,
+   "ms": 209,
    "issues": [],
    "title": "Insights \u00b7 Xenova Solutions",
    "title_len": 27,
@@ -364,7 +364,7 @@
   {
    "url": "https://xenovasolutions.com/about/",
    "status": 200,
-   "ms": 291,
+   "ms": 311,
    "issues": [],
    "title": "About Xenova Solutions | AI & Software Engineering Team",
    "title_len": 55,
@@ -387,7 +387,7 @@
   {
    "url": "https://xenovasolutions.com/services/",
    "status": 200,
-   "ms": 292,
+   "ms": 311,
    "issues": [],
    "title": "AI & Software Development Services | Xenova Solutions",
    "title_len": 53,
@@ -410,7 +410,7 @@
   {
    "url": "https://xenovasolutions.com/industries/",
    "status": 200,
-   "ms": 291,
+   "ms": 311,
    "issues": [],
    "title": "Industries We Build AI & Software For | Xenova Solutions",
    "title_len": 56,
@@ -433,7 +433,7 @@
   {
    "url": "https://xenovasolutions.com/work/",
    "status": 200,
-   "ms": 290,
+   "ms": 312,
    "issues": [],
    "title": "Case Studies: AI & Software Projects | Xenova Solutions",
    "title_len": 55,
@@ -456,7 +456,7 @@
   {
    "url": "https://xenovasolutions.com/contact/",
    "status": 200,
-   "ms": 291,
+   "ms": 311,
    "issues": [
     "thin content (<300 words)"
    ],
@@ -481,7 +481,7 @@
   {
    "url": "https://xenovasolutions.com/services/ai-machine-learning/",
    "status": 200,
-   "ms": 291,
+   "ms": 310,
    "issues": [],
    "title": "Machine Learning Development Company | Xenova Solutions",
    "title_len": 55,
@@ -505,7 +505,7 @@
   {
    "url": "https://xenovasolutions.com/services/generative-ai-agents/",
    "status": 200,
-   "ms": 291,
+   "ms": 310,
    "issues": [],
    "title": "AI Agent & RAG Chatbot Development Company | Xenova",
    "title_len": 51,
@@ -529,7 +529,7 @@
   {
    "url": "https://xenovasolutions.com/services/software-development/",
    "status": 200,
-   "ms": 291,
+   "ms": 312,
    "issues": [],
    "title": "Custom Software Development Company | Xenova Solutions",
    "title_len": 54,
@@ -553,7 +553,7 @@
   {
    "url": "https://xenovasolutions.com/services/full-stack-development/",
    "status": 200,
-   "ms": 291,
+   "ms": 311,
    "issues": [],
    "title": "Full-Stack Development Services (Django, Next.js) | Xenova",
    "title_len": 58,
@@ -577,7 +577,7 @@
   {
    "url": "https://xenovasolutions.com/services/web-mobile-applications/",
    "status": 200,
-   "ms": 290,
+   "ms": 311,
    "issues": [],
    "title": "Web & Mobile App Development Company | Xenova Solutions",
    "title_len": 55,
@@ -601,7 +601,7 @@
   {
    "url": "https://xenovasolutions.com/services/data-science-analytics/",
    "status": 200,
-   "ms": 290,
+   "ms": 311,
    "issues": [],
    "title": "Data Science & Analytics Services | Xenova Solutions",
    "title_len": 52,
@@ -625,7 +625,7 @@
   {
    "url": "https://xenovasolutions.com/services/cloud-devops/",
    "status": 200,
-   "ms": 291,
+   "ms": 311,
    "issues": [],
    "title": "Cloud & DevOps Services (AWS, Azure, GCP) | Xenova",
    "title_len": 50,
@@ -649,7 +649,7 @@
   {
    "url": "https://xenovasolutions.com/services/ai-consulting/",
    "status": 200,
-   "ms": 290,
+   "ms": 310,
    "issues": [],
    "title": "AI Consulting Services for SMEs | Xenova Solutions",
    "title_len": 50,
@@ -673,7 +673,7 @@
   {
    "url": "https://xenovasolutions.com/packages/",
    "status": 200,
-   "ms": 290,
+   "ms": 310,
    "issues": [],
    "title": "AI Chatbot & RAG Development Packages (UK) | Xenova",
    "title_len": 51,
@@ -696,7 +696,7 @@
   {
    "url": "https://xenovasolutions.com/frontdesk-flows/",
    "status": 200,
-   "ms": 444,
+   "ms": 312,
    "issues": [],
    "title": "FrontDesk Flows \u2013 n8n Automations for Clinics \u00b7 Xenova Solutions",
    "title_len": 64,
@@ -719,7 +719,7 @@
   {
    "url": "https://xenovasolutions.com/category/ai-automation/",
    "status": 200,
-   "ms": 433,
+   "ms": 311,
    "issues": [],
    "title": "AI & Automation \u00b7 Xenova Solutions",
    "title_len": 34,
